@@ -1,0 +1,54 @@
+{
+	"Targets": [
+		{
+			"Name": "LyraClient",
+			"Path": "..\\Source\\LyraClient.Target.cs",
+			"Type": "Client"
+		},
+		{
+			"Name": "LyraEditor",
+			"Path": "..\\Source\\LyraEditor.Target.cs",
+			"Type": "Editor"
+		},
+		{
+			"Name": "LyraGame",
+			"Path": "..\\Source\\LyraGame.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "LyraGameEOS",
+			"Path": "..\\Source\\LyraGameEOS.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "LyraGameSteam",
+			"Path": "..\\Source\\LyraGameSteam.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "LyraGameSteamEOS",
+			"Path": "..\\Source\\LyraGameSteamEOS.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "LyraServer",
+			"Path": "..\\Source\\LyraServer.Target.cs",
+			"Type": "Server"
+		},
+		{
+			"Name": "LyraServerEOS",
+			"Path": "..\\Source\\LyraServerEOS.Target.cs",
+			"Type": "Server"
+		},
+		{
+			"Name": "LyraServerSteam",
+			"Path": "..\\Source\\LyraServerSteam.Target.cs",
+			"Type": "Server"
+		},
+		{
+			"Name": "LyraServerSteamEOS",
+			"Path": "..\\Source\\LyraServerSteamEOS.Target.cs",
+			"Type": "Server"
+		}
+	]
+}

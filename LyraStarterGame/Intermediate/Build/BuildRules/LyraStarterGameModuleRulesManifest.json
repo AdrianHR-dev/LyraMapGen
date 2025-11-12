@@ -1,0 +1,33 @@
+{
+	"SourceFiles": [
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraEditor\\LyraEditor.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraGame\\LyraGame.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\AsyncMixin\\Source\\AsyncMixin.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\CommonGame\\Source\\CommonGame.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\CommonLoadingScreen\\Source\\CommonLoadingScreen\\CommonLoadingScreen.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\CommonLoadingScreen\\Source\\CommonStartupLoadingScreen\\CommonStartupLoadingScreen.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\CommonUser\\Source\\CommonUser\\CommonUser.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\GameFeatures\\ShooterCore\\Source\\ShooterCoreRuntime\\ShooterCoreRuntime.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\GameFeatures\\ShooterTests\\Source\\ShooterTestsRuntime\\ShooterTestsRuntime.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\GameFeatures\\TopDownArena\\Source\\TopDownArenaRuntime\\TopDownArenaRuntime.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\GameplayMessageRouter\\Source\\GameplayMessageNodes\\GameplayMessageNodes.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\GameplayMessageRouter\\Source\\GameplayMessageRuntime\\GameplayMessageRuntime.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\GameSettings\\Source\\GameSettings.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\GameSubtitles\\Source\\GameSubtitles.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\LyraExtTool\\Source\\LyraExtTool\\LyraExtTool.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\ModularGameplayActors\\Source\\ModularGameplayActors\\ModularGameplayActors.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\PocketWorlds\\Source\\PocketWorlds.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Plugins\\UIExtension\\Source\\UIExtension.Build.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraClient.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraEditor.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraGame.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraGameEOS.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraGameSteam.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraGameSteamEOS.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraServer.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraServerEOS.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraServerSteam.Target.cs",
+		"C:\\Users\\2202936\\Documents\\GitHub\\LyraMapGen\\LyraStarterGame\\Source\\LyraServerSteamEOS.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}

@@ -1,0 +1,8 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.LyraEditor.gen.cpp.obj": [
+			"LyraEditor.init.gen.cpp.obj"
+		]
+	}
+}

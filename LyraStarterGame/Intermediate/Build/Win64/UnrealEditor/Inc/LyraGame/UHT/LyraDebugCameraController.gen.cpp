@@ -1,0 +1,121 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+/*===========================================================================
+	Generated code exported from UnrealHeaderTool.
+	DO NOT modify this manually! Edit the corresponding .h files instead!
+===========================================================================*/
+
+#include "UObject/GeneratedCppIncludes.h"
+#include "Player/LyraDebugCameraController.h"
+
+PRAGMA_DISABLE_DEPRECATION_WARNINGS
+
+void EmptyLinkFunctionForGeneratedCodeLyraDebugCameraController() {}
+
+// ********** Begin Cross Module References ********************************************************
+ENGINE_API UClass* Z_Construct_UClass_ADebugCameraController();
+LYRAGAME_API UClass* Z_Construct_UClass_ALyraDebugCameraController();
+LYRAGAME_API UClass* Z_Construct_UClass_ALyraDebugCameraController_NoRegister();
+UPackage* Z_Construct_UPackage__Script_LyraGame();
+// ********** End Cross Module References **********************************************************
+
+// ********** Begin Class ALyraDebugCameraController ***********************************************
+void ALyraDebugCameraController::StaticRegisterNativesALyraDebugCameraController()
+{
+}
+FClassRegistrationInfo Z_Registration_Info_UClass_ALyraDebugCameraController;
+UClass* ALyraDebugCameraController::GetPrivateStaticClass()
+{
+	using TClass = ALyraDebugCameraController;
+	if (!Z_Registration_Info_UClass_ALyraDebugCameraController.InnerSingleton)
+	{
+		GetPrivateStaticClassBody(
+			StaticPackage(),
+			TEXT("LyraDebugCameraController"),
+			Z_Registration_Info_UClass_ALyraDebugCameraController.InnerSingleton,
+			StaticRegisterNativesALyraDebugCameraController,
+			sizeof(TClass),
+			alignof(TClass),
+			TClass::StaticClassFlags,
+			TClass::StaticClassCastFlags(),
+			TClass::StaticConfigName(),
+			(UClass::ClassConstructorType)InternalConstructor<TClass>,
+			(UClass::ClassVTableHelperCtorCallerType)InternalVTableHelperCtorCaller<TClass>,
+			UOBJECT_CPPCLASS_STATICFUNCTIONS_FORCLASS(TClass),
+			&TClass::Super::StaticClass,
+			&TClass::WithinClass::StaticClass
+		);
+	}
+	return Z_Registration_Info_UClass_ALyraDebugCameraController.InnerSingleton;
+}
+UClass* Z_Construct_UClass_ALyraDebugCameraController_NoRegister()
+{
+	return ALyraDebugCameraController::GetPrivateStaticClass();
+}
+struct Z_Construct_UClass_ALyraDebugCameraController_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Class_MetaDataParams[] = {
+#if !UE_BUILD_SHIPPING
+		{ "Comment", "/**\n * ALyraDebugCameraController\n *\n *\x09Used for controlling the debug camera when it is enabled via the cheat manager.\n */" },
+#endif
+		{ "HideCategories", "Collision Rendering Transformation" },
+		{ "IncludePath", "Player/LyraDebugCameraController.h" },
+		{ "ModuleRelativePath", "Player/LyraDebugCameraController.h" },
+		{ "ObjectInitializerConstructorDeclared", "" },
+#if !UE_BUILD_SHIPPING
+		{ "ToolTip", "ALyraDebugCameraController\n\n    Used for controlling the debug camera when it is enabled via the cheat manager." },
+#endif
+	};
+#endif // WITH_METADATA
+	static UObject* (*const DependentSingletons[])();
+	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
+		TCppClassTypeTraits<ALyraDebugCameraController>::IsAbstract,
+	};
+	static const UECodeGen_Private::FClassParams ClassParams;
+};
+UObject* (*const Z_Construct_UClass_ALyraDebugCameraController_Statics::DependentSingletons[])() = {
+	(UObject* (*)())Z_Construct_UClass_ADebugCameraController,
+	(UObject* (*)())Z_Construct_UPackage__Script_LyraGame,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ALyraDebugCameraController_Statics::DependentSingletons) < 16);
+const UECodeGen_Private::FClassParams Z_Construct_UClass_ALyraDebugCameraController_Statics::ClassParams = {
+	&ALyraDebugCameraController::StaticClass,
+	"Game",
+	&StaticCppClassTypeInfo,
+	DependentSingletons,
+	nullptr,
+	nullptr,
+	nullptr,
+	UE_ARRAY_COUNT(DependentSingletons),
+	0,
+	0,
+	0,
+	0x008003A4u,
+	METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UClass_ALyraDebugCameraController_Statics::Class_MetaDataParams), Z_Construct_UClass_ALyraDebugCameraController_Statics::Class_MetaDataParams)
+};
+UClass* Z_Construct_UClass_ALyraDebugCameraController()
+{
+	if (!Z_Registration_Info_UClass_ALyraDebugCameraController.OuterSingleton)
+	{
+		UECodeGen_Private::ConstructUClass(Z_Registration_Info_UClass_ALyraDebugCameraController.OuterSingleton, Z_Construct_UClass_ALyraDebugCameraController_Statics::ClassParams);
+	}
+	return Z_Registration_Info_UClass_ALyraDebugCameraController.OuterSingleton;
+}
+DEFINE_VTABLE_PTR_HELPER_CTOR(ALyraDebugCameraController);
+ALyraDebugCameraController::~ALyraDebugCameraController() {}
+// ********** End Class ALyraDebugCameraController *************************************************
+
+// ********** Begin Registration *******************************************************************
+struct Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Player_LyraDebugCameraController_h__Script_LyraGame_Statics
+{
+	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
+		{ Z_Construct_UClass_ALyraDebugCameraController, ALyraDebugCameraController::StaticClass, TEXT("ALyraDebugCameraController"), &Z_Registration_Info_UClass_ALyraDebugCameraController, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALyraDebugCameraController), 2360548033U) },
+	};
+};
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Player_LyraDebugCameraController_h__Script_LyraGame_465090609(TEXT("/Script/LyraGame"),
+	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Player_LyraDebugCameraController_h__Script_LyraGame_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Player_LyraDebugCameraController_h__Script_LyraGame_Statics::ClassInfo),
+	nullptr, 0,
+	nullptr, 0);
+// ********** End Registration *********************************************************************
+
+PRAGMA_ENABLE_DEPRECATION_WARNINGS

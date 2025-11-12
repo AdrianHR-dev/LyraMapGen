@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\lyraeditor\\module.lyraeditor.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\x64\\lyraeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\lyraeditor\\definitions.lyraeditor.h",
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyraeditor\\uht\\lyraeditor.init.gen.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
