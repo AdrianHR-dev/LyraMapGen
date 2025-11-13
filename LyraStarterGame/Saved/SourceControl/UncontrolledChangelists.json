@@ -1,0 +1,16 @@
+{
+	"version": 1,
+	"changelists": [
+		{
+			"guid": "00000000000000000000000000000000",
+			"description": "Default Uncontrolled Changelist",
+			"files": [
+				"C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Content/UserFiles/Maps/LV_GenMap.umap",
+				"C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Content/UserFiles/LevelGen/STRUCT_GridRow.uasset",
+				"C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Content/UserFiles/LevelPrototyping/BP_Bomb.uasset",
+				"C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Content/UserFiles/LevelPrototyping/BP_Spawn.uasset",
+				"C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Content/UserFiles/LevelPrototyping/BP_Wall.uasset"
+			]
+		}
+	]
+}
