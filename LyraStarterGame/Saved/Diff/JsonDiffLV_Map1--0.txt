@@ -1,0 +1,3571 @@
+{
+	"__RootObjects": [
+		{
+			"__UObject": {
+				"Name": "LV_Map1",
+				"Class": "uobject:/Script/Engine.World",
+				"Flags": 11
+			},
+			"__SerialData": [
+				false,
+				{
+					"__UObject": {
+						"Name": "PersistentLevel",
+						"Class": "uobject:/Script/Engine.Level",
+						"Flags": 8
+					},
+					"__SerialData": [
+						false,
+						"RwAAAA==",
+						{
+							"__UObject": {
+								"Name": "LyraWorldSettings",
+								"Class": "uobject:/Script/LyraGame.LyraWorldSettings",
+								"Flags": 8
+							},
+							"NavigationSystemConfig": {
+								"__UObject": {
+									"Name": "NavigationSystemModuleConfig_0",
+									"Class": "uobject:/Script/NavigationSystem.NavigationSystemModuleConfig",
+									"Flags": 0
+								},
+								"bAutoSpawnMissingNavData": true,
+								"NavigationSystemClass": {
+									"AssetPath": {
+										"PackageName": "/Script/NavigationSystem",
+										"AssetName": "NavigationSystemV1"
+									}
+								}
+							},
+							"BookmarkArray": [
+								"uobject:None",
+								"uobject:None",
+								"uobject:None",
+								"uobject:None",
+								"uobject:None",
+								"uobject:None",
+								"uobject:None",
+								"uobject:None",
+								"uobject:None",
+								"uobject:None"
+							],
+							"ActorGuid": {
+								"A": -1838714075,
+								"B": 1292934922,
+								"C": 1133993603,
+								"D": -866708637
+							},
+							"ActorLabel": "LyraWorldSettings"
+						},
+						{
+							"__UObject": {
+								"Name": "Brush_0",
+								"Class": "uobject:/Script/Engine.Brush",
+								"Flags": 8
+							},
+							"bNotForClientOrServer": true,
+							"Brush": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.Brush",
+							"BrushComponent": {
+								"__UObject": {
+									"Name": "BrushComponent0",
+									"Class": "uobject:/Script/Engine.BrushComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA=="
+								],
+								"Brush": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.Brush"
+							},
+							"bHidden": false,
+							"SpawnCollisionHandlingMethod": "AlwaysSpawn",
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.Brush_0.BrushComponent0",
+							"ActorGuid": {
+								"A": -608543319,
+								"B": 1331350723,
+								"C": 1840693415,
+								"D": -731896042
+							},
+							"ActorLabel": "Brush0"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_0",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Plane.Plane",
+								"StaticMeshImportVersion": 1,
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_FD63187CE72B3B6582EAACDAA2B9417B00000000010000000100000000000000000000000100000000000000000000000100000001000000000100000000000001000000000000000000F03F000000000000F03F000000000000F03F0000803F00000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF0000000000000041000000000000A0420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Game/Effects/Materials/Meshes/M_DebrisChunks_1.M_DebrisChunks_1"
+								],
+								"RelativeLocation": {
+									"X": 820,
+									"Y": 200
+								},
+								"RelativeScale3D": {
+									"X": 100,
+									"Y": 100,
+									"Z": 100
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_0.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1129199320,
+								"B": 1260810220,
+								"C": 190818743,
+								"D": -1096725949
+							},
+							"ActorLabel": "Plane"
+						},
+						{
+							"__UObject": {
+								"Name": "DirectionalLight_0",
+								"Class": "uobject:/Script/Engine.DirectionalLight",
+								"Flags": 8
+							},
+							"ArrowComponent": {
+								"__UObject": {
+									"Name": "ArrowComponent0",
+									"Class": "uobject:/Script/Engine.ArrowComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA=="
+								],
+								"ArrowColor": {
+									"G": 255,
+									"R": 255
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.DirectionalLight_0.LightComponent0"
+							},
+							"DirectionalLightComponent": {
+								"__UObject": {
+									"Name": "LightComponent0",
+									"Class": "uobject:/Script/Engine.DirectionalLightComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA=="
+								],
+								"PreviewShadowMapChannel": 0,
+								"OriginalLightGuid": {
+									"A": -681965567,
+									"B": 1124083908,
+									"C": 427202708,
+									"D": -1010303417
+								},
+								"LightGuid": {
+									"A": 2145594438,
+									"B": 1602888395,
+									"C": -1622731731,
+									"D": -1860078817
+								},
+								"RelativeLocation": {
+									"X": 1070,
+									"Y": -510,
+									"Z": 2540
+								},
+								"RelativeRotation": {
+									"Pitch": -90
+								}
+							},
+							"LightComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.DirectionalLight_0.LightComponent0",
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.DirectionalLight_0.LightComponent0",
+							"ActorGuid": {
+								"A": 2144865543,
+								"B": 1144479616,
+								"C": -294325334,
+								"D": 111619259
+							},
+							"ActorLabel": "DirectionalLight"
+						},
+						{
+							"__UObject": {
+								"Name": "BP_Spawn_C_1",
+								"Class": "uobject:/Game/UserFiles/LevelPrototyping/BP_Spawn.BP_Spawn_C",
+								"Flags": 8
+							},
+							"Cube": {
+								"__UObject": {
+									"Name": "Cube",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"BodyInstance": {
+									"MaxAngularVelocity": 3600
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_1.Plane",
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"Plane": {
+								"__UObject": {
+									"Name": "Plane",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"BodyInstance": {
+									"MaxAngularVelocity": 3600
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_1.DefaultSceneRoot",
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"DefaultSceneRoot": {
+								"__UObject": {
+									"Name": "DefaultSceneRoot",
+									"Class": "uobject:/Script/Engine.SceneComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AQAAAA==",
+									"uobject:/Script/Engine.SceneComponent",
+									"RelativeLocation",
+									"AAAAAA==",
+									"AAAAAA==",
+									"AAAAAA==",
+									"AAAAAA=="
+								],
+								"RelativeLocation": {
+									"X": 5440,
+									"Y": 2090,
+									"Z": 1
+								},
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_1.DefaultSceneRoot",
+							"ActorGuid": {
+								"A": 2002436269,
+								"B": 1109552649,
+								"C": -2010498637,
+								"D": -1771189598
+							},
+							"ActorLabel": "BP_Spawn",
+							"BlueprintCreatedComponents": [
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_1.DefaultSceneRoot",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_1.Plane",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_1.Cube"
+							]
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_2",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 5090,
+									"Y": 2430,
+									"Z": 170
+								},
+								"RelativeScale3D": {
+									"X": 14.5,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_2.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 219447969,
+								"B": 1341102894,
+								"C": -1724842347,
+								"D": -1474226450
+							},
+							"ActorLabel": "Cube"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_3",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 4420,
+									"Y": 3100,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -89.99999930282695
+								},
+								"RelativeScale3D": {
+									"X": 12.5,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_3.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1393589645,
+								"B": 1200431272,
+								"C": -885965433,
+								"D": -502200187
+							},
+							"ActorLabel": "Cube2"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_4",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 4020,
+									"Y": 3780,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -179.9999983028269
+								},
+								"RelativeScale3D": {
+									"X": 13.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_4.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -875869066,
+								"B": 1158688939,
+								"C": 113916076,
+								"D": 1560616042
+							},
+							"ActorLabel": "Cube3"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_5",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 3410,
+									"Y": 4460,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -269.99999730282701
+								},
+								"RelativeScale3D": {
+									"X": 13.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_5.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1116503381,
+								"B": 1079399779,
+								"C": 1983238302,
+								"D": -81340909
+							},
+							"ActorLabel": "Cube4"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_6",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 1720,
+									"Y": 5080,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -359.99999630282713
+								},
+								"RelativeScale3D": {
+									"X": 33.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_6.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1630077287,
+								"B": 1218770158,
+								"C": -1208133480,
+								"D": -1790447422
+							},
+							"ActorLabel": "Cube5"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_7",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 3170,
+									"Y": 2770,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_7.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 603791850,
+								"B": 1308697310,
+								"C": -202901087,
+								"D": 1110196653
+							},
+							"ActorLabel": "Cube6"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_8",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 2310,
+									"Y": 2770,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_8.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -833022830,
+								"B": 1167635630,
+								"C": 112097409,
+								"D": 216961212
+							},
+							"ActorLabel": "Cube7"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_9",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 2310,
+									"Y": 3620,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_9.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1359004042,
+								"B": 1282832779,
+								"C": 2006508477,
+								"D": -2015857132
+							},
+							"ActorLabel": "Cube8"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_10",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 30,
+									"Y": 4500,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -449.99999530282696
+								},
+								"RelativeScale3D": {
+									"X": 10.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_10.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -491197380,
+								"B": 1258289682,
+								"C": 904212382,
+								"D": 759664368
+							},
+							"ActorLabel": "Cube9"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_11",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -460,
+									"Y": 3920,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -359.99999569717284
+								},
+								"RelativeScale3D": {
+									"X": 10.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_11.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1446529292,
+								"B": 1228546522,
+								"C": 1657844123,
+								"D": 1911780605
+							},
+							"ActorLabel": "Cube10"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_12",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -950,
+									"Y": 3330,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -449.99999530282696
+								},
+								"RelativeScale3D": {
+									"X": 10.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_12.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1427814265,
+								"B": 1304465131,
+								"C": -398998389,
+								"D": 1049523569
+							},
+							"ActorLabel": "Cube11"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_14",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -1230,
+									"Y": 2010,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -359.99999569717284
+								},
+								"RelativeScale3D": {
+									"X": 8.25,
+									"Y": 0.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_14.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 2021332098,
+								"B": 1327010156,
+								"C": -1137779535,
+								"D": -1740210302
+							},
+							"ActorLabel": "Cube13"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_15",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -1670,
+									"Y": 1520,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -449.99999500000001
+								},
+								"RelativeScale3D": {
+									"X": 10.5,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_15.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -76277131,
+								"B": 1141879496,
+								"C": 1642292613,
+								"D": -1781297828
+							},
+							"ActorLabel": "Cube14"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_16",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -2370,
+									"Y": 830,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 15,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_16.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 213885583,
+								"B": 1155898845,
+								"C": 1685413291,
+								"D": 913332109
+							},
+							"ActorLabel": "Cube15"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_17",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -3170,
+									"Y": -1170,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -449.99999500000001
+								},
+								"RelativeScale3D": {
+									"X": 31.5,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_17.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1826445514,
+								"B": 1277890302,
+								"C": -654414927,
+								"D": 1004113145
+							},
+							"ActorLabel": "Cube16"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_18",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -3980,
+									"Y": -2790,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -539.99999430282696
+								},
+								"RelativeScale3D": {
+									"X": 17.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_18.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 320807808,
+								"B": 1108792679,
+								"C": 1676103309,
+								"D": -1758642366
+							},
+							"ActorLabel": "Cube17"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_19",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 5400,
+									"Y": 1800,
+									"Z": 170
+								},
+								"RelativeScale3D": {
+									"X": 8.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_19.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1599645892,
+								"B": 1167094815,
+								"C": 516144801,
+								"D": -78671204
+							},
+							"ActorLabel": "Cube18"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_20",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 5760,
+									"Y": 2110,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -89.999999302826822
+								},
+								"RelativeScale3D": {
+									"X": 8.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_20.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 293598657,
+								"B": 1094876722,
+								"C": 1894216846,
+								"D": -85745703
+							},
+							"ActorLabel": "Cube19"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_22",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -770,
+									"Y": 2390,
+									"Z": 270
+								},
+								"RelativeScale3D": {
+									"X": 3,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_22.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 949150621,
+								"B": 1300005875,
+								"C": 1280696732,
+								"D": -139202657
+							},
+							"ActorLabel": "Cube21"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_23",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -190,
+									"Y": 2390,
+									"Z": 280
+								},
+								"RelativeScale3D": {
+									"X": 3.5,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_23.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -173742108,
+								"B": 1125035824,
+								"C": 1824705456,
+								"D": 51790010
+							},
+							"ActorLabel": "Cube22"
+						},
+						{
+							"__UObject": {
+								"Name": "BP_Spawn_C_2",
+								"Class": "uobject:/Game/UserFiles/LevelPrototyping/BP_Spawn.BP_Spawn_C",
+								"Flags": 8
+							},
+							"Cube": {
+								"__UObject": {
+									"Name": "Cube",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"BodyInstance": {
+									"MaxAngularVelocity": 3600
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_2.Plane",
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"Plane": {
+								"__UObject": {
+									"Name": "Plane",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"BodyInstance": {
+									"MaxAngularVelocity": 3600
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_2.DefaultSceneRoot",
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"DefaultSceneRoot": {
+								"__UObject": {
+									"Name": "DefaultSceneRoot",
+									"Class": "uobject:/Script/Engine.SceneComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AQAAAA==",
+									"uobject:/Script/Engine.SceneComponent",
+									"RelativeLocation",
+									"AAAAAA==",
+									"AAAAAA==",
+									"AAAAAA==",
+									"AAAAAA=="
+								],
+								"RelativeLocation": {
+									"X": -3590,
+									"Y": -3700,
+									"Z": 1
+								},
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_2.DefaultSceneRoot",
+							"ActorGuid": {
+								"A": 547310611,
+								"B": 1319457336,
+								"C": -554818672,
+								"D": 1474589942
+							},
+							"ActorLabel": "BP_Spawn2",
+							"BlueprintCreatedComponents": [
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_2.DefaultSceneRoot",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_2.Plane",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Spawn_C_2.Cube"
+							]
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_24",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -4130,
+									"Y": -3680,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -629.99999330282685
+								},
+								"RelativeScale3D": {
+									"X": 23.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_24.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 473440073,
+								"B": 1102101659,
+								"C": -996629887,
+								"D": -21665356
+							},
+							"ActorLabel": "Cube23"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_25",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -1130,
+									"Y": -4740,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -719.99999230282674
+								},
+								"RelativeScale3D": {
+									"X": 59.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_25.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 114942905,
+								"B": 1230886438,
+								"C": -713630279,
+								"D": 1118085314
+							},
+							"ActorLabel": "Cube24"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_27",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 4110,
+									"Y": 120,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 6.5,
+									"Y": 19.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_27.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -366595161,
+								"B": 1143769542,
+								"C": 535681951,
+								"D": 1899773023
+							},
+							"ActorLabel": "Cube25"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_28",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 5040,
+									"Y": 1370,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -89.999999302826964
+								},
+								"RelativeScale3D": {
+									"X": 7.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_28.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 919523134,
+								"B": 1268490312,
+								"C": 580679835,
+								"D": 40205207
+							},
+							"ActorLabel": "Cube26"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_32",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 5060,
+									"Y": 520,
+									"Z": 230
+								},
+								"RelativeScale3D": {
+									"X": 2.25,
+									"Y": 11.5,
+									"Z": 7.0000000000000009
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_32.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 543156336,
+								"B": 1092057293,
+								"C": 4818830,
+								"D": 1642953653
+							},
+							"ActorLabel": "Cube29"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_33",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 5040,
+									"Y": -940,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -89.999999000000003
+								},
+								"RelativeScale3D": {
+									"X": 17.75000000000005,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_33.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 579962182,
+								"B": 1334539534,
+								"C": 177440647,
+								"D": -282118905
+							},
+							"ActorLabel": "Cube27"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_34",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 4420,
+									"Y": -1870,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -179.9999983028269
+								},
+								"RelativeScale3D": {
+									"X": 12.250000000000005,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_34.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -307211768,
+								"B": 1171918635,
+								"C": -1571008082,
+								"D": -1998657674
+							},
+							"ActorLabel": "Cube30"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_35",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 3850,
+									"Y": -1110,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -269.99999730282701
+								},
+								"RelativeScale3D": {
+									"X": 5.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_35.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1924318039,
+								"B": 1073914250,
+								"C": -722776178,
+								"D": 1266937584
+							},
+							"ActorLabel": "Cube31"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_38",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 3850,
+									"Y": -2280,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -89.99999869717287
+								},
+								"RelativeScale3D": {
+									"X": 9.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_38.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -983330527,
+								"B": 1262614036,
+								"C": -654734176,
+								"D": -449504900
+							},
+							"ActorLabel": "Cube32"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_39",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 2870,
+									"Y": -2790,
+									"Z": 170
+								},
+								"RelativeScale3D": {
+									"X": 20.749999999999993,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_39.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 485935191,
+								"B": 1225119920,
+								"C": 130218669,
+								"D": 1079967548
+							},
+							"ActorLabel": "Cube33"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_40",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 1880,
+									"Y": -3780,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -89.999999302826964
+								},
+								"RelativeScale3D": {
+									"X": 20.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_40.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -313735203,
+								"B": 1178460289,
+								"C": 259479446,
+								"D": -1405267
+							},
+							"ActorLabel": "Cube34"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_42",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 20,
+									"Y": -3170,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8,
+									"Y": 7.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_42.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1714641507,
+								"B": 1165013147,
+								"C": -800745593,
+								"D": -1236493636
+							},
+							"ActorLabel": "Cube35"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_43",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 20,
+									"Y": -2420,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8,
+									"Y": 7.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_43.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 452891976,
+								"B": 1205488041,
+								"C": 973581203,
+								"D": -1126786157
+							},
+							"ActorLabel": "Cube36"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_44",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 797.14285714285711,
+									"Y": -2420,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8,
+									"Y": 7.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_44.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1864550293,
+								"B": 1246724787,
+								"C": 1346769333,
+								"D": 844401661
+							},
+							"ActorLabel": "Cube37"
+						},
+						{
+							"__UObject": {
+								"Name": "BP_Bomb_C_1",
+								"Class": "uobject:/Game/UserFiles/LevelPrototyping/BP_Bomb.BP_Bomb_C",
+								"Flags": 8
+							},
+							"Cube": {
+								"__UObject": {
+									"Name": "Cube",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"BodyInstance": {
+									"MaxAngularVelocity": 3600
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_1.Plane",
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"Plane": {
+								"__UObject": {
+									"Name": "Plane",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"BodyInstance": {
+									"MaxAngularVelocity": 3600
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_1.DefaultSceneRoot",
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"DefaultSceneRoot": {
+								"__UObject": {
+									"Name": "DefaultSceneRoot",
+									"Class": "uobject:/Script/Engine.SceneComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AQAAAA==",
+									"uobject:/Script/Engine.SceneComponent",
+									"RelativeLocation",
+									"AAAAAA==",
+									"AAAAAA==",
+									"AAAAAA==",
+									"AAAAAA=="
+								],
+								"RelativeLocation": {
+									"X": 800,
+									"Y": -3140,
+									"Z": 1
+								},
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_1.DefaultSceneRoot",
+							"ActorGuid": {
+								"A": -225263792,
+								"B": 1153212939,
+								"C": -1121765742,
+								"D": 700908409
+							},
+							"ActorLabel": "BP_Bomb",
+							"BlueprintCreatedComponents": [
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_1.DefaultSceneRoot",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_1.Plane",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_1.Cube"
+							]
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_45",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 1160,
+									"Y": -3370,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -89.999999000000003
+								},
+								"RelativeScale3D": {
+									"X": 3.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_45.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -515924191,
+								"B": 1092702336,
+								"C": 575731887,
+								"D": 29859948
+							},
+							"ActorLabel": "Cube38"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_46",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 1050,
+									"Y": -3490,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -179.9999983028269
+								},
+								"RelativeScale3D": {
+									"X": 3.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_46.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1636770475,
+								"B": 1199705402,
+								"C": 1844019886,
+								"D": -290043457
+							},
+							"ActorLabel": "Cube39"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_47",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -330,
+									"Y": -3850,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -89.999999000000003
+								},
+								"RelativeScale3D": {
+									"X": 6.25,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_47.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1160310207,
+								"B": 1187148195,
+								"C": -1351551555,
+								"D": 1949020535
+							},
+							"ActorLabel": "Cube40"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_48",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -800,
+									"Y": -3650,
+									"Z": 150
+								},
+								"RelativeScale3D": {
+									"X": 3,
+									"Y": 3,
+									"Z": 3
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_48.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 437814514,
+								"B": 1167944467,
+								"C": 953393283,
+								"D": -1695176375
+							},
+							"ActorLabel": "Cube41"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_49",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 3460,
+									"Y": 1540,
+									"Z": 150
+								},
+								"RelativeScale3D": {
+									"X": 3,
+									"Y": 3,
+									"Z": 3
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_49.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 915091531,
+								"B": 1189588267,
+								"C": 815274645,
+								"D": 175082737
+							},
+							"ActorLabel": "Cube42"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_50",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 2820,
+									"Y": 900,
+									"Z": 150
+								},
+								"RelativeScale3D": {
+									"X": 3,
+									"Y": 7.75,
+									"Z": 3
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_50.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -678512210,
+								"B": 1215985722,
+								"C": -102162248,
+								"D": -1367550359
+							},
+							"ActorLabel": "Cube43"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_51",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 2790,
+									"Y": -2050,
+									"Z": 150
+								},
+								"RelativeScale3D": {
+									"X": 6.75,
+									"Y": 3,
+									"Z": 3
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_51.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1863350768,
+								"B": 1130536028,
+								"C": 878784651,
+								"D": -2100367048
+							},
+							"ActorLabel": "Cube44"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_52",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 2720,
+									"Y": -1170,
+									"Z": 150
+								},
+								"RelativeScale3D": {
+									"X": 3,
+									"Y": 3,
+									"Z": 3
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_52.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1418487274,
+								"B": 1160057349,
+								"C": -408359029,
+								"D": 577385427
+							},
+							"ActorLabel": "Cube45"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_54",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -730,
+									"Y": -330,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_54.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 580032322,
+								"B": 1284249244,
+								"C": -996276076,
+								"D": 993176572
+							},
+							"ActorLabel": "Cube47"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_55",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -730,
+									"Y": 520,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_55.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1562278144,
+								"B": 1239249817,
+								"C": 1908697243,
+								"D": 601063960
+							},
+							"ActorLabel": "Cube48"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_57",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 1870,
+									"Y": 520,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_57.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1166836622,
+								"B": 1117102055,
+								"C": 1206040489,
+								"D": 1990109057
+							},
+							"ActorLabel": "Cube50"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_58",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 1370,
+									"Y": -140,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 4.75,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_58.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1677316315,
+								"B": 1194278334,
+								"C": -1130319978,
+								"D": -1964592384
+							},
+							"ActorLabel": "Cube51"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_59",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 2270,
+									"Y": -540,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -269.99999700000001
+								},
+								"RelativeScale3D": {
+									"X": 4,
+									"Y": 0.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_59.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -692044381,
+								"B": 1149106474,
+								"C": 1838487215,
+								"D": 1370818174
+							},
+							"ActorLabel": "Cube52"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_60",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 1520,
+									"Y": -710,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -179.99999769717306
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 0.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_60.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -292806483,
+								"B": 1126048367,
+								"C": -72137825,
+								"D": 1793189894
+							},
+							"ActorLabel": "Cube53"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_62",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 650,
+									"Y": -710,
+									"Z": 170
+								},
+								"RelativeRotation": {
+									"Yaw": -179.99999800000001
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 0.75,
+									"Z": 3.5
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_62.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 349973785,
+								"B": 1239960239,
+								"C": 872102551,
+								"D": 277900727
+							},
+							"ActorLabel": "Cube55"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_63",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -20,
+									"Y": 520,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 7,
+									"Y": 8.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_63.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1457231812,
+								"B": 1079448642,
+								"C": 2001324937,
+								"D": -1680230298
+							},
+							"ActorLabel": "Cube54"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_65",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 140,
+									"Y": 810,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 2.25,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_65.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -68057957,
+								"B": 1140979894,
+								"C": -837659761,
+								"D": 1841326162
+							},
+							"ActorLabel": "Cube57"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_66",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 1010,
+									"Y": 170,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 1.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_66.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -1795850110,
+								"B": 1232083143,
+								"C": -74037057,
+								"D": 513506760
+							},
+							"ActorLabel": "Cube58"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_67",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 730,
+									"Y": 820,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 8.75,
+									"Y": 2.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_67.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 2029017522,
+								"B": 1142119487,
+								"C": 150869907,
+								"D": -2095225755
+							},
+							"ActorLabel": "Cube59"
+						},
+						{
+							"__UObject": {
+								"Name": "BP_Bomb_C_3",
+								"Class": "uobject:/Game/UserFiles/LevelPrototyping/BP_Bomb.BP_Bomb_C",
+								"Flags": 8
+							},
+							"Cube": {
+								"__UObject": {
+									"Name": "Cube",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"BodyInstance": {
+									"MaxAngularVelocity": 3600
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_3.Plane",
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"Plane": {
+								"__UObject": {
+									"Name": "Plane",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"BodyInstance": {
+									"MaxAngularVelocity": 3600
+								},
+								"AttachParent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_3.DefaultSceneRoot",
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"DefaultSceneRoot": {
+								"__UObject": {
+									"Name": "DefaultSceneRoot",
+									"Class": "uobject:/Script/Engine.SceneComponent",
+									"Flags": 0
+								},
+								"__SerialData": [
+									false,
+									"AQAAAA==",
+									"uobject:/Script/Engine.SceneComponent",
+									"RelativeLocation",
+									"AAAAAA==",
+									"AAAAAA==",
+									"AAAAAA==",
+									"AAAAAA=="
+								],
+								"RelativeLocation": {
+									"X": 850,
+									"Y": 480,
+									"Z": 1
+								},
+								"UCSSerializationIndex": 0,
+								"bNetAddressable": true,
+								"CreationMethod": "SimpleConstructionScript"
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_3.DefaultSceneRoot",
+							"ActorGuid": {
+								"A": -1463950900,
+								"B": 1225753343,
+								"C": 1810301867,
+								"D": -1454867026
+							},
+							"ActorLabel": "BP_Bomb2",
+							"BlueprintCreatedComponents": [
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_3.DefaultSceneRoot",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_3.Plane",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.BP_Bomb_C_3.Cube"
+							]
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_69",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -1880,
+									"Y": -1030,
+									"Z": 290
+								},
+								"RelativeScale3D": {
+									"X": 14.5,
+									"Y": 5.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_69.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": -402140811,
+								"B": 1132336720,
+								"C": -2069875532,
+								"D": -2031626179
+							},
+							"ActorLabel": "Cube46"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_70",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -2330,
+									"Y": -2030,
+									"Z": 290
+								},
+								"RelativeRotation": {
+									"Yaw": -89.99999930282695
+								},
+								"RelativeScale3D": {
+									"X": 14.5,
+									"Y": 5.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_70.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 227856460,
+								"B": 1112945133,
+								"C": 1065709458,
+								"D": 2091254124
+							},
+							"ActorLabel": "Cube49"
+						},
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_71",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": -1450,
+									"Y": -2230,
+									"Z": 290
+								},
+								"RelativeRotation": {
+									"Yaw": -89.999999000000003
+								},
+								"RelativeScale3D": {
+									"X": 10.5,
+									"Y": 5.5,
+									"Z": 5.75
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_71.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 370464941,
+								"B": 1327613177,
+								"C": -1659427920,
+								"D": -228214119
+							},
+							"ActorLabel": "Cube61"
+						},
+						"uobject:None",
+						"uobject:None",
+						"uobject:None",
+						"uobject:None",
+						"uobject:None",
+						"uobject:None",
+						{
+							"__UObject": {
+								"Name": "StaticMeshActor_1",
+								"Class": "uobject:/Script/Engine.StaticMeshActor",
+								"Flags": 8
+							},
+							"StaticMeshComponent": {
+								"__UObject": {
+									"Name": "StaticMeshComponent0",
+									"Class": "uobject:/Script/Engine.StaticMeshComponent",
+									"Flags": 262152
+								},
+								"__SerialData": [
+									false,
+									"AAAAAA==",
+									"AAAAAA==",
+									false
+								],
+								"StaticMesh": "uobject:/Engine/BasicShapes/Cube.Cube",
+								"StaticMeshDerivedDataKey": "STATICMESH_FD1BFC73B5510AD60DFC65F62C1E933E_228332BAE0224DD294E232B87D83948FQuadricMeshReduction_V2$2e1_6D3AF6A2$2d5FD0$2d469B$2dB0D8$2dB6D9979EE5D2_CONSTRAINED0_21D697E4843C834539E758DB1366376C000000000010000000100000000000000010000000100000000000000000000000100000000000000400000000000000002000000000000000000F03F000000000000F03F000000000000F03F0000004000000000050000004E6F6E65000C00000030000000803FFFFFFFFF0000803FFFFFFFFF000000000000004100000000000034420303030000000000000000_RT1_RBR0_0",
+								"OverrideMaterials": [
+									"uobject:/Engine/BasicShapes/BasicShapeMaterial.BasicShapeMaterial"
+								],
+								"RelativeLocation": {
+									"X": 730,
+									"Y": -1360,
+									"Z": 150
+								},
+								"RelativeScale3D": {
+									"X": 5.5,
+									"Y": 6,
+									"Z": 3
+								}
+							},
+							"RootComponent": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.StaticMeshActor_1.StaticMeshComponent0",
+							"ActorGuid": {
+								"A": 1279405474,
+								"B": 1074704821,
+								"C": 27049911,
+								"D": 471323809
+							},
+							"ActorLabel": "Cube56"
+						},
+						"BwAAAA==",
+						"dW5yZWFsAA==",
+						"AAAAAA==",
+						"HwAAAA==",
+						"L0dhbWUvVXNlckZpbGVzL01hcHMvTFZfR2VuTWFwAA==",
+						"AAAAAA==",
+						"AAAAAA==",
+						"YR4AAA==",
+						"AQAAAA==",
+						{
+							"__UObject": {
+								"Name": "Model_0",
+								"Class": "uobject:/Script/Engine.Model",
+								"Flags": 8
+							},
+							"__SerialData": [
+								false,
+								"AA==",
+								"AA==",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAAAA=",
+								"DAAAAA==",
+								"AAAAAA==",
+								"DAAAAA==",
+								"AAAAAA==",
+								"QAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"GAAAAA==",
+								"AAAAAA==",
+								"BAAAAA==",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.Polys_0",
+								"BAAAAA==",
+								"AAAAAA==",
+								"BAAAAA==",
+								"AAAAAA==",
+								true,
+								false,
+								"AAAAAA==",
+								"AAAAAA==",
+								"YtOcZA==",
+								"y5YqLQ==",
+								"emKGmA==",
+								"VxrXNA==",
+								"AAAAAA=="
+							]
+						},
+						"AAAAAA==",
+						"uobject:None",
+						"uobject:None",
+						"uobject:None",
+						"uobject:None",
+						"AAAAAAAAAAA=",
+						"AAAAAAAAAAA=",
+						"AAAAAA==",
+						"AAAAAA==",
+						"AAAAAA==",
+						"AAAAAA==",
+						"AAAAAA==",
+						"AAAAAA==",
+						"AAAAAAAAAAA=",
+						"AAAAAAAAAAA=",
+						"AAAAAAAAAAA=",
+						"AAAAAAAAAAA=",
+						"AAAAAAAAAAA=",
+						"AAAAAAAAAAA=",
+						"AA==",
+						"AAAAAA==",
+						"AAAAAA==",
+						"AAAAAA==",
+						"AAAAAA=="
+					],
+					"Model": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.Model_0",
+					"LevelBuildDataId": {
+						"A": 145828707,
+						"B": 1299440587,
+						"C": -1861870431,
+						"D": -325025011
+					},
+					"WorldSettings": "uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.LyraWorldSettings",
+					"__IndirectlyReferenced": [
+						{
+							"__UObject": {
+								"Name": "Brush",
+								"Class": "uobject:/Script/Engine.Model",
+								"Flags": 8
+							},
+							"__SerialData": [
+								false,
+								"AA==",
+								"AA==",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAAAA=",
+								"AAAAAAAAYEA=",
+								"AAAAAAAAYEA=",
+								"AAAAAAAAYEA=",
+								"qkxY6Hq2a0A=",
+								"DAAAAA==",
+								"AAAAAA==",
+								"DAAAAA==",
+								"AAAAAA==",
+								"QAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"GAAAAA==",
+								"AAAAAA==",
+								"BAAAAA==",
+								"uobject:/Game/UserFiles/Maps/LV_Map1.LV_Map1:PersistentLevel.Polys_1",
+								"BAAAAA==",
+								"AAAAAA==",
+								"BAAAAA==",
+								"AAAAAA==",
+								true,
+								true,
+								"CAAAAA==",
+								"AAAAAA==",
+								"c+jN4w==",
+								"gfA3WA==",
+								"sJ298w==",
+								"oyBajg==",
+								"AAAAAA=="
+							]
+						},
+						{
+							"__UObject": {
+								"Name": "Polys_0",
+								"Class": "uobject:/Script/Engine.Polys",
+								"Flags": 8
+							},
+							"__SerialData": [
+								false,
+								"AAAAAA=="
+							]
+						},
+						{
+							"__UObject": {
+								"Name": "Polys_1",
+								"Class": "uobject:/Script/Engine.Polys",
+								"Flags": 8
+							},
+							"__SerialData": [
+								false,
+								"BgAAAA==",
+								"AAAAww==",
+								"AAAAww==",
+								"AAAAww==",
+								"AACAvw==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAvw==",
+								"BAAAAA==",
+								"AAAAwwAAAMMAAADDAAAAwwAAAMMAAABDAAAAwwAAAEMAAABDAAAAwwAAAEMAAADD",
+								"AAAAAA==",
+								"uobject:None",
+								"None",
+								"uobject:/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+								"/////w==",
+								"/////w==",
+								"AAAAQg==",
+								false,
+								false,
+								"AACAPw==",
+								false,
+								false,
+								"AAAAQQ==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AACAPw==",
+								"None",
+								"AAAAww==",
+								"AAAAQw==",
+								"AAAAww==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AAAAgA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAvw==",
+								"BAAAAA==",
+								"AAAAwwAAAEMAAADDAAAAwwAAAEMAAABDAAAAQwAAAEMAAABDAAAAQwAAAEMAAADD",
+								"AAAAAA==",
+								"uobject:None",
+								"None",
+								"uobject:/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+								"/////w==",
+								"/////w==",
+								"AAAAQg==",
+								false,
+								false,
+								"AACAPw==",
+								false,
+								false,
+								"AAAAQQ==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AACAPw==",
+								"None",
+								"AAAAQw==",
+								"AAAAQw==",
+								"AAAAww==",
+								"AACAPw==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAvw==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAvw==",
+								"BAAAAA==",
+								"AAAAQwAAAEMAAADDAAAAQwAAAEMAAABDAAAAQwAAAMMAAABDAAAAQwAAAMMAAADD",
+								"AAAAAA==",
+								"uobject:None",
+								"None",
+								"uobject:/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+								"/////w==",
+								"/////w==",
+								"AAAAQg==",
+								false,
+								false,
+								"AACAPw==",
+								false,
+								false,
+								"AAAAQQ==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AACAPw==",
+								"None",
+								"AAAAQw==",
+								"AAAAww==",
+								"AAAAww==",
+								"AAAAAA==",
+								"AACAvw==",
+								"AAAAAA==",
+								"AACAvw==",
+								"AAAAgA==",
+								"AAAAgA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAvw==",
+								"BAAAAA==",
+								"AAAAQwAAAMMAAADDAAAAQwAAAMMAAABDAAAAwwAAAMMAAABDAAAAwwAAAMMAAADD",
+								"AAAAAA==",
+								"uobject:None",
+								"None",
+								"uobject:/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+								"/////w==",
+								"/////w==",
+								"AAAAQg==",
+								false,
+								false,
+								"AACAPw==",
+								false,
+								false,
+								"AAAAQQ==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AACAPw==",
+								"None",
+								"AAAAww==",
+								"AAAAQw==",
+								"AAAAQw==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AACAPw==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AAAAAA==",
+								"BAAAAA==",
+								"AAAAwwAAAEMAAABDAAAAwwAAAMMAAABDAAAAQwAAAMMAAABDAAAAQwAAAEMAAABD",
+								"AAAAAA==",
+								"uobject:None",
+								"None",
+								"uobject:/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+								"/////w==",
+								"/////w==",
+								"AAAAQg==",
+								false,
+								false,
+								"AACAPw==",
+								false,
+								false,
+								"AAAAQQ==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AACAPw==",
+								"None",
+								"AAAAww==",
+								"AAAAww==",
+								"AAAAww==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAvw==",
+								"AACAPw==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AAAAAA==",
+								"AACAvw==",
+								"AAAAAA==",
+								"BAAAAA==",
+								"AAAAwwAAAMMAAADDAAAAwwAAAEMAAADDAAAAQwAAAEMAAADDAAAAQwAAAMMAAADD",
+								"AAAAAA==",
+								"uobject:None",
+								"None",
+								"uobject:/Engine/EngineMaterials/WorldGridMaterial.WorldGridMaterial",
+								"/////w==",
+								"/////w==",
+								"AAAAQg==",
+								false,
+								false,
+								"AACAPw==",
+								false,
+								false,
+								"AAAAQQ==",
+								"AAAAAA==",
+								"AACAPw==",
+								"AACAPw==",
+								"None"
+							]
+						}
+					]
+				},
+				"AAAAAA==",
+				"AAAAAA=="
+			],
+			"ThumbnailInfo": {
+				"__UObject": {
+					"Name": "WorldThumbnailInfo_0",
+					"Class": "uobject:/Script/UnrealEd.WorldThumbnailInfo",
+					"Flags": 8
+				}
+			},
+			"EditorViews": [
+				{
+					"CamPosition": {
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"CamRotation": {
+						"Pitch": 0,
+						"Yaw": 0,
+						"Roll": 0
+					},
+					"CamOrthoZoom": 10000,
+					"CamUpdated": false
+				},
+				{
+					"CamPosition": {
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"CamRotation": {
+						"Pitch": 0,
+						"Yaw": 0,
+						"Roll": 0
+					},
+					"CamOrthoZoom": 10000,
+					"CamUpdated": true
+				},
+				{
+					"CamPosition": {
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"CamRotation": {
+						"Pitch": 0,
+						"Yaw": 0,
+						"Roll": 0
+					},
+					"CamOrthoZoom": 10000,
+					"CamUpdated": true
+				},
+				{
+					"CamPosition": {
+						"X": 2563.0589399999999,
+						"Y": -1097.3666760000001,
+						"Z": 187.02881500000001
+					},
+					"CamRotation": {
+						"Pitch": -30.3399,
+						"Yaw": 260.65003000000002,
+						"Roll": 0
+					},
+					"CamOrthoZoom": 10000,
+					"CamUpdated": false
+				},
+				{
+					"CamPosition": {
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"CamRotation": {
+						"Pitch": 0,
+						"Yaw": 0,
+						"Roll": 0
+					},
+					"CamOrthoZoom": 10000,
+					"CamUpdated": true
+				},
+				{
+					"CamPosition": {
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"CamRotation": {
+						"Pitch": 0,
+						"Yaw": 0,
+						"Roll": 0
+					},
+					"CamOrthoZoom": 10000,
+					"CamUpdated": true
+				},
+				{
+					"CamPosition": {
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"CamRotation": {
+						"Pitch": 0,
+						"Yaw": 0,
+						"Roll": 0
+					},
+					"CamOrthoZoom": 10000,
+					"CamUpdated": false
+				},
+				{
+					"CamPosition": {
+						"X": 0,
+						"Y": 0,
+						"Z": 0
+					},
+					"CamRotation": {
+						"Pitch": 0,
+						"Yaw": 0,
+						"Roll": 0
+					},
+					"CamOrthoZoom": 10000,
+					"CamUpdated": false
+				}
+			]
+		}
+	],
+	"__PackageSummary": {
+		"__CustomVersions": [
+			{
+				"Key": "697DD581E64F41ABAA4A51ECBEB7B628",
+				"Version": 121
+			},
+			{
+				"Key": "59DA5D5212324948B878597870B8E98B",
+				"Version": 9
+			},
+			{
+				"Key": "D89B5E4224BD4D468412ACA8DF641779",
+				"Version": 56
+			},
+			{
+				"Key": "601D1886AC644F84AA16D3DE0DEAC7D6",
+				"Version": 207
+			},
+			{
+				"Key": "9C54D522A8264FBE9421074661B482D0",
+				"Version": 44
+			},
+			{
+				"Key": "9DFFBCD6494F0158E22112823C92A888",
+				"Version": 11
+			},
+			{
+				"Key": "1ED048F42F2E4C6889D053A4F18F102D",
+				"Version": 1
+			},
+			{
+				"Key": "CFFC743F43B04480939114DF171D2073",
+				"Version": 37
+			},
+			{
+				"Key": "E70863686B234C5884391B7016265E91",
+				"Version": 17
+			},
+			{
+				"Key": "12F88B9F88754AFCA67CD90C383ABD29",
+				"Version": 49
+			},
+			{
+				"Key": "5B4C06B724634AF8805BBF70CDF5D0DD",
+				"Version": 13
+			},
+			{
+				"Key": "29E575DDE0A346279D10D276232CDCEA",
+				"Version": 17
+			}
+		]
+	}
+}
