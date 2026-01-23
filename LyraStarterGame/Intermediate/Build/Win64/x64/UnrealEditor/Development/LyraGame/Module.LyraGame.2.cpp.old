@@ -78,7 +78,6 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Inventory/LyraInventoryItemDefinition.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Inventory/LyraInventoryItemInstance.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Inventory/LyraInventoryManagerComponent.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/LevelGen/levelGenCPP.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/LyraGameModule.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/LyraGameplayTags.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/LyraLogChannels.cpp"
@@ -92,3 +91,4 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Physics/PhysicalMaterialWithTags.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraCheatManager.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraDebugCameraController.cpp"
+#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraLocalPlayer.cpp"

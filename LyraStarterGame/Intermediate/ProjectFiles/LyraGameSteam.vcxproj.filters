@@ -8,7 +8,6 @@
     <None Include="..\..\Source\LyraGameSteam.Target.cs">
       <Filter>Source</Filter>
     </None>
-    <None Include="..\..\.vsconfig" />
     <None Include="..\..\README.md" />
     <Filter Include="Platforms">
       <UniqueIdentifier>{ED49A36C-4FD5-37E5-A2AC-E11BEF4F21CF}</UniqueIdentifier>
