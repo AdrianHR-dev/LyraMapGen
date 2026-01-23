@@ -2,6 +2,7 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraPlayerSpawningManagerComponent.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraPlayerStart.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraPlayerState.cpp"
+#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Private/LevelGeneratorCPP.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Replays/AsyncAction_QueryReplays.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Replays/LyraReplaySubsystem.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Settings/CustomSettings/LyraSettingAction_SafeZoneEditor.cpp"

@@ -92,5 +92,3 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraCheatManager.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraDebugCameraController.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraLocalPlayer.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraPlayerBotController.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Player/LyraPlayerController.cpp"

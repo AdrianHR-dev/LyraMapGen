@@ -148,11 +148,11 @@
 			"PhysicalMaterialWithTags.cpp.obj",
 			"LyraCheatManager.cpp.obj",
 			"LyraDebugCameraController.cpp.obj",
-			"LyraLocalPlayer.cpp.obj",
-			"LyraPlayerBotController.cpp.obj",
-			"LyraPlayerController.cpp.obj"
+			"LyraLocalPlayer.cpp.obj"
 		],
 		"Module.LyraGame.3.cpp.obj": [
+			"LyraPlayerBotController.cpp.obj",
+			"LyraPlayerController.cpp.obj",
 			"LyraPlayerSpawningManagerComponent.cpp.obj",
 			"LyraPlayerStart.cpp.obj",
 			"LyraPlayerState.cpp.obj",
@@ -202,7 +202,9 @@
 			"LyraTeamPrivateInfo.cpp.obj",
 			"LyraTeamPublicInfo.cpp.obj",
 			"LyraTeamStatics.cpp.obj",
-			"LyraTeamSubsystem.cpp.obj",
+			"LyraTeamSubsystem.cpp.obj"
+		],
+		"Module.LyraGame.4.cpp.obj": [
 			"LyraGameplayRpcRegistrationComponent.cpp.obj",
 			"LyraTestControllerBootTest.cpp.obj",
 			"MaterialProgressBar.cpp.obj",
@@ -213,9 +215,7 @@
 			"LyraWidgetFactory.cpp.obj",
 			"LyraWidgetFactory_Class.cpp.obj",
 			"LyraActionWidget.cpp.obj",
-			"LyraButtonBase.cpp.obj"
-		],
-		"Module.LyraGame.4.cpp.obj": [
+			"LyraButtonBase.cpp.obj",
 			"LyraConfirmationScreen.cpp.obj",
 			"LyraControllerDisconnectedScreen.cpp.obj",
 			"LyraLoadingScreenSubsystem.cpp.obj",
