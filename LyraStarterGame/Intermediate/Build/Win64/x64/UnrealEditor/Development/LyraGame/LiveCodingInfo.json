@@ -51,11 +51,11 @@
 			"LyraGlobalAbilitySystem.cpp.obj",
 			"LyraTaggedActor.cpp.obj",
 			"LyraGamePhaseAbility.cpp.obj",
-			"LyraGamePhaseSubsystem.cpp.obj",
-			"LyraAnimInstance.cpp.obj",
-			"LyraAudioMixEffectsSubsystem.cpp.obj"
+			"LyraGamePhaseSubsystem.cpp.obj"
 		],
 		"Module.LyraGame.2.cpp.obj": [
+			"LyraAnimInstance.cpp.obj",
+			"LyraAudioMixEffectsSubsystem.cpp.obj",
 			"LyraAudioSettings.cpp.obj",
 			"LyraCameraComponent.cpp.obj",
 			"LyraCameraMode.cpp.obj",
@@ -144,13 +144,13 @@
 			"LyraVerbMessageReplication.cpp.obj",
 			"LyraMemoryDebugCommands.cpp.obj",
 			"LyraPerformanceSettings.cpp.obj",
-			"LyraPerformanceStatSubsystem.cpp.obj",
+			"LyraPerformanceStatSubsystem.cpp.obj"
+		],
+		"Module.LyraGame.3.cpp.obj": [
 			"PhysicalMaterialWithTags.cpp.obj",
 			"LyraCheatManager.cpp.obj",
 			"LyraDebugCameraController.cpp.obj",
-			"LyraLocalPlayer.cpp.obj"
-		],
-		"Module.LyraGame.3.cpp.obj": [
+			"LyraLocalPlayer.cpp.obj",
 			"LyraPlayerBotController.cpp.obj",
 			"LyraPlayerController.cpp.obj",
 			"LyraPlayerSpawningManagerComponent.cpp.obj",
@@ -195,16 +195,16 @@
 			"AsyncAction_ObserveTeam.cpp.obj",
 			"AsyncAction_ObserveTeamColors.cpp.obj",
 			"LyraTeamAgentInterface.cpp.obj",
-			"LyraTeamCheats.cpp.obj",
+			"LyraTeamCheats.cpp.obj"
+		],
+		"Module.LyraGame.4.cpp.obj": [
 			"LyraTeamCreationComponent.cpp.obj",
 			"LyraTeamDisplayAsset.cpp.obj",
 			"LyraTeamInfoBase.cpp.obj",
 			"LyraTeamPrivateInfo.cpp.obj",
 			"LyraTeamPublicInfo.cpp.obj",
 			"LyraTeamStatics.cpp.obj",
-			"LyraTeamSubsystem.cpp.obj"
-		],
-		"Module.LyraGame.4.cpp.obj": [
+			"LyraTeamSubsystem.cpp.obj",
 			"LyraGameplayRpcRegistrationComponent.cpp.obj",
 			"LyraTestControllerBootTest.cpp.obj",
 			"MaterialProgressBar.cpp.obj",

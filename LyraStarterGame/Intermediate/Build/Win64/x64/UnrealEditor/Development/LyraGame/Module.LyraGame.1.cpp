@@ -49,5 +49,3 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/LyraTaggedActor.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Phases/LyraGamePhaseAbility.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Phases/LyraGamePhaseSubsystem.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Animation/LyraAnimInstance.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Audio/LyraAudioMixEffectsSubsystem.cpp"
