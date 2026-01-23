@@ -312,6 +312,7 @@
 /I "Runtime/StudioTelemetry/Public"
 /I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Intermediate/Build/Win64/UnrealEditor/Inc/LyraGame/UHT"
 /I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame"
+/I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Public"
 /I "../Intermediate/Build/Win64/UnrealEditor/Inc/AIModule/UHT"
 /I "Runtime/AIModule/Classes"
 /I "Runtime/AIModule/Public"

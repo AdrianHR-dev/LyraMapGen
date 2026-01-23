@@ -323,6 +323,7 @@
 /I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Intermediate/Build/Win64/UnrealEditor/Inc/LyraGame/UHT"
 /I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame"
 /I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source"
+/I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Public"
 /I "../Plugins/Runtime/ModularGameplay/Intermediate/Build/Win64/UnrealEditor/Inc/ModularGameplay/UHT"
 /I "../Plugins/Runtime/ModularGameplay/Source"
 /I "../Plugins/Runtime/ModularGameplay/Source/ModularGameplay/Public"

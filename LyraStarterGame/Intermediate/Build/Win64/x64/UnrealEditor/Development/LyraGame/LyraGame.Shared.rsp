@@ -1,4 +1,5 @@
 /I "."
+/I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Private"
 /I "../Intermediate/Build/Win64/UnrealEditor/Inc/InputCore/UHT"
 /I "Runtime/InputCore/Classes"
 /I "Runtime/InputCore/Public"
@@ -359,6 +360,7 @@
 /I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Intermediate/Build/Win64/UnrealEditor/Inc/LyraGame/UHT"
 /I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame"
 /I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source"
+/I "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/Public"
 /I "../Plugins/Runtime/GameplayAbilities/Intermediate/Build/Win64/UnrealEditor/Inc/GameplayAbilities/UHT"
 /I "../Plugins/Runtime/GameplayAbilities/Source"
 /I "../Plugins/Runtime/GameplayAbilities/Source/GameplayAbilities/Public"
