@@ -2,6 +2,7 @@
 	"RemapUnityFiles": 
 	{
 		"Module.LyraGame.1.cpp.obj": [
+			"GenMap.gen.cpp.obj",
 			"IActorIndicatorWidget.gen.cpp.obj",
 			"IInteractableTarget.gen.cpp.obj",
 			"IInteractionInstigator.gen.cpp.obj",
@@ -42,7 +43,9 @@
 			"LyraHealExecution.cpp.obj",
 			"LyraAbilitySet.cpp.obj",
 			"LyraAbilitySourceInterface.cpp.obj",
-			"LyraAbilitySystemComponent.cpp.obj",
+			"LyraAbilitySystemComponent.cpp.obj"
+		],
+		"Module.LyraGame.2.cpp.obj": [
 			"LyraAbilitySystemGlobals.cpp.obj",
 			"LyraAbilityTagRelationshipMapping.cpp.obj",
 			"LyraGameplayAbilityTargetData_SingleTargetHit.cpp.obj",
@@ -51,9 +54,7 @@
 			"LyraGlobalAbilitySystem.cpp.obj",
 			"LyraTaggedActor.cpp.obj",
 			"LyraGamePhaseAbility.cpp.obj",
-			"LyraGamePhaseSubsystem.cpp.obj"
-		],
-		"Module.LyraGame.2.cpp.obj": [
+			"LyraGamePhaseSubsystem.cpp.obj",
 			"LyraAnimInstance.cpp.obj",
 			"LyraAudioMixEffectsSubsystem.cpp.obj",
 			"LyraAudioSettings.cpp.obj",
@@ -134,7 +135,9 @@
 			"IPickupable.cpp.obj",
 			"LyraInventoryItemDefinition.cpp.obj",
 			"LyraInventoryItemInstance.cpp.obj",
-			"LyraInventoryManagerComponent.cpp.obj",
+			"LyraInventoryManagerComponent.cpp.obj"
+		],
+		"Module.LyraGame.3.cpp.obj": [
 			"LyraGameModule.cpp.obj",
 			"LyraGameplayTags.cpp.obj",
 			"LyraLogChannels.cpp.obj",
@@ -144,9 +147,7 @@
 			"LyraVerbMessageReplication.cpp.obj",
 			"LyraMemoryDebugCommands.cpp.obj",
 			"LyraPerformanceSettings.cpp.obj",
-			"LyraPerformanceStatSubsystem.cpp.obj"
-		],
-		"Module.LyraGame.3.cpp.obj": [
+			"LyraPerformanceStatSubsystem.cpp.obj",
 			"PhysicalMaterialWithTags.cpp.obj",
 			"LyraCheatManager.cpp.obj",
 			"LyraDebugCameraController.cpp.obj",
@@ -156,6 +157,7 @@
 			"LyraPlayerSpawningManagerComponent.cpp.obj",
 			"LyraPlayerStart.cpp.obj",
 			"LyraPlayerState.cpp.obj",
+			"GenMap.cpp.obj",
 			"LevelGeneratorCPP.cpp.obj",
 			"AsyncAction_QueryReplays.cpp.obj",
 			"LyraReplaySubsystem.cpp.obj",
@@ -188,16 +190,16 @@
 			"LyraGameEngine.cpp.obj",
 			"LyraGameInstance.cpp.obj",
 			"LyraGameSession.cpp.obj",
-			"LyraReplicationGraph.cpp.obj",
+			"LyraReplicationGraph.cpp.obj"
+		],
+		"Module.LyraGame.4.cpp.obj": [
 			"LyraReplicationGraphSettings.cpp.obj",
 			"LyraSignificanceManager.cpp.obj",
 			"LyraSystemStatics.cpp.obj",
 			"AsyncAction_ObserveTeam.cpp.obj",
 			"AsyncAction_ObserveTeamColors.cpp.obj",
 			"LyraTeamAgentInterface.cpp.obj",
-			"LyraTeamCheats.cpp.obj"
-		],
-		"Module.LyraGame.4.cpp.obj": [
+			"LyraTeamCheats.cpp.obj",
 			"LyraTeamCreationComponent.cpp.obj",
 			"LyraTeamDisplayAsset.cpp.obj",
 			"LyraTeamInfoBase.cpp.obj",

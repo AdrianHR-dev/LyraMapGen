@@ -158,6 +158,7 @@
   <ItemGroup>
     <None Include="..\..\LyraStarterGame.uproject"/>
     <None Include="..\..\Source\LyraServerSteamEOS.Target.cs"/>
+    <None Include="..\..\.vsconfig"/>
     <None Include="..\..\README.md"/>
     <None Include="..\..\Platforms\Android\readme.txt"/>
     <None Include="..\..\Platforms\IOS\readme.txt"/>

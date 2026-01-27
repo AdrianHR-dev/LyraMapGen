@@ -16,38 +16,16 @@
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
-// ********** Begin ScriptStruct FTile *************************************************************
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_11_GENERATED_BODY \
-	friend struct Z_Construct_UScriptStruct_FTile_Statics; \
-	LYRAGAME_API static class UScriptStruct* StaticStruct();
-
-
-struct FTile;
-// ********** End ScriptStruct FTile ***************************************************************
-
-// ********** Begin ScriptStruct FInnerArray *******************************************************
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_47_GENERATED_BODY \
-	friend struct Z_Construct_UScriptStruct_FInnerArray_Statics; \
-	LYRAGAME_API static class UScriptStruct* StaticStruct();
-
-
-struct FInnerArray;
-// ********** End ScriptStruct FInnerArray *********************************************************
-
 // ********** Begin Class ALevelGeneratorCPP *******************************************************
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_72_RPC_WRAPPERS_NO_PURE_DECLS \
-	DECLARE_FUNCTION(execSpawnRules); \
-	DECLARE_FUNCTION(execBombRules); \
-	DECLARE_FUNCTION(execWallRules); \
-	DECLARE_FUNCTION(execWallCount); \
-	DECLARE_FUNCTION(execFitnessFunction); \
-	DECLARE_FUNCTION(execRegenMap); \
-	DECLARE_FUNCTION(execInitMap);
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_15_RPC_WRAPPERS_NO_PURE_DECLS \
+	DECLARE_FUNCTION(execAnalyseMaps); \
+	DECLARE_FUNCTION(execEvolveMaps); \
+	DECLARE_FUNCTION(execPopulateMaps);
 
 
 LYRAGAME_API UClass* Z_Construct_UClass_ALevelGeneratorCPP_NoRegister();
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_72_INCLASS_NO_PURE_DECLS \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_15_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesALevelGeneratorCPP(); \
 	friend struct Z_Construct_UClass_ALevelGeneratorCPP_Statics; \
@@ -58,7 +36,7 @@ public: \
 	DECLARE_SERIALIZER(ALevelGeneratorCPP)
 
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_72_ENHANCED_CONSTRUCTORS \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_15_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	ALevelGeneratorCPP(ALevelGeneratorCPP&&) = delete; \
 	ALevelGeneratorCPP(const ALevelGeneratorCPP&) = delete; \
@@ -68,13 +46,13 @@ public: \
 	NO_API virtual ~ALevelGeneratorCPP();
 
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_69_PROLOG
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_72_GENERATED_BODY \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_12_PROLOG
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_15_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_72_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_72_INCLASS_NO_PURE_DECLS \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_72_ENHANCED_CONSTRUCTORS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_15_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_15_INCLASS_NO_PURE_DECLS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_15_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

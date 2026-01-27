@@ -980,6 +980,7 @@
     <None Include="..\..\Source\LyraEditor.Target.cs"/>
     <None Include="..\..\Source\LyraGame.Target.cs"/>
     <None Include="..\..\Source\LyraServer.Target.cs"/>
+    <None Include="..\..\.vsconfig"/>
     <None Include="..\..\README.md"/>
     <None Include="..\..\Platforms\Android\readme.txt"/>
     <None Include="..\..\Platforms\IOS\readme.txt"/>
@@ -2349,10 +2350,15 @@
       <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_17)</ForcedIncludeFiles>
     </ClCompile>
     <ClInclude Include="..\..\Source\LyraGame\Player\LyraPlayerState.h"/>
+    <ClCompile Include="..\..\Source\LyraGame\Private\GenMap.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_17)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_17)</ForcedIncludeFiles>
+    </ClCompile>
     <ClCompile Include="..\..\Source\LyraGame\Private\LevelGeneratorCPP.cpp">
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_17)</AdditionalIncludeDirectories>
       <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_17)</ForcedIncludeFiles>
     </ClCompile>
+    <ClInclude Include="..\..\Source\LyraGame\Public\GenMap.h"/>
     <ClInclude Include="..\..\Source\LyraGame\Public\LevelGeneratorCPP.h"/>
     <ClCompile Include="..\..\Source\LyraGame\Replays\AsyncAction_QueryReplays.cpp">
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_17)</AdditionalIncludeDirectories>

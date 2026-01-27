@@ -27,545 +27,68 @@ void ALevelGeneratorCPP::Tick(float DeltaTime)
 
 }
 
-void ALevelGeneratorCPP::InitMap()
+void ALevelGeneratorCPP::PopulateMaps()
 {
-	// Generate a random tile map
-	int randomNum = 0;
-	int numBombs = 0;
-	bool tilePlaced = false;
+	//Create 10 empty maps
+	for (int i = 0; i < 10; i++)
+	{
+		FVector Location(0.0f, 0.0f, -200 *(i+1));
+		FRotator Rotation(0.0f, 0.0f, 0.0f);
+		m_maps.Add(GetWorld()->SpawnActor<AGenMap>(Location, Rotation));
+	}
 
-	//Fill arrays
-	m_tileMap.SetNum(10);
+	//Fill each map randomly
+	for (int i = 0; i < 10; i++)
+	{
+		m_maps[i]->InitMap();
+	}
+
+
+}
+
+void ALevelGeneratorCPP::AnalyseMaps()
+{
+	int highestFitness = 0;
+	int fittestIndex = 0;
+
+	//Find fitness of each map
+	for (int i = 0; i < 10; i++)
+	{
+		if (m_maps[i]->FitnessFunction() > highestFitness)
+		{
+			highestFitness = m_maps[i]->fitness;
+			fittestIndex = i;
+		}
+	}
+
+	m_finalMap = m_maps[fittestIndex];
 
 	for (int i = 0; i < 10; i++)
 	{
-		m_tileMap[i].SetInnerNum(10);
+		m_maps[i] = m_maps[fittestIndex];
 	}
 
-	//SET OUTER WALL INITIALLY
-	for (int i = 0; i < 10; i++)
+}
+
+bool ALevelGeneratorCPP::EvolveMaps()
+{
+	
+	//Run for 100 generations
+
+	for (int i = 0; i < 100; i++)
 	{
 		for (int j = 0; j < 10; j++)
 		{
-			//All tiles except spawns and borders to be initialised as unprotected
-			m_tileMap[i].GetTileAt(j)->SetProtect(false);
-
-			if (i == 0 || j == 0 || i == 9 || j == 9)
-			{
-				//Outer wall set and protected
-				m_tileMap[i].GetTileAt(j)->SetType(1);
-				m_tileMap[i].GetTileAt(j)->SetProtect(true);
-
-
-			}
+			m_maps[j]->RegenMap();
 		}
+
+		AnalyseMaps();
 	}
 
-	//SET SPAWNS (map currently hardcoded to 10x10)
-	m_tileMap[1].GetTileAt(1)->SetType(3);
-	m_tileMap[1].GetTileAt(1)->SetProtect(true);
+	//Return a bool upon completion
 
-	m_tileMap[8].GetTileAt(8)->SetType(3);
-	m_tileMap[8].GetTileAt(8)->SetProtect(true);
-
-	//For each tile, randomise tile type
-	for (int i = 0; i < 10; i++)
-	{
-		for (int j = 0; j < 10; j++)
-		{
-			if (m_tileMap[i].GetTileAt(j)->GetProtect() == false)
-			{
-				tilePlaced = false;
-
-				while (tilePlaced == false)
-				{
-					randomNum = UKismetMathLibrary::RandomInteger(100) + 1;
-
-					if (randomNum <= 5 && numBombs != 2)
-					{
-						numBombs++;
-						tilePlaced = true;
-
-						m_tileMap[i].GetTileAt(j)->SetType(2);
-					}
-
-					else if (randomNum <= 30)
-					{
-						tilePlaced = true;
-						m_tileMap[i].GetTileAt(j)->SetType(1);
-					}
-
-					else
-					{
-						tilePlaced = true;
-						m_tileMap[i].GetTileAt(j)->SetType(0);
-					}
-
-				}
-
-
-			}
-		}
-	}
-
-	//All tiles initially protected; protection removed based on fit func resolution
-	for (int i = 0; i < 10; i++)
-	{
-		for (int j = 0; j < 10; j++)
-		{
-			m_tileMap[i].GetTileAt(j)->SetProtect(true);
-		}
-	}
-
-	FitnessFunction();
-
-	RegenMap();
+	return true;
 }
-
-void ALevelGeneratorCPP::RegenMap()
-{
-	int randomNum = 0;
-	int numBombs = 0;
-	bool tilePlaced = false;
-
-	//SET OUTER WALL INITIALLY
-	for (int i = 0; i < 10; i++)
-	{
-		for (int j = 0; j < 10; j++)
-		{
-
-			if (i == 0 || j == 0 || i == 9 || j == 9)
-			{
-				//Outer wall set and protected
-				m_tileMap[i].GetTileAt(j)->SetType(1);
-				m_tileMap[i].GetTileAt(j)->SetProtect(true);
-
-			}
-		}
-	}
-
-	//SET SPAWNS (map currently hardcoded to 10x10)
-	m_tileMap[1].GetTileAt(1)->SetType(3);
-	m_tileMap[1].GetTileAt(1)->SetProtect(true);
-
-	m_tileMap[8].GetTileAt(8)->SetType(3);
-	m_tileMap[8].GetTileAt(8)->SetProtect(true);
-
-	//For each tile, randomise tile type
-	for (int i = 0; i < 10; i++)
-	{
-		for (int j = 0; j < 10; j++)
-		{
-			if (m_tileMap[i].GetTileAt(j)->GetProtect() == false)
-			{
-				tilePlaced = false;
-
-				while (tilePlaced == false)
-				{
-					randomNum = UKismetMathLibrary::RandomInteger(100) + 1;
-
-					if (randomNum <= 5 && numBombs != 2)
-					{
-						numBombs++;
-						tilePlaced = true;
-
-						m_tileMap[i].GetTileAt(j)->SetType(2);
-					}
-
-					else if (randomNum <= 30)
-					{
-						tilePlaced = true;
-						m_tileMap[i].GetTileAt(j)->SetType(1);
-					}
-
-					else
-					{
-						tilePlaced = true;
-						m_tileMap[i].GetTileAt(j)->SetType(0);
-					}
-
-				}
-
-
-			}
-		}
-	}
-}
-
-int ALevelGeneratorCPP::FitnessFunction()
-{
-	fitness = 1;
-	int bombCount = 0;
-	int spawnCount = 0;
-
-	for (int i = 0; i < 10; i++)
-	{
-		for (int j = 0; j < 10; j++)
-		{
-			//All tiles protected before selecting tiles to replace
-
-			//Identify tile to replace
-			if (fitness != 0)
-			{
-				switch (m_tileMap[i].GetTileAt(j)->GetType())
-				{
-
-				case(1):
-				{
-					WallRules(i, j);
-				};	break;
-
-				case(2):
-				{
-					BombRules(i, j);
-					bombCount = bombCount + 1;
-				};	break;
-
-
-				case(3):
-				{
-					SpawnRules(i, j);
-				};	break;
-
-				}
-			}
-		}
-	}
-
-	if (bombCount != 2)
-	{
-		fitness = 0;
-	}
-
-	return fitness;
-}
-
-int ALevelGeneratorCPP::WallCount(int x, int y)
-{
-	//Count walls surrounding tile
-	int count = 0;
-
-	if (m_tileMap[x].GetTileAt(y - 1)->GetType() == 1)
-	{
-		count = count + 1;
-	}
-
-	if (m_tileMap[x-1].GetTileAt(y)->GetType() == 1)
-	{
-		count = count + 1;
-	}
-
-	if (m_tileMap[x + 1].GetTileAt(y)->GetType() == 1)
-	{
-		count = count + 1;
-	}
-
-	if (m_tileMap[x].GetTileAt(y + 1)->GetType() == 1)
-	{
-		count = count + 1;
-	}
-
-
-
-	return count;
-
-}
-
-void ALevelGeneratorCPP::BombRules(int x, int y)
-{
-	int walls = WallCount(x, y);
-
-	//If tile surrounded by too many walls, fitness is 0, tiles unprotected
-	if (walls > 2)
-	{
-
-		fitness = fitness - 5;
-	}
-
-	else
-	{
-		fitness = fitness + 5;
-	}
-
-	//Bomb must NOT be near other bomb
-
-	//Horizontal checks
-	if (m_tileMap[x].GetTileAt(y+1)->GetType() == 2 || m_tileMap[x+1].GetTileAt(y)->GetType() == 2 || m_tileMap[x].GetTileAt(y-1)->GetType() == 2 || m_tileMap[x-1].GetTileAt(y)->GetType() == 2)
-	{
-		fitness = 0;
-
-	}
-
-	//Diagonal checks
-	if (m_tileMap[x+1].GetTileAt(y+1)->GetType() == 2 || m_tileMap[x+1].GetTileAt(y-1)->GetType() == 2 || m_tileMap[x-1].GetTileAt(y-1)->GetType() == 2 || m_tileMap[x-1].GetTileAt(y+1)->GetType() == 2)
-	{
-		fitness = 0;
-
-	}
-
-	if (x == 1 || y == 1 || x == 8 || y == 8)
-	{
-		//Bomb should not be flush with wall of such small map
-		fitness = fitness - 10;
-
-	}
-
-}
-
-void ALevelGeneratorCPP::WallRules(int x, int y)
-{
-	//Check if column is fully walls Should not happen outside of maps outer edge, as this would guarantee a map split
-	if (x == 0)
-	{
-		int numWalls = 0;
-
-		for (int i = 0; i < 10; i++)
-		{
-			if (m_tileMap[x + i].GetTileAt(y)->GetType() == 1)
-			{
-				numWalls = numWalls + 1;
-			}
-		}
-
-		//Check wall count, determine fitness update
-		if (numWalls > 7)
-		{
-			fitness = fitness - 10;
-
-			for (int j = 0; j < 10; j++)
-			{
-				m_tileMap[x + j].GetTileAt(y)->SetProtect(false);
-			}
-		}
-
-		else if (numWalls < 4)
-		{
-			fitness = fitness + 10;
-
-
-		}
-
-		else
-		{
-			fitness = fitness + 4;
-		}
-	}
-
-	//Check if column is fully walls Should not happen outside of maps outer edge, as this would guarantee a map split
-	if (y == 0)
-	{
-		int numWalls = 0;
-
-		for (int i = 0; i < 10; i++)
-		{
-			if (m_tileMap[x].GetTileAt(y + i)->GetType() == 1)
-			{
-				numWalls = numWalls + 1;
-			}
-
-		}
-
-		//Check wall count, determine fitness update
-		if (numWalls > 7)
-		{
-			fitness = fitness - 10;
-			for (int j = 0; j < 10; j++)
-			{
-				m_tileMap[x].GetTileAt(y + j)->SetProtect(false);
-			}
-		}
-
-		else if (numWalls < 4)
-		{
-			fitness = fitness + 10;
-		}
-
-		else
-		{
-			fitness = fitness + 4;
-		}
-	}
-}
-
-
-
-void ALevelGeneratorCPP::SpawnRules(int x, int y)
-{
-	//Check if spawn is trapped
-	if (WallCount(x, y) > 2)
-	{
-		fitness = 0;
-		m_tileMap[x].GetTileAt(y+1)->SetProtect(false);
-		m_tileMap[x].GetTileAt(y+1)->SetProtect(false);
-		m_tileMap[x-1].GetTileAt(y)->SetProtect(false);
-		m_tileMap[x+1].GetTileAt(y)->SetProtect(false);
-	}
-
-	//Check if bomb near spawn
-	if (m_tileMap[x].GetTileAt(y - 1)->GetType() == 2 || m_tileMap[x].GetTileAt(y + 1)->GetType() == 2 || m_tileMap[x + 1].GetTileAt(y)->GetType() == 2 || m_tileMap[x - 1].GetTileAt(y)->GetType() == 2)
-	{
-		fitness = 0;
-		m_tileMap[x].GetTileAt(y + 1)->SetProtect(false);
-		m_tileMap[x].GetTileAt(y + 1)->SetProtect(false);
-		m_tileMap[x - 1].GetTileAt(y)->SetProtect(false);
-		m_tileMap[x + 1].GetTileAt(y)->SetProtect(false);
-	}
-
-	//Diagonal checks
-	if (m_tileMap[x - 1].GetTileAt(y - 1)->GetType() == 2 || m_tileMap[x - 1].GetTileAt(y + 1)->GetType() == 2 || m_tileMap[x + 1].GetTileAt(y - 1)->GetType() == 2 || m_tileMap[x + 1].GetTileAt(y + 1)->GetType() == 2)
-	{
-		fitness = 0;
-
-		m_tileMap[x + 1].GetTileAt(y + 1)->SetProtect(false);
-		m_tileMap[x - 1].GetTileAt(y + 1)->SetProtect(false);
-		m_tileMap[x - 1].GetTileAt(y - 1)->SetProtect(false);
-		m_tileMap[x + 1].GetTileAt(y - 1)->SetProtect(false);
-	}
-
-	if (fitness != 0)
-	{
-		int sightLineType = 3;
-		int ind = 1;
-
-		//Check sight lines
-		if (x == 1)
-		{
-			//Check for straight view of bomb on x axis
-			while (sightLineType != 1 && sightLineType != 2 && ind < 9)
-			{
-				sightLineType = m_tileMap[x + ind].GetTileAt(y)->GetType();
-
-				if (sightLineType == 2)
-				{
-					fitness = fitness - 5;
-					//If bomb is in direct line of spawn, row is to be replaced. Set tiles as unprotected 
-					for (int i = 0; i < 10; i++)
-					{
-						m_tileMap[i].GetTileAt(y)->SetProtect(false);
-					}
-				}
-
-				ind = ind + 1;
-			}
-
-			//Sight line obscured, fitness boost
-			if (sightLineType != 2)
-			{
-				for (int i = 0; i < 10; i++)
-				{
-					m_tileMap[i].GetTileAt(y)->SetProtect(true);
-				}
-
-				fitness = fitness + 20;
-
-			}
-
-			//Check column
-			sightLineType = 3;
-			ind = 1;
-
-			//Check for straight view of bomb on y axis
-			while (sightLineType != 1 && sightLineType != 2 && ind < 9)
-			{
-				sightLineType = m_tileMap[x].GetTileAt(y + ind)->GetType();
-
-				if (sightLineType == 2)
-				{
-					fitness = fitness - 5;
-					//If bomb is in direct line of spawn, row is to be replaced. Set tiles as unprotected
-					for (int i = 0; i < 10; i++)
-					{
-						m_tileMap[x].GetTileAt(i)->SetProtect(false);
-
-					}
-				}
-
-				ind = ind + 1;
-			}
-
-			//Fitness boost for no direct bomb sightline
-			if (sightLineType != 2)
-			{
-				for (int i = 0; i < 10; i++)
-				{
-					m_tileMap[x].GetTileAt(i)->SetProtect(true);
-				}
-
-				fitness = fitness + 20;
-
-			}
-		}
-
-		else
-		{
-			//Check for straight view of bomb on x axis
-			while (sightLineType != 1 && sightLineType != 2 && ind < 9)
-			{
-				sightLineType = m_tileMap[x - ind].GetTileAt(y)->GetType();
-
-				if (sightLineType == 2)
-				{
-					fitness = fitness - 5;
-					//If bomb is in direct line of spawn, row is to be replaced. Set tiles as unprotected 
-					for (int i = 0; i < 10; i++)
-					{
-						m_tileMap[i].GetTileAt(y)->SetProtect(false);
-					}
-				}
-
-				ind = ind - 1;
-			}
-
-			//Sight line obscured, fitness boost and tiles protected
-			if (sightLineType != 2)
-			{
-				for (int i = 0; i < 10; i++)
-				{
-					m_tileMap[i].GetTileAt(y)->SetProtect(true);
-				}
-
-				fitness = fitness + 20;
-
-			}
-
-			//Check column
-			sightLineType = 3;
-			ind = 1;
-
-			//Check for straight view of bomb on y axis
-			while (sightLineType != 1 && sightLineType != 2 && ind < 9)
-			{
-				sightLineType = m_tileMap[x].GetTileAt(y - ind)->GetType();
-
-				if (sightLineType == 2)
-				{
-					fitness = fitness - 5;
-					//If bomb is in direct line of spawn, row is to be replaced. Set tiles as unprotected and fitness 0
-					for (int i = 0; i < 10; i++)
-					{
-						m_tileMap[x].GetTileAt(i)->SetProtect(false);
-
-					}
-				}
-
-				ind = ind + 1;
-			}
-
-			if (sightLineType != 2)
-			{
-				for (int i = 0; i < 10; i++)
-				{
-					m_tileMap[x].GetTileAt(i)->SetProtect(true);
-				}
-
-				fitness = fitness + 20;
-
-			}
-		}
-
-	}
-}
-
 
 
 
