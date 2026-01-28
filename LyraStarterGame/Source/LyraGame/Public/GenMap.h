@@ -83,8 +83,8 @@ public:
 	UFUNCTION(BlueprintCallable) void BombRules(int x, int y);
 	UFUNCTION(BlueprintCallable) void SpawnRules(int x, int y);
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length = 20;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int breadth = 20;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length = 10;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int breadth = 10;
 
 protected:
 	// Called when the game starts or when spawned

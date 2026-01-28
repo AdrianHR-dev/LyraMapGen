@@ -32,6 +32,7 @@ void AGenMap::InitMap()
 	int randomNum = 0;
 	int numBombs = 0;
 	bool tilePlaced = false;
+	int bombRadius = length / 2;
 
 	//Fill arrays
 	m_tileMap.SetNum(length);
@@ -80,7 +81,7 @@ void AGenMap::InitMap()
 				{
 					randomNum = UKismetMathLibrary::RandomInteger(100) + 1;
 
-					if (randomNum <= 3 && numBombs != 2)
+					if (randomNum <= 20 && numBombs != 2 && bombRadius - i > 0 && bombRadius + i < length && bombRadius - j > 0 && bombRadius + j < length)
 					{
 						numBombs++;
 						tilePlaced = true;
@@ -88,7 +89,7 @@ void AGenMap::InitMap()
 						m_tileMap[i].GetTileAt(j)->SetType(2);
 					}
 
-					else if (randomNum <= 20)
+					else if (randomNum <= 40)
 					{
 						tilePlaced = true;
 						m_tileMap[i].GetTileAt(j)->SetType(1);
@@ -123,6 +124,7 @@ void AGenMap::RegenMap()
 	int randomNum = 0;
 	int numBombs = 0;
 	bool tilePlaced = false;
+	int bombRadius = length / 2;
 
 	//SET OUTER WALL INITIALLY
 	for (int i = 0; i < length; i++)
@@ -160,7 +162,7 @@ void AGenMap::RegenMap()
 				{
 					randomNum = UKismetMathLibrary::RandomInteger(100) + 1;
 
-					if (randomNum <= 3 && numBombs != 2)
+					if (randomNum <= 20 && numBombs != 2 && bombRadius - i > 0 && bombRadius + i < length && bombRadius - j > 0 && bombRadius + j < length)
 					{
 						numBombs++;
 						tilePlaced = true;
@@ -168,7 +170,7 @@ void AGenMap::RegenMap()
 						m_tileMap[i].GetTileAt(j)->SetType(2);
 					}
 
-					else if (randomNum <= 20)
+					else if (randomNum <= 40)
 					{
 						tilePlaced = true;
 						m_tileMap[i].GetTileAt(j)->SetType(1);
