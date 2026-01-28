@@ -71,11 +71,10 @@ void ALevelGeneratorCPP::AnalyseMaps()
 
 bool ALevelGeneratorCPP::EvolveMaps()
 {
-	
-	//Run for 100 generations
 
-	for (int i = 0; i < 200; i++)
-		{ 
+	for (int i = 0; i < 100; i++)
+	{
+
 		for (int j = 0; j < 10; j++)
 		{
 			m_maps[j]->RegenMap();
