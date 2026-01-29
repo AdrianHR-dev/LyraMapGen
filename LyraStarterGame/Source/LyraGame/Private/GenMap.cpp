@@ -29,9 +29,9 @@ void AGenMap::Tick(float DeltaTime)
 void AGenMap::InitMap()
 {
 	// Generate a random tile map
-	int randomNum = 0;
 	int numBombs = 0;
 	bool tilePlaced = false;
+	int bomgRange = length/2;
 
 	//Fill arrays
 	m_tileMap.SetNum(length);
@@ -41,7 +41,7 @@ void AGenMap::InitMap()
 		m_tileMap[i].SetInnerNum(breadth);
 	}
 
-	//SET OUTER WALL INITIALLY
+	//SET OUTER WALL AND BOMBS INITIALLY
 	for (int i = 0; i < length; i++)
 	{
 		for (int j = 0; j < breadth; j++)
@@ -49,16 +49,33 @@ void AGenMap::InitMap()
 			//All tiles except spawns and borders to be initialised as unprotected
 			m_tileMap[i].GetTileAt(j)->SetProtect(false);
 
+			//PLACE WALLS
 			if (i == 0 || j == 0 || i == breadth - 1 || j == breadth - 1)
 			{
 				//Outer wall set and protected
 				m_tileMap[i].GetTileAt(j)->SetType(1);
 				m_tileMap[i].GetTileAt(j)->SetProtect(true);
-
-
 			}
+
 		}
 	}
+
+	//SPAWN BOMBS IN RANDOM CENTRAL LOCATIONS
+	int randomNum = 0;
+	int rand2 = 0;
+
+	for (int i = 0; i < 2; i++)
+	{
+		//Calculate a random central location to place bomb
+		randomNum = UKismetMathLibrary::RandomInteger((length/2)) + ((length / 4 ));
+		rand2 = UKismetMathLibrary::RandomInteger((length / 2)) + ((length/4));
+
+		m_tileMap[randomNum].GetTileAt(rand2)->SetType(2);
+		m_tileMap[randomNum].GetTileAt(rand2)->SetProtect(true);
+
+		UE_LOG(LogTemp, Warning, TEXT("Bomb placed."));
+	}
+
 
 	//SET SPAWNS (map currently hardcoded to 10x10)
 	m_tileMap[1].GetTileAt(1)->SetType(3);
@@ -80,15 +97,7 @@ void AGenMap::InitMap()
 				{
 					randomNum = UKismetMathLibrary::RandomInteger(100) + 1;
 
-					if (randomNum <= 20 && numBombs != 2)
-					{
-						numBombs++;
-						tilePlaced = true;
-
-						m_tileMap[i].GetTileAt(j)->SetType(2);
-					}
-
-					else if (randomNum <= 35)
+					if (randomNum <= 25)
 					{
 						tilePlaced = true;
 						m_tileMap[i].GetTileAt(j)->SetType(1);
@@ -101,8 +110,6 @@ void AGenMap::InitMap()
 					}
 
 				}
-
-
 			}
 		}
 	}
@@ -130,6 +137,7 @@ void AGenMap::RegenMap()
 		for (int j = 0; j < breadth; j++)
 		{
 
+			//Spawn walls
 			if (i == 0 || j == 0 || i == length-1 || j == breadth-1)
 			{
 				//Outer wall set and protected
@@ -138,9 +146,11 @@ void AGenMap::RegenMap()
 
 			}
 		}
+
+	
 	}
 
-	//SET SPAWNS (map currently hardcoded to 10x10)
+	//SET SPAWNS 
 	m_tileMap[1].GetTileAt(1)->SetType(3);
 	m_tileMap[1].GetTileAt(1)->SetProtect(true);
 
@@ -160,15 +170,7 @@ void AGenMap::RegenMap()
 				{
 					randomNum = UKismetMathLibrary::RandomInteger(100) + 1;
 
-					if (randomNum <= 20 && numBombs != 2)
-					{
-						numBombs++;
-						tilePlaced = true;
-
-						m_tileMap[i].GetTileAt(j)->SetType(2);
-					}
-
-					else if (randomNum <= 35)
+					if (randomNum <= 30)
 					{
 						tilePlaced = true;
 						m_tileMap[i].GetTileAt(j)->SetType(1);
@@ -184,6 +186,19 @@ void AGenMap::RegenMap()
 
 
 			}
+		}
+	}
+
+	for (int i = 0; i < length; i++)
+	{
+		for (int j = 0; j < breadth; j++)
+		{
+			//All tiles except spawns and borders to be initialised as unprotected
+			if(m_tileMap[i].GetTileAt(j)->GetType() == 2)
+			{
+				numBombs++;
+			}
+		
 		}
 	}
 }
@@ -225,6 +240,19 @@ int AGenMap::FitnessFunction()
 
 				}
 			}
+		}
+	}
+
+	for (int i = 0; i < length; i++)
+	{
+		for (int j = 0; j < breadth; j++)
+		{
+			//protect bombs
+			if (m_tileMap[i].GetTileAt(j)->GetType() == 2)
+			{
+				m_tileMap[i].GetTileAt(j)->SetProtect(true);
+			}
+			
 		}
 	}
 
