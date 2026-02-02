@@ -6,8 +6,6 @@
 #include "GameFramework/Actor.h"
 #include "GenMap.generated.h"
 
-
-
 USTRUCT(Blueprintable) struct FTile
 {
 	GENERATED_BODY()
@@ -76,6 +74,7 @@ public:
 
 	UFUNCTION(BlueprintCallable) void InitMap();
 	UFUNCTION(BlueprintCallable) void RegenMap();
+	UFUNCTION(BlueprintCallable) void GeneratePaths();
 	UFUNCTION(BlueprintCallable) int FitnessFunction();
 
 	UFUNCTION(BlueprintCallable) int WallCount(int x, int y);

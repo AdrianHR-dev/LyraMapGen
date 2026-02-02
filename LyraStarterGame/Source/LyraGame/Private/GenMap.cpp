@@ -77,7 +77,7 @@ void AGenMap::InitMap()
 	}
 
 
-	//SET SPAWNS (map currently hardcoded to 10x10)
+	//SET SPAWNS (map currently hardcoded)
 	m_tileMap[1].GetTileAt(1)->SetType(3);
 	m_tileMap[1].GetTileAt(1)->SetProtect(true);
 
@@ -588,6 +588,11 @@ void AGenMap::SpawnRules(int x, int y)
 		}
 
 	}
+}
+
+void AGenMap::GeneratePaths()
+{
+
 }
 
 
