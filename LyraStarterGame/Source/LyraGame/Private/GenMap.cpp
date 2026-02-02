@@ -23,16 +23,64 @@ TileMap::TileMap(Edge edges[], int numEdges, int numTiles)
 
 PathInformation TileMap::Dijkstra(int start, int end)
 {
-	// Initial DSs, provided.
-	std::map<int, int> distanceTo;	// maps from vertices to best distance found to start (start->start = 0)
-	std::map<int, int> pathTaken;	// maps from vertices to last vertex visited as part of best distance found so far.
-	std::map<int, bool> visited;	// maps from vertices to whether or not the vertex has been visited yet so we do not visit vertices multiple times.
-	// priority queue of distances to vertices yet to visit alongside their index. DISTANCE FIRST, index second.
+	std::map<int, int> distanceTo;	
+	std::map<int, int> pathTaken;	
+	std::map<int, bool> visited;	
 	std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> frontier;
 
-	PathInformation pi;
+	//distanceTo[start] = 0;
+	//frontier.push({0 ,start});
 
-	return pi;
+	//for (int i = 0; i < size; i++)
+	//{
+	//	visited[i] = false;
+	//	if (i != start)
+	//	{
+	//		distanceTo[i] = INT_MAX;
+	//	}
+	//}
+
+	//while (!frontier.empty())
+	//{
+	//	int next = frontier.top().second;
+	//	frontier.pop();
+
+	//	if (visited[next]) continue;
+	//	visited[next] = true;
+	//	Tile* edge = tiles[next];
+
+	//	while (edge)
+	//	{
+	//		int newDist = distanceTo[next] + edge->weight;
+
+	//		if (newDist < distanceTo[edge->to])
+	//		{
+	//			distanceTo[edge->to] = newDist;
+	//			pathTaken[edge->to] = next;
+	//			frontier.push({newDist, edge->to});
+	//		}
+
+	//		edge = edge->next;
+
+	//	}
+	//}
+
+	PathInformation p;
+
+	//p.length = distanceTo[end];
+	//std::stack<int> path;
+	//int lastNode = end;
+
+	//while (lastNode != start)
+	//{
+	//	path.push(lastNode);
+	//	lastNode = pathTaken[lastNode];
+	//}
+
+	//path.push(start);
+	//p.path = path;
+
+	return p;
 }
 
 
