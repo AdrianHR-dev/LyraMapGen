@@ -2,7 +2,39 @@
 
 
 #include "GenMap.h"
+#include "map"
+#include "queue"
 #include "Kismet/KismetMathLibrary.h"
+
+TileMap::TileMap(Edge edges[], int numEdges, int numTiles)
+{
+	size = numTiles;
+
+	for (int i = 0; i < size; i++)
+	{
+		tiles[i] = nullptr;
+	}
+
+	for (int j = 0; j < numEdges; j++)
+	{
+		tiles[edges[j].from] = getAdjacencyList(edges[j].to, edges[j].weight, tiles[edges[j].from]);
+	}
+}
+
+PathInformation TileMap::Dijkstra(int start, int end)
+{
+	// Initial DSs, provided.
+	std::map<int, int> distanceTo;	// maps from vertices to best distance found to start (start->start = 0)
+	std::map<int, int> pathTaken;	// maps from vertices to last vertex visited as part of best distance found so far.
+	std::map<int, bool> visited;	// maps from vertices to whether or not the vertex has been visited yet so we do not visit vertices multiple times.
+	// priority queue of distances to vertices yet to visit alongside their index. DISTANCE FIRST, index second.
+	std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> frontier;
+
+	PathInformation pi;
+
+	return pi;
+}
+
 
 // Sets default values
 AGenMap::AGenMap()
