@@ -6,6 +6,23 @@
 #include "GameFramework/Actor.h"
 #include "GenMap.generated.h"
 
+struct Tile
+{
+	int to, weight;
+	Tile* next;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int tileType;
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool protect;
+};
+
+struct Edge
+{
+	int from;
+	int to; 
+	int weight;
+};
+
 USTRUCT(Blueprintable) struct FTile
 {
 	GENERATED_BODY()
@@ -14,7 +31,10 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int tileType;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool protect;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool visited;
+
+	int f;
+	int g;
+	int h;
 
 	bool GetProtect()
 	{
@@ -38,11 +58,11 @@ public:
 
 };
 
+
+
 USTRUCT(Blueprintable) struct FInnerArray
 {
 	GENERATED_BODY()
-
-
 
 public:
 
@@ -60,6 +80,18 @@ public:
 
 };
 
+struct FTileMap
+{
+
+public:
+
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FInnerArray> tiles;
+
+private:
+
+	
+};
+
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent), Blueprintable)
 class LYRAGAME_API AGenMap : public AActor
 {
@@ -70,11 +102,12 @@ public:
 	AGenMap();
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<FInnerArray> m_tileMap;
+	//UPROPERTY(EditAnywhere, BlueprintReadWrite) FTileMap tileMap;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int fitness;
 
 	UFUNCTION(BlueprintCallable) void InitMap();
 	UFUNCTION(BlueprintCallable) void RegenMap();
-	UFUNCTION(BlueprintCallable) void GeneratePaths();
+	UFUNCTION(BlueprintCallable) void GeneratePaths(int start, int startY, int finalX, int finalY);
 	UFUNCTION(BlueprintCallable) int FitnessFunction();
 
 	UFUNCTION(BlueprintCallable) int WallCount(int x, int y);

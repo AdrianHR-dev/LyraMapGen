@@ -590,7 +590,7 @@ void AGenMap::SpawnRules(int x, int y)
 	}
 }
 
-void AGenMap::GeneratePaths()
+void AGenMap::GeneratePaths(int start, int startY, int finalX, int finalY)
 {
 
 }

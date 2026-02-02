@@ -51,7 +51,7 @@ void EmptyLinkFunctionForGeneratedCodeLyraGame_init() {}
 				SingletonFuncArray,
 				UE_ARRAY_COUNT(SingletonFuncArray),
 				PKG_CompiledIn | 0x00000000,
-				0xAE1008C8,
+				0xD50354EA,
 				0x75917EAE,
 				METADATA_PARAMS(0, nullptr)
 			};
@@ -59,5 +59,5 @@ void EmptyLinkFunctionForGeneratedCodeLyraGame_init() {}
 		}
 		return Z_Registration_Info_UPackage__Script_LyraGame.OuterSingleton;
 	}
-	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_LyraGame(Z_Construct_UPackage__Script_LyraGame, TEXT("/Script/LyraGame"), Z_Registration_Info_UPackage__Script_LyraGame, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0xAE1008C8, 0x75917EAE));
+	static FRegisterCompiledInInfo Z_CompiledInDeferPackage_UPackage__Script_LyraGame(Z_Construct_UPackage__Script_LyraGame, TEXT("/Script/LyraGame"), Z_Registration_Info_UPackage__Script_LyraGame, CONSTRUCT_RELOAD_VERSION_INFO(FPackageReloadVersionInfo, 0xD50354EA, 0x75917EAE));
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
