@@ -23,12 +23,15 @@ TileMap::TileMap(Edge edges[], int numEdges, int numTiles)
 
 PathInformation TileMap::Dijkstra(int start, int end)
 {
-	std::map<int, int> distanceTo;	
-	std::map<int, int> pathTaken;	
-	std::map<int, bool> visited;	
+	//std::priority_queue <TPair<int, int>, std::vector<TPair<int, int>>, TGreater<TPair<int, int>>> frontier;
+
 	std::priority_queue<std::pair<int, int>, std::vector<std::pair<int, int>>, std::greater<std::pair<int, int>>> frontier;
 
-	//distanceTo[start] = 0;
+	TMap<int, int> distanceTo;
+	TMap<int, int> pathTaken;
+	TMap<int, bool> visited;
+
+	distanceTo[start] = 0;
 	//frontier.push({0 ,start});
 
 	//for (int i = 0; i < size; i++)

@@ -35,7 +35,7 @@ struct FInnerArray;
 // ********** End ScriptStruct FInnerArray *********************************************************
 
 // ********** Begin Class AGenMap ******************************************************************
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_125_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_126_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execSpawnRules); \
 	DECLARE_FUNCTION(execBombRules); \
 	DECLARE_FUNCTION(execWallRules); \
@@ -48,7 +48,7 @@ struct FInnerArray;
 
 LYRAGAME_API UClass* Z_Construct_UClass_AGenMap_NoRegister();
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_125_INCLASS_NO_PURE_DECLS \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_126_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesAGenMap(); \
 	friend struct Z_Construct_UClass_AGenMap_Statics; \
@@ -59,7 +59,7 @@ public: \
 	DECLARE_SERIALIZER(AGenMap)
 
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_125_ENHANCED_CONSTRUCTORS \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_126_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	AGenMap(AGenMap&&) = delete; \
 	AGenMap(const AGenMap&) = delete; \
@@ -69,13 +69,13 @@ public: \
 	NO_API virtual ~AGenMap();
 
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_122_PROLOG
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_125_GENERATED_BODY \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_123_PROLOG
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_126_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_125_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_125_INCLASS_NO_PURE_DECLS \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_125_ENHANCED_CONSTRUCTORS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_126_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_126_INCLASS_NO_PURE_DECLS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_GenMap_h_126_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

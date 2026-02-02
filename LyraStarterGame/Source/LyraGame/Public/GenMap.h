@@ -85,6 +85,7 @@ struct PathInformation
 	std::stack<int> path;
 };
 
+
 class TileMap
 {
 
