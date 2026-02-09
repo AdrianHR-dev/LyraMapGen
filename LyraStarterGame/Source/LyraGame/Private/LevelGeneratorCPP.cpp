@@ -27,65 +27,20 @@ void ALevelGeneratorCPP::Tick(float DeltaTime)
 
 }
 
-void ALevelGeneratorCPP::PopulateMaps()
+void ALevelGeneratorCPP::m_GenMap()
 {
-	//Create 10 empty maps
-	for (int i = 0; i < 10; i++)
-	{
-		FVector Location(0.0f, 0.0f, -200 *(i+1));
-		FRotator Rotation(0.0f, 0.0f, 0.0f);
-		m_maps.Add(GetWorld()->SpawnActor<AGenMap>(Location, Rotation));
-	}
+	FVector location(0.0f, 0.0f, -200);
+	FRotator rotation(0.0f, 0.0f, 0.0f);
+	m_maps.Add(GetWorld()->SpawnActor<ATileMap>(location, rotation));
 
-	//Fill each map randomly
-	for (int i = 0; i < 10; i++)
-	{
-		m_maps[i]->InitMap();
-	}
-
+	////Procure a tile map
+	m_maps[0]->m_GenMaps();
 }
 
-void ALevelGeneratorCPP::AnalyseMaps()
+int ALevelGeneratorCPP::m_ReturnTile(int tileNum)
 {
-	int highestFitness = 0;
-	int fittestIndex = 0;
-
-	//Find fitness of each map
-	for (int i = 0; i < 10; i++)
-	{
-		if (m_maps[i]->FitnessFunction() > highestFitness)
-		{
-			highestFitness = m_maps[i]->fitness;
-			fittestIndex = i;
-		}
-	}
-
-	m_finalMap = m_maps[fittestIndex];
-
-	for (int i = 0; i < 10; i++)
-	{
-		m_maps[i] = m_maps[fittestIndex];
-	}
-
-}
-
-bool ALevelGeneratorCPP::EvolveMaps()
-{
-
-	for (int i = 0; i < 100; i++)
-	{
-
-		for (int j = 0; j < 10; j++)
-		{
-			m_maps[j]->RegenMap();
-		}
-
-		AnalyseMaps();
-	}
-
-	//Return a bool upon completion
-
-	return true;
+	//Find tile at current location
+	return m_maps[0]->m_ConvertMap(tileNum);
 }
 
 

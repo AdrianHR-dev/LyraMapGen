@@ -17,10 +17,6 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool protect;
 
-	int f;
-	int g;
-	int h;
-
 	bool GetProtect()
 	{
 		return protect;

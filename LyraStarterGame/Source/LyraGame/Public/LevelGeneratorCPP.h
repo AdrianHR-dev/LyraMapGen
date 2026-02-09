@@ -4,6 +4,7 @@
 
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
+#include "TileMap.h"
 #include "GenMap.h"
 #include "LevelGeneratorCPP.generated.h"
 
@@ -19,12 +20,13 @@ public:
 	ALevelGeneratorCPP();
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_offset;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<AGenMap>> m_maps;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<AGenMap> m_finalMap;
+	//UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<AGenMap>> m_maps;
+	//UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<AGenMap> m_finalMap;
 
-	UFUNCTION(BlueprintCallable) void PopulateMaps();
-	UFUNCTION(BlueprintCallable) bool EvolveMaps();
-	UFUNCTION(BlueprintCallable) void AnalyseMaps();
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<ATileMap>> m_maps;
+
+	UFUNCTION(BlueprintCallable) void m_GenMap();
+	UFUNCTION(BlueprintCallable) int m_ReturnTile(int tileNum);
 
 
 protected:

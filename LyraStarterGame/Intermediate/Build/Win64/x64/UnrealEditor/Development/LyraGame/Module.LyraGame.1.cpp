@@ -37,6 +37,3 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Attributes/LyraAttributeSet.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Attributes/LyraCombatSet.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Attributes/LyraHealthSet.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Executions/LyraDamageExecution.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Executions/LyraHealExecution.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/LyraAbilitySet.cpp"

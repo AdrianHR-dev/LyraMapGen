@@ -39,12 +39,12 @@
 			"LyraGameplayAbility_Reset.cpp.obj",
 			"LyraAttributeSet.cpp.obj",
 			"LyraCombatSet.cpp.obj",
-			"LyraHealthSet.cpp.obj",
-			"LyraDamageExecution.cpp.obj",
-			"LyraHealExecution.cpp.obj",
-			"LyraAbilitySet.cpp.obj"
+			"LyraHealthSet.cpp.obj"
 		],
 		"Module.LyraGame.2.cpp.obj": [
+			"LyraDamageExecution.cpp.obj",
+			"LyraHealExecution.cpp.obj",
+			"LyraAbilitySet.cpp.obj",
 			"LyraAbilitySourceInterface.cpp.obj",
 			"LyraAbilitySystemComponent.cpp.obj",
 			"LyraAbilitySystemGlobals.cpp.obj",
@@ -123,12 +123,12 @@
 			"LyraInputUserSettings.cpp.obj",
 			"LyraPlayerInput.cpp.obj",
 			"LyraPlayerMappableKeyProfile.cpp.obj",
-			"GameplayAbilityTargetActor_Interact.cpp.obj",
-			"LyraGameplayAbility_Interact.cpp.obj",
-			"InteractionStatics.cpp.obj",
-			"AbilityTask_GrantNearbyInteraction.cpp.obj"
+			"GameplayAbilityTargetActor_Interact.cpp.obj"
 		],
 		"Module.LyraGame.3.cpp.obj": [
+			"LyraGameplayAbility_Interact.cpp.obj",
+			"InteractionStatics.cpp.obj",
+			"AbilityTask_GrantNearbyInteraction.cpp.obj",
 			"AbilityTask_WaitForInteractableTargets.cpp.obj",
 			"AbilityTask_WaitForInteractableTargets_SingleLineTrace.cpp.obj",
 			"InventoryFragment_EquippableItem.cpp.obj",
@@ -185,13 +185,13 @@
 			"LyraSettingsListEntrySetting_KeyboardInput.cpp.obj",
 			"GameplayTagStack.cpp.obj",
 			"LyraActorUtilities.cpp.obj",
-			"LyraAssetManager.cpp.obj",
+			"LyraAssetManager.cpp.obj"
+		],
+		"Module.LyraGame.4.cpp.obj": [
 			"LyraAssetManagerStartupJob.cpp.obj",
 			"LyraDevelopmentStatics.cpp.obj",
 			"LyraGameData.cpp.obj",
-			"LyraGameEngine.cpp.obj"
-		],
-		"Module.LyraGame.4.cpp.obj": [
+			"LyraGameEngine.cpp.obj",
 			"LyraGameInstance.cpp.obj",
 			"LyraGameSession.cpp.obj",
 			"LyraReplicationGraph.cpp.obj",
