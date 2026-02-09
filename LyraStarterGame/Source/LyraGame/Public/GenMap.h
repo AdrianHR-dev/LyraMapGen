@@ -65,61 +65,6 @@ public:
 
 };
 
-struct Tile
-{
-	int to;
-	int weight;
-	Tile* next;
-};
-
-struct Edge
-{
-	int from;
-	int to;
-	int weight;
-};
-
-struct PathInformation
-{
-	int length;
-	std::stack<int> path;
-};
-
-
-class TileMap
-{
-
-public:
-
-	Tile* getAdjacencyList(int dest, int edge, Tile* start)
-	{
-		Tile* newTile = new Tile;
-		newTile->to = dest;
-		newTile->weight = edge;
-		newTile->next = start;
-		return newTile;
-	}
-
-	Tile** tiles;
-	int size;
-
-	// constructor, takes edge array and dimensions.
-	TileMap(Edge edges[], int numEdges, int numTiles);
-
-	// destructor
-	~TileMap()
-	{
-		for (int i = 0; i < size; i++)
-		{
-			delete[] tiles[i];
-		}
-		delete[] tiles;
-	}
-
-	PathInformation Dijkstra(int start, int end);
-	
-};
-
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent), Blueprintable)
 class LYRAGAME_API AGenMap : public AActor
 {

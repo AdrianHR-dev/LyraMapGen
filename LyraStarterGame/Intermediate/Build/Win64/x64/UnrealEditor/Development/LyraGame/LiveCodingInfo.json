@@ -28,6 +28,7 @@
 			"LyraReplicationGraphSettings.gen.cpp.obj",
 			"LyraReplicationGraphTypes.gen.cpp.obj",
 			"LyraVerbMessage.gen.cpp.obj",
+			"TileMap.gen.cpp.obj",
 			"PerModuleInline.gen.cpp.obj",
 			"LyraAbilityCost_InventoryItem.cpp.obj",
 			"LyraAbilityCost_ItemTagStack.cpp.obj",
@@ -41,11 +42,11 @@
 			"LyraHealthSet.cpp.obj",
 			"LyraDamageExecution.cpp.obj",
 			"LyraHealExecution.cpp.obj",
-			"LyraAbilitySet.cpp.obj",
-			"LyraAbilitySourceInterface.cpp.obj",
-			"LyraAbilitySystemComponent.cpp.obj"
+			"LyraAbilitySet.cpp.obj"
 		],
 		"Module.LyraGame.2.cpp.obj": [
+			"LyraAbilitySourceInterface.cpp.obj",
+			"LyraAbilitySystemComponent.cpp.obj",
 			"LyraAbilitySystemGlobals.cpp.obj",
 			"LyraAbilityTagRelationshipMapping.cpp.obj",
 			"LyraGameplayAbilityTargetData_SingleTargetHit.cpp.obj",
@@ -125,7 +126,9 @@
 			"GameplayAbilityTargetActor_Interact.cpp.obj",
 			"LyraGameplayAbility_Interact.cpp.obj",
 			"InteractionStatics.cpp.obj",
-			"AbilityTask_GrantNearbyInteraction.cpp.obj",
+			"AbilityTask_GrantNearbyInteraction.cpp.obj"
+		],
+		"Module.LyraGame.3.cpp.obj": [
 			"AbilityTask_WaitForInteractableTargets.cpp.obj",
 			"AbilityTask_WaitForInteractableTargets_SingleLineTrace.cpp.obj",
 			"InventoryFragment_EquippableItem.cpp.obj",
@@ -135,9 +138,7 @@
 			"IPickupable.cpp.obj",
 			"LyraInventoryItemDefinition.cpp.obj",
 			"LyraInventoryItemInstance.cpp.obj",
-			"LyraInventoryManagerComponent.cpp.obj"
-		],
-		"Module.LyraGame.3.cpp.obj": [
+			"LyraInventoryManagerComponent.cpp.obj",
 			"LyraGameModule.cpp.obj",
 			"LyraGameplayTags.cpp.obj",
 			"LyraLogChannels.cpp.obj",
@@ -159,6 +160,7 @@
 			"LyraPlayerState.cpp.obj",
 			"GenMap.cpp.obj",
 			"LevelGeneratorCPP.cpp.obj",
+			"TileMap.cpp.obj",
 			"AsyncAction_QueryReplays.cpp.obj",
 			"LyraReplaySubsystem.cpp.obj",
 			"LyraSettingAction_SafeZoneEditor.cpp.obj",
@@ -187,12 +189,12 @@
 			"LyraAssetManagerStartupJob.cpp.obj",
 			"LyraDevelopmentStatics.cpp.obj",
 			"LyraGameData.cpp.obj",
-			"LyraGameEngine.cpp.obj",
-			"LyraGameInstance.cpp.obj",
-			"LyraGameSession.cpp.obj",
-			"LyraReplicationGraph.cpp.obj"
+			"LyraGameEngine.cpp.obj"
 		],
 		"Module.LyraGame.4.cpp.obj": [
+			"LyraGameInstance.cpp.obj",
+			"LyraGameSession.cpp.obj",
+			"LyraReplicationGraph.cpp.obj",
 			"LyraReplicationGraphSettings.cpp.obj",
 			"LyraSignificanceManager.cpp.obj",
 			"LyraSystemStatics.cpp.obj",

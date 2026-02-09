@@ -2358,8 +2358,13 @@
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_17)</AdditionalIncludeDirectories>
       <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_17)</ForcedIncludeFiles>
     </ClCompile>
+    <ClCompile Include="..\..\Source\LyraGame\Private\TileMap.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_17)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_17)</ForcedIncludeFiles>
+    </ClCompile>
     <ClInclude Include="..\..\Source\LyraGame\Public\GenMap.h"/>
     <ClInclude Include="..\..\Source\LyraGame\Public\LevelGeneratorCPP.h"/>
+    <ClInclude Include="..\..\Source\LyraGame\Public\TileMap.h"/>
     <ClCompile Include="..\..\Source\LyraGame\Replays\AsyncAction_QueryReplays.cpp">
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_17)</AdditionalIncludeDirectories>
       <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_17)</ForcedIncludeFiles>
