@@ -23,7 +23,7 @@ public:
 	//UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<AGenMap>> m_maps;
 	//UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<AGenMap> m_finalMap;
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<ATileMap>> m_maps;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<ATileMap> m_maps;
 
 	UFUNCTION(BlueprintCallable) void m_GenMap();
 	UFUNCTION(BlueprintCallable) int m_ReturnTile(int tileNum);

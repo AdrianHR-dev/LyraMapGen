@@ -26,39 +26,10 @@ void ATileMap::Tick(float DeltaTime)
 
 }
 
-void ATileMap::InitialiseMap()
+void ATileMap::InitialiseMap(FEdges e[])
 {
 	size = length * length;
-	int numEdges = (length*length*2) - (length*2);
-
-	FEdges edges[760];
-
-	//HORIZONTAL EDGES
-
-	//this takes us to 360 edges
-	for (int i = 0; i < length; i++)
-	{
-		int sets = i * length - 1;
-
-		for (int j = 0; j < length; j++)
-		{
-			edges[j + (sets)] = { j + sets, (j + sets) + 1, 1 };
-		}
-	}
-
-	//VERTICAL EDGES
-
-	//remember to add number of edges already registered to edges to account for horizontal number
-	for (int i = 0; i < length; i++)
-	{
-		int sets = i * length;
-
-		for (int j = 0; j < length; j++)
-		{
-			edges[360 + (j + sets)] = { j + sets, (j + sets) + length, 1 };
-		}
-	}
-
+	int numEdges = 760;
 
 	//Create null tiles
 	for (int i = 0; i < size; i++)
@@ -69,7 +40,7 @@ void ATileMap::InitialiseMap()
 	//Link tiles to edges
 	for (int i = 0; i < numEdges; i++)
 	{
-		tiles[edges[i].from] = getAdjacencyList(edges[i].to, edges[i].weight, tiles[edges[i].from]);
+		tiles[e[i].from] = getAdjacencyList(e[i].to, e[i].weight, tiles[e[i].from]);
 	}
 
 	//SPACE FOR CUSTOMISING TILES HERE
@@ -108,7 +79,6 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 	TMap<int, bool> visited;
 
 	PriorityQueue<std::pair<int, int>> frontier;
-
 	int priority = 1;
 
 	distanceTo.Add(start, 0);
@@ -126,72 +96,103 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 	int i = 0;
 
-	while (frontier.IsEmpty() == false || i < 1)
+	while (frontier.IsEmpty() == false && i < 30)
 	{
 		int next = frontier.Pop().second;
-		//frontier.PopNode();
+
+		GEngine->AddOnScreenDebugMessage(-1, 15.0f, FColor::Yellow, FString::Printf(TEXT("Next: %i"), next));
 		if (visited[next]) continue;
 		visited[next] = true;
+
 		visited.Add(next, true);
 		
-		//FTiles* edge = tiles[next];
+		FTiles* edge = tiles[next];
 
-		//while (edge)
-		//{
-		//	int newDist = distanceTo[next] + edge->weight;
+		while (edge)
+		{
+			int newDist = (distanceTo[next] + edge->weight);
 
-		//	if (newDist < distanceTo[edge->to])
-		//	{
-		//		//distanceTo[edge->to] = newDist;
-		//		distanceTo.Add(edge->to, newDist);
+			if(newDist < distanceTo[edge->to])
+			{
 
-		//		//pathTaken[edge->to] = next;
-		//		pathTaken.Add(edge->to, next);
+			//distanceTo[edge->to] = newDist;
+			distanceTo.Add(edge->to, newDist);
 
-		//		frontier.Push({ newDist, edge->to }, priority + 1);
-		//	}
+			//pathTaken[edge->to] = next;
+			pathTaken.Add(edge->to, next);
+			
+			priority++;
 
-		//	edge = edge->next;
-		//}
+			frontier.Push({ newDist, edge->to }, priority);
 
-		i = 1;
+			}
+
+			edge = edge->next;
+		}
+
+
+		i = i + 1;
 	}
 
-	////Pathing
+	//Pathing
 
-	//pi.length = distanceTo[end];
-	//TArray<int> path;
-	//int lastNode = end;
+	pi.length = distanceTo[end];
+	TArray<int> path;
+	int lastNode = end;
 
-	//while (lastNode != start)
-	//{
-	//	path.Push(lastNode);
-	//	lastNode = pathTaken[lastNode];
+	while (lastNode != start)
+	{
+		path.Push(lastNode);
+		lastNode = pathTaken[lastNode];
 
-	//	if (tiles[lastNode]->type != 2)
-	//	{
-	//		tiles[lastNode]->type = 0;
-	//	}
-	//}
+		if (tiles[lastNode]->type != 2)
+		{
+			tiles[lastNode]->type = 0;
+		}
+	}
 
-	//path.Push(start);
+	path.Push(start);
 
-	//pi.path = path;
-
-	////SPAWNS SET
-	//tiles[length + 1]->type = 3;
-	//tiles[(length * length) - length - 2]->type = 3;
+	pi.path = path;
 
 	return pi;
 }
 
 void ATileMap::m_GenMaps()
 {
-	InitialiseMap();
+	FEdges edges[760];
+
+	//HORIZONTAL EDGES
+
+	//this takes us to 360 edges
+	for (int i = 0; i < length; i++)
+	{
+		int sets = i * length - 1;
+
+		for (int j = 0; j < length; j++)
+		{
+			edges[j + (sets)] = { j + sets, (j + sets) + 1, 1 };
+		}
+	}
+
+	//VERTICAL EDGES
+
+	//remember to add number of edges already registered to edges to account for horizontal number
+	for (int i = 0; i < length; i++)
+	{
+		int sets = i * length;
+
+		for (int j = 0; j < length; j++)
+		{
+			edges[360 + (j + sets)] = { j + sets, (j + sets) + length, 1 };
+		}
+	}
+
+	InitialiseMap(edges);
 
 	// disjktra test to bombs from spawn 1
-	//Dijsktra(length + 1, bomb1);
-	Dijsktra(length+1, bomb2);
+	Dijsktra(24, 47);
+	//Dijsktra(length+1, bomb2);
 
 	////dijkstra test from bombs to spawn 2
 	//Dijsktra(bomb1, ((length * length) - length - 2));
@@ -210,7 +211,10 @@ void ATileMap::m_GenMaps()
 	//{
 	//	Dijsktra(bomb2, bomb1);
 	//}
-
+	
+	//SPAWNS SET
+	tiles[length + 1]->type = 3;
+	tiles[(length * length) - length - 2]->type = 3;
 }
 
 int ATileMap::m_ConvertMap(int tileNum)

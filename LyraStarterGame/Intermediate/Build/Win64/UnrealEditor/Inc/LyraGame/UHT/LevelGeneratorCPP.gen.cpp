@@ -160,8 +160,7 @@ struct Z_Construct_UClass_ALevelGeneratorCPP_Statics
 	};
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FIntPropertyParams NewProp_m_offset;
-	static const UECodeGen_Private::FObjectPropertyParams NewProp_m_maps_Inner;
-	static const UECodeGen_Private::FArrayPropertyParams NewProp_m_maps;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_m_maps;
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
@@ -175,11 +174,9 @@ struct Z_Construct_UClass_ALevelGeneratorCPP_Statics
 	static const UECodeGen_Private::FClassParams ClassParams;
 };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_offset = { "m_offset", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALevelGeneratorCPP, m_offset), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_offset_MetaData), NewProp_m_offset_MetaData) };
-const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps_Inner = { "m_maps", nullptr, (EPropertyFlags)0x0104000000000000, UECodeGen_Private::EPropertyGenFlags::Object | UECodeGen_Private::EPropertyGenFlags::ObjectPtr, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, Z_Construct_UClass_ATileMap_NoRegister, METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps = { "m_maps", nullptr, (EPropertyFlags)0x0114000000000005, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALevelGeneratorCPP, m_maps), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_maps_MetaData), NewProp_m_maps_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps = { "m_maps", nullptr, (EPropertyFlags)0x0114000000000005, UECodeGen_Private::EPropertyGenFlags::Object | UECodeGen_Private::EPropertyGenFlags::ObjectPtr, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALevelGeneratorCPP, m_maps), Z_Construct_UClass_ATileMap_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_maps_MetaData), NewProp_m_maps_MetaData) };
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_ALevelGeneratorCPP_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_offset,
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps_Inner,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ALevelGeneratorCPP_Statics::PropPointers) < 2048);
@@ -219,10 +216,10 @@ ALevelGeneratorCPP::~ALevelGeneratorCPP() {}
 struct Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_ALevelGeneratorCPP, ALevelGeneratorCPP::StaticClass, TEXT("ALevelGeneratorCPP"), &Z_Registration_Info_UClass_ALevelGeneratorCPP, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALevelGeneratorCPP), 1238772643U) },
+		{ Z_Construct_UClass_ALevelGeneratorCPP, ALevelGeneratorCPP::StaticClass, TEXT("ALevelGeneratorCPP"), &Z_Registration_Info_UClass_ALevelGeneratorCPP, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALevelGeneratorCPP), 2550507801U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_94774927(TEXT("/Script/LyraGame"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_209473532(TEXT("/Script/LyraGame"),
 	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);

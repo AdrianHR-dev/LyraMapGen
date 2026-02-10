@@ -96,7 +96,7 @@ USTRUCT(Blueprintable) struct FTiles
 	int to;
 	int weight = 1;
 	FTiles* next;
-	int type = 0;	//0 = FLOOR, 1 = WALL, 2 = BOMB, 3 = SPAWN
+	int type = 1;	//0 = FLOOR, 1 = WALL, 2 = BOMB, 3 = SPAWN
 };
 
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent), Blueprintable)
@@ -108,7 +108,7 @@ public:
 	// Sets default values for this actor's properties
 	ATileMap();
 
-	void InitialiseMap();
+	void InitialiseMap(FEdges e[]);
 
 	FTiles* getAdjacencyList(int dest, int edge, FTiles* start)
 	{

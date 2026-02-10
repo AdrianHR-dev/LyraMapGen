@@ -31,16 +31,16 @@ void ALevelGeneratorCPP::m_GenMap()
 {
 	FVector location(0.0f, 0.0f, -200);
 	FRotator rotation(0.0f, 0.0f, 0.0f);
-	m_maps.Add(GetWorld()->SpawnActor<ATileMap>(location, rotation));
+	m_maps = GetWorld()->SpawnActor<ATileMap>(location, rotation);
 
 	////Procure a tile map
-	m_maps[0]->m_GenMaps();
+	m_maps->m_GenMaps();
 }
 
 int ALevelGeneratorCPP::m_ReturnTile(int tileNum)
 {
 	//Find tile at current location
-	return m_maps[0]->m_ConvertMap(tileNum);
+	return m_maps->m_ConvertMap(tileNum);
 }
 
 
