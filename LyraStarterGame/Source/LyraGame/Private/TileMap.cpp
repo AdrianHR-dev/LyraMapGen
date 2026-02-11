@@ -78,7 +78,7 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 	TMap<int, int> pathTaken;
 	TMap<int, bool> visited;
 
-	PriorityQueue<std::pair<int, int>> frontier;
+	PriorityQueue<TPair<int, int>> frontier;
 	int priority = 1;
 
 	distanceTo.Add(start, 0);
@@ -96,11 +96,12 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 	int i = 0;
 
-	while (frontier.IsEmpty() == false && i < 30)
+	while (frontier.IsEmpty() == false && i < 100)
 	{
-		int next = frontier.Pop().second;
+		TPair nextPair = frontier.Pop();
 
-		GEngine->AddOnScreenDebugMessage(-1, 15.0f, FColor::Yellow, FString::Printf(TEXT("Next: %i"), next));
+		int next = nextPair.Value;
+
 		if (visited[next]) continue;
 		visited[next] = true;
 
@@ -191,7 +192,10 @@ void ATileMap::m_GenMaps()
 	InitialiseMap(edges);
 
 	// disjktra test to bombs from spawn 1
-	Dijsktra(24, 47);
+
+	GEngine->AddOnScreenDebugMessage(-1, 15.0f, FColor::Yellow, FString::Printf(TEXT("Bomb 1: %i"), bomb1));
+
+	Dijsktra(21, 70);
 	//Dijsktra(length+1, bomb2);
 
 	////dijkstra test from bombs to spawn 2
@@ -201,16 +205,16 @@ void ATileMap::m_GenMaps()
 	////Dijsktra test from spawn to spawn
 	//Dijsktra(length + 1, ((length * length) - length - 2));
 
-	////Bomb to bomb pathing
-	//if (bomb1 < bomb2)
-	//{
-	//	Dijsktra(bomb1, bomb2);
-	//}
+	//Bomb to bomb pathing
+	/*if (bomb1 < bomb2)
+	{
+		Dijsktra(bomb1, bomb2);
+	}
 
-	//else
-	//{
-	//	Dijsktra(bomb2, bomb1);
-	//}
+	else
+	{
+		Dijsktra(bomb2, bomb1);
+	}*/
 	
 	//SPAWNS SET
 	tiles[length + 1]->type = 3;

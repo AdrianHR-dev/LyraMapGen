@@ -11,7 +11,7 @@ template <typename InType>
 USTRUCT(Blueprintable) struct FQueueNode
 {
 	InType element;
-	float priority;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) float priority;
 
 	FQueueNode()
 	{
@@ -76,27 +76,27 @@ USTRUCT(Blueprintable)struct FPathInformation
 {
 	GENERATED_BODY()
 
-	int length;
-	TArray<int> path;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<int> path;
 };
 
 USTRUCT (Blueprintable) struct FEdges
 {
 	GENERATED_BODY()
 
-	int from;
-	int to;
-	int weight;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int from;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int to;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int weight;
 };
 
 USTRUCT(Blueprintable) struct FTiles
 {
 	GENERATED_BODY()
 
-	int to;
-	int weight = 1;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int to;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int weight = 1;
 	FTiles* next;
-	int type = 1;	//0 = FLOOR, 1 = WALL, 2 = BOMB, 3 = SPAWN
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 1;	//0 = FLOOR, 1 = WALL, 2 = BOMB, 3 = SPAWN
 };
 
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent), Blueprintable)
@@ -125,18 +125,18 @@ public:
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
 
 	FTiles* tiles[400];		
-	int size;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size;
 
-	int length = 20;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length = 20;
 
-	int bombRange = length / 2;// number of nodes.
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bombRange = length / 2;// number of nodes.
 
 	//Locations of interest stored
-	int bomb1;
-	int bomb2;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb1;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb2;
 
-	int spawn1;
-	int spawn2;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn1;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn2;
 
 	int getBombs(int bombNum)
 	{
