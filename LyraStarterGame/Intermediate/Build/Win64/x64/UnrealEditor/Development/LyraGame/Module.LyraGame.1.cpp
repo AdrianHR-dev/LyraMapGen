@@ -33,7 +33,3 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraGameplayAbility.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraGameplayAbility_Death.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraGameplayAbility_Jump.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraGameplayAbility_Reset.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Attributes/LyraAttributeSet.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Attributes/LyraCombatSet.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Attributes/LyraHealthSet.cpp"

@@ -50,6 +50,11 @@ public:
 		return Node.element;
 	}
 
+	int Size()
+	{
+		return array.Num();
+	}
+
 	FQueueNode<InType> PopNode()
 	{
 		FQueueNode<InType> Node;

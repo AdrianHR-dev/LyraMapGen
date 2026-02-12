@@ -35,13 +35,13 @@
 			"LyraAbilityCost_PlayerTagStack.cpp.obj",
 			"LyraGameplayAbility.cpp.obj",
 			"LyraGameplayAbility_Death.cpp.obj",
-			"LyraGameplayAbility_Jump.cpp.obj",
+			"LyraGameplayAbility_Jump.cpp.obj"
+		],
+		"Module.LyraGame.2.cpp.obj": [
 			"LyraGameplayAbility_Reset.cpp.obj",
 			"LyraAttributeSet.cpp.obj",
 			"LyraCombatSet.cpp.obj",
-			"LyraHealthSet.cpp.obj"
-		],
-		"Module.LyraGame.2.cpp.obj": [
+			"LyraHealthSet.cpp.obj",
 			"LyraDamageExecution.cpp.obj",
 			"LyraHealExecution.cpp.obj",
 			"LyraAbilitySet.cpp.obj",
@@ -118,14 +118,14 @@
 			"LyraTextHotfixConfig.cpp.obj",
 			"LyraAimSensitivityData.cpp.obj",
 			"LyraInputComponent.cpp.obj",
-			"LyraInputConfig.cpp.obj",
+			"LyraInputConfig.cpp.obj"
+		],
+		"Module.LyraGame.3.cpp.obj": [
 			"LyraInputModifiers.cpp.obj",
 			"LyraInputUserSettings.cpp.obj",
 			"LyraPlayerInput.cpp.obj",
 			"LyraPlayerMappableKeyProfile.cpp.obj",
-			"GameplayAbilityTargetActor_Interact.cpp.obj"
-		],
-		"Module.LyraGame.3.cpp.obj": [
+			"GameplayAbilityTargetActor_Interact.cpp.obj",
 			"LyraGameplayAbility_Interact.cpp.obj",
 			"InteractionStatics.cpp.obj",
 			"AbilityTask_GrantNearbyInteraction.cpp.obj",
@@ -181,13 +181,13 @@
 			"LyraSettingsLocal.cpp.obj",
 			"LyraSettingsShared.cpp.obj",
 			"LyraBrightnessEditor.cpp.obj",
-			"LyraSafeZoneEditor.cpp.obj",
+			"LyraSafeZoneEditor.cpp.obj"
+		],
+		"Module.LyraGame.4.cpp.obj": [
 			"LyraSettingsListEntrySetting_KeyboardInput.cpp.obj",
 			"GameplayTagStack.cpp.obj",
 			"LyraActorUtilities.cpp.obj",
-			"LyraAssetManager.cpp.obj"
-		],
-		"Module.LyraGame.4.cpp.obj": [
+			"LyraAssetManager.cpp.obj",
 			"LyraAssetManagerStartupJob.cpp.obj",
 			"LyraDevelopmentStatics.cpp.obj",
 			"LyraGameData.cpp.obj",

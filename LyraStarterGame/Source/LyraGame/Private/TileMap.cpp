@@ -2,6 +2,7 @@
 
 
 #include "TileMap.h"
+#include "map"
 #include "Kismet/KismetMathLibrary.h"
 
 // Sets default values
@@ -46,27 +47,41 @@ void ATileMap::InitialiseMap(FEdges e[])
 	//SPACE FOR CUSTOMISING TILES HERE
 
 	//SPAWN BOMBS IN RANDOM FAIRLY CENTRAL LOCATIONS
-	int randomNum = 0;
+	int randomUnits = 0;
+	int randomTens = 0;
 
 	for (int i = 0; i < 2; i++)
 	{
 		//Calculate a random central location to place bomb 
 
-		randomNum = UKismetMathLibrary::RandomInteger(80);
+		randomUnits = UKismetMathLibrary::RandomInteger(length/4);
+		randomTens = UKismetMathLibrary::RandomInteger(length / 4)*length;
 
-		randomNum = randomNum + 160;
+		//Units determines range on horixontal axis; middle ten tiles
+		randomUnits = randomUnits + ((length/10) * 4);
 
-		tiles[randomNum]->type = 2;
+		//Sets of length determine range on vertical axis
+		GEngine->AddOnScreenDebugMessage(-1, 15.0f, FColor::Yellow, FString::Printf(TEXT("Twenties: %i"), randomTens));
+
+		randomTens = randomTens + (((length * length) / 4) + length/8)-1;
+
+		GEngine->AddOnScreenDebugMessage(-1, 15.0f, FColor::Yellow, FString::Printf(TEXT("Twenties: %i"), randomTens));
+
+		int finalPos = randomUnits + randomTens;
 
 		if (i == 0)
 		{
-			bomb1 = randomNum;
+			bomb1 = finalPos;
 		}
 
 		else
 		{
-			bomb2 = randomNum;
+			bomb2 = finalPos;
 		}
+
+		tiles[finalPos]->type = 2;
+	
+
 	}
 }
 
@@ -81,16 +96,20 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 	PriorityQueue<TPair<int, int>> frontier;
 	int priority = 1;
 
+	//distanceTo[start] = 0;
+
 	distanceTo.Add(start, 0);
 	frontier.Push({ 0, start }, priority);
 
 	for (int i = 0; i < size; i++)
 	{
 		visited.Add(i, false);
+		//visited[i] = false;
 
 		if (i != start)
 		{
 			distanceTo.Add(i, INT_MAX);
+			//distanceTo[i] = INT_MAX;
 		}
 	}
 
@@ -99,40 +118,44 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 	while (frontier.IsEmpty() == false && i < 100)
 	{
 		TPair nextPair = frontier.Pop();
-
 		int next = nextPair.Value;
 
-		if (visited[next]) continue;
-		visited[next] = true;
+		if (visited[next]) continue;		
+		//visited[next] = true;
 
 		visited.Add(next, true);
-		
+
 		FTiles* edge = tiles[next];
 
-		while (edge)
-		{
-			int newDist = (distanceTo[next] + edge->weight);
-
-			if(newDist < distanceTo[edge->to])
+			while (edge)
 			{
+				int newDist = (distanceTo[next] + edge->weight);
+				if (distanceTo.Contains(edge->to))
+				{
+					if (newDist < distanceTo[edge->to])
+					{
 
-			//distanceTo[edge->to] = newDist;
-			distanceTo.Add(edge->to, newDist);
+						//distanceTo[edge->to] = newDist;
+						distanceTo.Add(edge->to, newDist);
 
-			//pathTaken[edge->to] = next;
-			pathTaken.Add(edge->to, next);
-			
-			priority++;
+						//pathTaken[edge->to] = next;
+						pathTaken.Add(edge->to, next);
 
-			frontier.Push({ newDist, edge->to }, priority);
+						priority++;
 
+						frontier.Push({ newDist, edge->to }, priority);
+
+					}
+
+					if (edge->to == end)
+					{
+
+						i = 100;
+					}
+				}
+				edge = edge->next;
 			}
-
-			edge = edge->next;
-		}
-
-
-		i = i + 1;
+		
 	}
 
 	//Pathing
@@ -141,15 +164,16 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 	TArray<int> path;
 	int lastNode = end;
 
-	while (lastNode != start)
-	{
-		path.Push(lastNode);
-		lastNode = pathTaken[lastNode];
 
-		if (tiles[lastNode]->type != 2)
-		{
-			tiles[lastNode]->type = 0;
-		}
+	while (lastNode != start)
+	{ 
+			path.Push(lastNode);
+			lastNode = pathTaken[lastNode];
+
+			if (tiles[lastNode]->type != 2)
+			{
+				tiles[lastNode]->type = 0;
+			}
 	}
 
 	path.Push(start);
@@ -193,28 +217,26 @@ void ATileMap::m_GenMaps()
 
 	// disjktra test to bombs from spawn 1
 
-	GEngine->AddOnScreenDebugMessage(-1, 15.0f, FColor::Yellow, FString::Printf(TEXT("Bomb 1: %i"), bomb1));
+	Dijsktra(length+1, bomb1);
+	Dijsktra(length+1, bomb2);
 
-	Dijsktra(21, 70);
-	//Dijsktra(length+1, bomb2);
+	//dijkstra test from bombs to spawn 2
+	Dijsktra(bomb1, ((length * length) - length - 2));
+	Dijsktra(bomb2, ((length * length) - length - 2));
 
-	////dijkstra test from bombs to spawn 2
-	//Dijsktra(bomb1, ((length * length) - length - 2));
-	//Dijsktra(bomb2, ((length * length) - length - 2));
-
-	////Dijsktra test from spawn to spawn
+	//Dijsktra test from spawn to spawn
 	//Dijsktra(length + 1, ((length * length) - length - 2));
 
-	//Bomb to bomb pathing
-	/*if (bomb1 < bomb2)
-	{
-		Dijsktra(bomb1, bomb2);
-	}
+	////Bomb to bomb pathing
+	//if (bomb1 % 20 < bomb2 % 20)
+	//{
+	//	Dijsktra(bomb1, bomb2);
+	//}
 
-	else
-	{
-		Dijsktra(bomb2, bomb1);
-	}*/
+	//else if (bomb1 % 20 > bomb2 % 20)
+	//{
+	//	Dijsktra(bomb2, bomb1);
+	//}
 	
 	//SPAWNS SET
 	tiles[length + 1]->type = 3;

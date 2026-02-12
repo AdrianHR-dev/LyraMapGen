@@ -17,7 +17,7 @@
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
 // ********** Begin ScriptStruct FPathInformation **************************************************
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_77_GENERATED_BODY \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_82_GENERATED_BODY \
 	friend struct Z_Construct_UScriptStruct_FPathInformation_Statics; \
 	LYRAGAME_API static class UScriptStruct* StaticStruct();
 
@@ -26,7 +26,7 @@ struct FPathInformation;
 // ********** End ScriptStruct FPathInformation ****************************************************
 
 // ********** Begin ScriptStruct FEdges ************************************************************
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_85_GENERATED_BODY \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_90_GENERATED_BODY \
 	friend struct Z_Construct_UScriptStruct_FEdges_Statics; \
 	LYRAGAME_API static class UScriptStruct* StaticStruct();
 
@@ -35,7 +35,7 @@ struct FEdges;
 // ********** End ScriptStruct FEdges **************************************************************
 
 // ********** Begin ScriptStruct FTiles ************************************************************
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_94_GENERATED_BODY \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_99_GENERATED_BODY \
 	friend struct Z_Construct_UScriptStruct_FTiles_Statics; \
 	LYRAGAME_API static class UScriptStruct* StaticStruct();
 
@@ -44,14 +44,14 @@ struct FTiles;
 // ********** End ScriptStruct FTiles **************************************************************
 
 // ********** Begin Class ATileMap *****************************************************************
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_105_RPC_WRAPPERS_NO_PURE_DECLS \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_110_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execm_ConvertMap); \
 	DECLARE_FUNCTION(execm_GenMaps);
 
 
 LYRAGAME_API UClass* Z_Construct_UClass_ATileMap_NoRegister();
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_105_INCLASS_NO_PURE_DECLS \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_110_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesATileMap(); \
 	friend struct Z_Construct_UClass_ATileMap_Statics; \
@@ -62,7 +62,7 @@ public: \
 	DECLARE_SERIALIZER(ATileMap)
 
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_105_ENHANCED_CONSTRUCTORS \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_110_ENHANCED_CONSTRUCTORS \
 	/** Deleted move- and copy-constructors, should never be used */ \
 	ATileMap(ATileMap&&) = delete; \
 	ATileMap(const ATileMap&) = delete; \
@@ -72,13 +72,13 @@ public: \
 	NO_API virtual ~ATileMap();
 
 
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_102_PROLOG
-#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_105_GENERATED_BODY \
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_107_PROLOG
+#define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_110_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_105_RPC_WRAPPERS_NO_PURE_DECLS \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_105_INCLASS_NO_PURE_DECLS \
-	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_105_ENHANCED_CONSTRUCTORS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_110_RPC_WRAPPERS_NO_PURE_DECLS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_110_INCLASS_NO_PURE_DECLS \
+	FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_110_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
