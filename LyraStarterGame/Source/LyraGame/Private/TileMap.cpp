@@ -234,7 +234,7 @@ void ATileMap::m_GenMaps()
 	//INVERSE EDGES
 	//remember to add number of edges already registered to edges (760)
 	//ADDS ANOTHER 360 EDGES
-	for (int i = 0; i < length; i++)
+	for (int i = length - 1; i > -1; i--)
 	{
 		int sets = i * length - 1;
 
@@ -256,7 +256,6 @@ void ATileMap::m_GenMaps()
 			edges[1120 + (j + sets)] = { j + sets, (j + sets) - length, 1 };
 		}
 	}
-
 
 	InitialiseMap(edges);
 
