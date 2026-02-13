@@ -101,7 +101,7 @@ USTRUCT(Blueprintable) struct FTiles
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int to;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int weight = 1;
 	FTiles* next;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 1;	//0 = FLOOR, 1 = WALL, 2 = BOMB, 3 = SPAWN
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 1;	//0 = PATH, 1 = WALL, 2 = BOMB, 3 = SPAWN, 4 = FLOOR
 };
 
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent), Blueprintable)

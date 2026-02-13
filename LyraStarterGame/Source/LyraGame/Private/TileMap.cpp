@@ -30,7 +30,7 @@ void ATileMap::Tick(float DeltaTime)
 void ATileMap::InitialiseMap(FEdges e[])
 {
 	size = length * length;
-	int numEdges = 760;
+	int numEdges = 1520;
 
 	//Create null tiles
 	for (int i = 0; i < size; i++)
@@ -48,26 +48,26 @@ void ATileMap::InitialiseMap(FEdges e[])
 
 	//SPAWN BOMBS IN RANDOM FAIRLY CENTRAL LOCATIONS
 	int randomUnits = 0;
-	int randomTens = 0;
+	int vertPos = 0;
+	bomb1 = 0;
+	bomb2 = 0;
 
 	for (int i = 0; i < 2; i++)
 	{
 		//Calculate a random central location to place bomb 
+		while (bomb1 % 20 == randomUnits || randomUnits == 0 || randomUnits == 20)
+		{
+			randomUnits = UKismetMathLibrary::RandomIntegerInRange(1, length-1);
+		}
 
-		randomUnits = UKismetMathLibrary::RandomInteger(length/4);
-		randomTens = UKismetMathLibrary::RandomInteger(length / 4)*length;
+		//Units determines range on horixontal axis;
 
-		//Units determines range on horixontal axis; middle ten tiles
-		randomUnits = randomUnits + ((length/10) * 4);
+		//Length determine range on vertical axis; middle range of map
 
-		//Sets of length determine range on vertical axis
-		GEngine->AddOnScreenDebugMessage(-1, 15.0f, FColor::Yellow, FString::Printf(TEXT("Twenties: %i"), randomTens));
+		vertPos = (length * length) / 2;
+	
 
-		randomTens = randomTens + (((length * length) / 4) + length/8)-1;
-
-		GEngine->AddOnScreenDebugMessage(-1, 15.0f, FColor::Yellow, FString::Printf(TEXT("Twenties: %i"), randomTens));
-
-		int finalPos = randomUnits + randomTens;
+		int finalPos = randomUnits + vertPos;
 
 		if (i == 0)
 		{
@@ -168,7 +168,17 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 	while (lastNode != start)
 	{ 
 			path.Push(lastNode);
-			lastNode = pathTaken[lastNode];
+
+			if (pathTaken.Contains(lastNode))
+			{
+				lastNode = pathTaken[lastNode];
+			}
+
+			else
+			{
+				pathTaken.Add(lastNode);
+				lastNode = start;
+			}
 
 			if (tiles[lastNode]->type != 2)
 			{
@@ -185,7 +195,15 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 void ATileMap::m_GenMaps()
 {
-	FEdges edges[760];
+	FEdges edges[1540];
+
+	//Set spawns
+	int rand = UKismetMathLibrary::RandomIntegerInRange(length+1, length*2 - 2);
+
+	spawn1 = rand;
+
+	rand = UKismetMathLibrary::RandomIntegerInRange((length*length)- (2*length) + 1, (length*length) - length - 1);
+	spawn2 = rand;
 
 	//HORIZONTAL EDGES
 
@@ -202,7 +220,7 @@ void ATileMap::m_GenMaps()
 
 	//VERTICAL EDGES
 
-	//remember to add number of edges already registered to edges to account for horizontal number
+	//remember to add number of edges already registered to edges (360)
 	for (int i = 0; i < length; i++)
 	{
 		int sets = i * length;
@@ -213,38 +231,130 @@ void ATileMap::m_GenMaps()
 		}
 	}
 
+	//INVERSE EDGES
+	//remember to add number of edges already registered to edges (760)
+	//ADDS ANOTHER 360 EDGES
+	for (int i = 0; i < length; i++)
+	{
+		int sets = i * length - 1;
+
+		for (int j = length - 1; j > -1; j--)
+		{
+			edges[760 + (j + (sets))] = { j + sets, (j + sets) - 1, 1 };
+		}
+	}
+
+	//VERTICAL EDGES
+
+	//remember to add number of edges already registered to edges to account for horizontal number
+	for (int i = length - 1; i > -1; i--)
+	{
+		int sets = i * length;
+
+		for (int j = length - 1; j > -1; j--)
+		{
+			edges[1120 + (j + sets)] = { j + sets, (j + sets) - length, 1 };
+		}
+	}
+
+
 	InitialiseMap(edges);
+
+	//RANDOM POINTS SELECTED TO BE VISITED BETWEEN SPAWN AND BOMBS
+	//QUADRANT 1: < 200, UNITS < 10
+	//QUADRANT 2: < 200, UNITS BETWEEN 10 AND 19
+	//QUADRANT 3: >= 200, UNITS < 10
+	//QUADRANT 4: >= 200, UNITS BETWEEN 10 AND 19
+
+	int quad1 = 0;
+	int quad2 = 0;
+	int quad3 = 0;
+	int quad4 = 0;
+	
+	quad1 = UKismetMathLibrary::RandomIntegerInRange(20, 199);
+	quad2 = UKismetMathLibrary::RandomIntegerInRange(20, 199);
+	quad3 = UKismetMathLibrary::RandomIntegerInRange(200, 379);
+	quad4 = UKismetMathLibrary::RandomIntegerInRange(200, 379);
+
+	while (quad1 % length >= 10)
+	{
+		quad1 = UKismetMathLibrary::RandomIntegerInRange(20, 199);
+	}
+
+	while (quad2 % length < 10)
+	{
+		quad2 = UKismetMathLibrary::RandomIntegerInRange(20, 199);
+	}
+
+	while (quad3 % length >= 10)
+	{
+		quad3 = UKismetMathLibrary::RandomIntegerInRange(200, 379);
+	}
+
+	while (quad4 % length < 10)
+	{
+		quad4 = UKismetMathLibrary::RandomIntegerInRange(200, 379);
+	}
+
+	//Random points paired
+	Dijsktra(spawn1, quad1);
+	Dijsktra(quad1, bomb1);
+
+	Dijsktra(spawn1, quad2);
+	Dijsktra(quad2, bomb1);
+
+	Dijsktra(spawn2, quad3);
+	Dijsktra(quad3, bomb2);
+
+	Dijsktra(spawn2, quad4);
+	Dijsktra(quad4, bomb2);
+
+	Dijsktra(quad3, quad4);
+	Dijsktra(quad1, quad2);
+	Dijsktra(quad1, quad3);
+	Dijsktra(quad2, quad4);
 
 	// disjktra test to bombs from spawn 1
 
-	Dijsktra(length+1, bomb1);
-	Dijsktra(length+1, bomb2);
+	Dijsktra(spawn1, bomb1);
 
-	//dijkstra test from bombs to spawn 2
-	Dijsktra(bomb1, ((length * length) - length - 2));
-	Dijsktra(bomb2, ((length * length) - length - 2));
+	Dijsktra(spawn1, bomb2);
 
-	//Dijsktra test from spawn to spawn
-	//Dijsktra(length + 1, ((length * length) - length - 2));
+	// disjktra test to bombs from spawn 2
+
+	Dijsktra(spawn2, bomb1);
+
+	Dijsktra(spawn2, bomb2);
 
 	////Bomb to bomb pathing
-	//if (bomb1 % 20 < bomb2 % 20)
-	//{
-	//	Dijsktra(bomb1, bomb2);
-	//}
-
-	//else if (bomb1 % 20 > bomb2 % 20)
-	//{
-	//	Dijsktra(bomb2, bomb1);
-	//}
 	
-	//SPAWNS SET
-	tiles[length + 1]->type = 3;
-	tiles[(length * length) - length - 2]->type = 3;
+	Dijsktra(bomb1, bomb2);
+	
+	//SPAWNS SET SOMEWHERE IN MIDDLE OF TOP AND BOTTOM LAYER
+	tiles[spawn1]->type = 3;
+
+	tiles[spawn2]->type = 3;
+
+	//horizontal border walls
+	for (int i = 0; i < length; i++)
+	{
+		tiles[i]->type = 1;
+		tiles[(length * length) - i - 1]->type = 1;
+	}
+
+	//vertical border walls
+	for (int i = 0; i < length; i++)
+	{
+		tiles[length*i]->type = 1;
+		tiles[(length*i) + length - 1]->type = 1;
+	}
+
 }
 
 int ATileMap::m_ConvertMap(int tileNum)
 {
+
 	return tiles[tileNum]->type;
+	
 }
 
