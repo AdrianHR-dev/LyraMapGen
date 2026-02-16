@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Input/LyraPlayerMappableKeyProfile.h"
+#include "LyraGame/Input/LyraPlayerMappableKeyProfile.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

@@ -5,10 +5,10 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Interaction/Tasks/AbilityTask_WaitForInteractableTargets_SingleLineTrace.h"
+#include "LyraGame/Interaction/Tasks/AbilityTask_WaitForInteractableTargets_SingleLineTrace.h"
 #include "Abilities/GameplayAbilityTargetTypes.h"
 #include "Engine/CollisionProfile.h"
-#include "Interaction/InteractionQuery.h"
+#include "LyraGame/Interaction/InteractionQuery.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Inventory/IPickupable.h"
+#include "LyraGame/Inventory/IPickupable.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

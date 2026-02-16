@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Feedback/NumberPops/LyraDamagePopStyle.h"
+#include "LyraGame/Feedback/NumberPops/LyraDamagePopStyle.h"
 #include "GameplayTagContainer.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

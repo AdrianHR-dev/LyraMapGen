@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Inventory/InventoryFragment_PickupIcon.h"
+#include "LyraGame/Inventory/InventoryFragment_PickupIcon.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

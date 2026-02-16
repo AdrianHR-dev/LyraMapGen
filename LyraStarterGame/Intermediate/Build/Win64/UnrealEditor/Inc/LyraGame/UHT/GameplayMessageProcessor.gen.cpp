@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Messages/GameplayMessageProcessor.h"
+#include "LyraGame/Messages/GameplayMessageProcessor.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

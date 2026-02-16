@@ -317,11 +317,7 @@
             "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyragameplayability_death.generated.h",
             "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\source\\lyragame\\character\\lyrahealthcomponent.h",
             "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyrahealthcomponent.generated.h",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyragameplayability_death.gen.cpp",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\source\\lyragame\\abilitysystem\\abilities\\lyragameplayability_jump.cpp",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\source\\lyragame\\abilitysystem\\abilities\\lyragameplayability_jump.h",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyragameplayability_jump.generated.h",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyragameplayability_jump.gen.cpp"
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyragameplayability_death.gen.cpp"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []

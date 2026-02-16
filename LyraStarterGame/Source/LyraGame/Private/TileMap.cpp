@@ -27,10 +27,117 @@ void ATileMap::Tick(float DeltaTime)
 
 }
 
-void ATileMap::InitialiseMap(FEdges e[])
+void ATileMap::InitialiseMap()
 {
+	FEdges edges[1540];
+	int numEdges = 0;
+
+	//Set spawns
+	int rand = UKismetMathLibrary::RandomIntegerInRange(length + 1, length * 2 - 2);
+
+	spawn1 = rand;
+
+	rand = UKismetMathLibrary::RandomIntegerInRange((length * length) - (2 * length) + 1, (length * length) - length - 1);
+	spawn2 = rand;
+
+	//HORIZONTAL EDGES
+
+	//this takes us to 380 edges
+	for (int i = 0; i < length; i++)
+	{
+		int sets = i * length;
+
+		for (int j = 0; j < length - 1; j++)
+		{
+			if (i == 0)
+			{
+				edges[j + (sets)] = { j + sets, (j + sets) + 1, 1 };
+
+
+			}
+
+			else
+			{
+				edges[(j + (sets)) - i] = { j + sets, (j + sets) + 1, 1 };
+			}
+		
+			numEdges++;
+		}
+	}
+
+
+	//VERTICAL EDGES
+
+	//remember to add number of edges already registered to edges (380)
+	for (int i = 0; i < length; i++)
+	{
+		int sets = i * length;
+
+		for (int j = 0; j < length - 1; j++)
+		{
+			if (i == 0)
+			{
+				edges[380 + (j + sets)] = { j + sets, (j + sets) + length, 1 };
+
+			}
+
+			else
+			{
+				edges[380 + (j + (sets)) - i] = { j + sets, (j + sets) + length, 1 };
+			}
+
+			numEdges++;
+		}
+	}
+
+	////INVERSE EDGES
+	//remember to add number of edges already registered to edges ()
+
+	for (int i = 0; i < length; i++)
+	{
+		int sets = i * length;
+
+		for (int j = 0; j < length - 1; j++)
+		{
+			if (i == 0)
+			{
+				edges[760 + (j + (sets))] = { ((length * length) - 1) - (j + sets), (((length * length) - 1) - (j + sets) - 1), 1 };
+			}
+
+			else
+			{
+				edges[760 + (j + (sets)) - i] = { ((length * length) - 1) - (j + sets), (((length * length) - 1) - (j + sets) - 1), 1 };
+			}
+
+			numEdges++;
+		}
+	}
+
+	////VERTICAL EDGES (upwards)
+	for (int i = 0; i < length; i++)
+	{
+		int sets = i * length;
+
+		for (int j = 0; j < length - 1; j++)
+		{
+			if (i == 0)
+			{
+				edges[1140 + (j + sets)] = { (length * length - 1) - (j + sets), (((length * length - 1) - (j + sets)) - length), 1 };
+			}
+
+			else
+			{
+				edges[1140 + (j + sets) - i] = { (length * length - 1) - (j + sets), (((length * length - 1) - (j + sets)) - length), 1 };
+			}
+
+			numEdges++;
+		}
+
+	}
+
+	GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("edges: %i"), numEdges));
+
 	size = length * length;
-	int numEdges = 1520;
 
 	//Create null tiles
 	for (int i = 0; i < size; i++)
@@ -38,10 +145,11 @@ void ATileMap::InitialiseMap(FEdges e[])
 		tiles[i] = nullptr;
 	}
 
+
 	//Link tiles to edges
 	for (int i = 0; i < numEdges; i++)
 	{
-		tiles[e[i].from] = getAdjacencyList(e[i].to, e[i].weight, tiles[e[i].from]);
+		tiles[edges[i].from] = getAdjacencyList(edges[i].to, edges[i].weight, tiles[edges[i].from]);
 	}
 
 	//SPACE FOR CUSTOMISING TILES HERE
@@ -164,6 +272,7 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 	TArray<int> path;
 	int lastNode = end;
 
+	tiles[lastNode]->type = 0;
 
 	while (lastNode != start)
 	{ 
@@ -195,93 +304,7 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 void ATileMap::m_GenMaps()
 {
-	FEdges edges[1520];
-	int numEdges = 0;
-
-	//Set spawns
-	int rand = UKismetMathLibrary::RandomIntegerInRange(length+1, length*2 - 2);
-
-	spawn1 = rand;
-
-	rand = UKismetMathLibrary::RandomIntegerInRange((length*length)- (2*length) + 1, (length*length) - length - 1);
-	spawn2 = rand;
-
-	//HORIZONTAL EDGES
-
-	//this takes us to 342 edges
-	for (int i = 0; i < length; i++)
-	{
-		int sets = i * length;
-
-		for (int j = 0; j < length-1; j++)
-		{
-			edges[j + (sets)] = { j + sets, (j + sets) + 1, 1 };
-			numEdges++;
-		}
-	}
-
-	GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("Edges: %i"), numEdges));
-	////VERTICAL EDGES
-
-	//remember to add number of edges already registered to edges (360)
-	for (int i = 0; i < length; i++)
-	{
-		int sets = i * length;
-
-		for (int j = 0; j < length - 1; j++)
-		{
-			edges[380 + (j + sets)] = { j + sets, (j + sets) + length, 1 };
-			numEdges++;
-		}
-	}
-	//GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("Edges: %i"), numEdges));
-
-	////INVERSE EDGES
-	//remember to add number of edges already registered to edges ()
-	//ADDS ANOTHER 342 EDGES
-	
-
-	for (int i = 0; i < length; i++)
-	{
-		int sets = i * length;
-
-		for (int j = 0; j < length - 1; j++)
-		{
-			edges[760+(j + (sets))] = { ((length * length) - 1) - (j + sets), (((length * length) - 1) - (j + sets) - 1), 1 };
-			numEdges++;
-		}
-	}
-
-	//GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("Edges: %i"), numEdges));
-	////VERTICAL EDGES
-
-	//remember to add number of edges already registered to edges (360)
-	for (int i = 0; i < length; i++)
-	{
-		int sets = i * length;
-
-		for (int j = 0; j < length - 1; j++)
-		{
-			edges[1140 + (j + sets)] = { (length*length - 1) - (j + sets), (((length * length - 1) - (j + sets)) - length), 1 };
-			numEdges++;
-		}
-
-	}
-
-	//GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("Edges: %i"), numEdges));
-
-	//for (int i = 0; i < length; i++)
-	//{
-	//	int sets = i * length;
-
-	//	for (int j = 0; j < length-1; j++)
-	//	{
-	//		//edges[j + (sets)] = { j + sets, (j + sets) + 1, 1 };
-	//		edges[j + (sets)] = {j+sets, (j+sets)+1 , 1};
-	//	}
-	//}
-
-	//InitialiseMap(edges);
+	InitialiseMap();
 
 	//RANDOM POINTS SELECTED TO BE VISITED BETWEEN SPAWN AND BOMBS
 	//QUADRANT 1: < 200, UNITS < 10
@@ -320,57 +343,65 @@ void ATileMap::m_GenMaps()
 	}
 
 	////Random points paired
-	//Dijsktra(spawn1, quad1);
-	//Dijsktra(quad1, bomb1);
+	Dijsktra(spawn1, quad1);
+	Dijsktra(quad1, bomb1);
 
-	//Dijsktra(spawn1, quad2);
-	//Dijsktra(quad2, bomb1);
+	Dijsktra(spawn1, quad2);
+	Dijsktra(quad2, bomb1);
 
-	//Dijsktra(spawn2, quad3);
-	//Dijsktra(quad3, bomb2);
+	Dijsktra(spawn2, quad3);
+	Dijsktra(quad3, bomb2);
 
-	//Dijsktra(spawn2, quad4);
-	//Dijsktra(quad4, bomb2);
+	Dijsktra(spawn2, quad4);
+	Dijsktra(quad4, bomb2);
 
-	//Dijsktra(quad3, quad4);
-	//Dijsktra(quad1, quad2);
-	//Dijsktra(quad1, quad3);
-	//Dijsktra(quad2, quad4);
+	Dijsktra(quad3, quad4);
+	Dijsktra(quad1, quad2);
+	Dijsktra(quad1, quad3);
+	Dijsktra(quad2, quad4);
 
-	// disjktra test to bombs from spawn 1
+	//// disjktra test to bombs from spawn 1
 
-	//Dijsktra(22, bomb1);
+	Dijsktra(spawn1, bomb1);
 
-	//Dijsktra(spawn1, bomb2);
+	Dijsktra(spawn1, bomb2);
 
-	//// disjktra test to bombs from spawn 2
+	// disjktra test to bombs from spawn 2
 
-	//Dijsktra(spawn2, bomb1);
+	Dijsktra(spawn2, bomb1);
 
-	//Dijsktra(spawn2, bomb2);
+	Dijsktra(spawn2, bomb2);
 
-	//////Bomb to bomb pathing
-	//
-	//Dijsktra(bomb1, bomb2);
-	//
-	////SPAWNS SET SOMEWHERE IN MIDDLE OF TOP AND BOTTOM LAYER
-	//tiles[spawn1]->type = 3;
+	//Bomb to bomb pathing
 
-	//tiles[spawn2]->type = 3;
+	Dijsktra(bomb1, bomb2);
+
+	//SPAWNS SET SOMEWHERE IN MIDDLE OF TOP AND BOTTOM LAYER
+	tiles[spawn1]->type = 3;
+
+	tiles[spawn2]->type = 3;
 
 	//horizontal border walls
-	//for (int i = 0; i < length; i++)
-	//{
-	//	tiles[i]->type = 1;
-	//	tiles[(length * length) - i - 1]->type = 1;
-	//}
+	for (int i = 0; i < length; i++)
+	{
+		tiles[i]->type = 1;
+		tiles[(length * length) - i - 1]->type = 1;
+	}
 
-	////vertical border walls
-	//for (int i = 0; i < length; i++)
-	//{
-	//	tiles[length*i]->type = 1;
-	//	tiles[(length*i) + length - 1]->type = 1;
-	//}
+	//vertical border walls
+	for (int i = 0; i < length; i++)
+	{
+		tiles[length*i]->type = 1;
+		tiles[(length*i) + length - 1]->type = 1;
+	}
+
+	for (int i = 0; i < size; i++)
+	{
+		if (tiles[i]->type == 4)
+		{
+			tiles[i]->type = 1;
+		}
+	}
 
 }
 

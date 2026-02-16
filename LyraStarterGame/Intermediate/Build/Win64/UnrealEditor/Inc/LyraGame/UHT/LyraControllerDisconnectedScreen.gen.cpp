@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "UI/Foundation/LyraControllerDisconnectedScreen.h"
+#include "LyraGame/UI/Foundation/LyraControllerDisconnectedScreen.h"
 #include "GameplayTagContainer.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

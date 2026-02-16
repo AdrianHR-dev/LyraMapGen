@@ -99,9 +99,9 @@ USTRUCT(Blueprintable) struct FTiles
 	GENERATED_BODY()
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int to;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int weight = 1;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int weight;
 	FTiles* next;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 1;	//0 = PATH, 1 = WALL, 2 = BOMB, 3 = SPAWN, 4 = FLOOR
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 4;	//0 = PATH, 1 = WALL, 2 = BOMB, 3 = SPAWN, 4 = FLOOR
 };
 
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent), Blueprintable)
@@ -113,7 +113,7 @@ public:
 	// Sets default values for this actor's properties
 	ATileMap();
 
-	void InitialiseMap(FEdges e[]);
+	void InitialiseMap();
 
 	FTiles* getAdjacencyList(int dest, int edge, FTiles* start)
 	{

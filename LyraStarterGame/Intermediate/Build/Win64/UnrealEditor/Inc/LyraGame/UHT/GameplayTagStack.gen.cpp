@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "System/GameplayTagStack.h"
+#include "LyraGame/System/GameplayTagStack.h"
 #include "GameplayTagContainer.h"
 #include "Net/Serialization/FastArraySerializerImplementation.h"
 

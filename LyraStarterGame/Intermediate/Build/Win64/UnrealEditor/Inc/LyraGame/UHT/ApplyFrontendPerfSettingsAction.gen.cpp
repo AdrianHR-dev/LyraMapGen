@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "UI/Frontend/ApplyFrontendPerfSettingsAction.h"
+#include "LyraGame/UI/Frontend/ApplyFrontendPerfSettingsAction.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Weapons/InventoryFragment_ReticleConfig.h"
+#include "LyraGame/Weapons/InventoryFragment_ReticleConfig.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
