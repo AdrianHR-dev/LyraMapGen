@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Tests/LyraTestControllerBootTest.h"
+#include "Tests/LyraTestControllerBootTest.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

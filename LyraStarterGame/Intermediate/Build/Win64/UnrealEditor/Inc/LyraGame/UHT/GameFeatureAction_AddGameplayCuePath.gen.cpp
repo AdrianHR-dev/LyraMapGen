@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/GameFeatures/GameFeatureAction_AddGameplayCuePath.h"
+#include "GameFeatures/GameFeatureAction_AddGameplayCuePath.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

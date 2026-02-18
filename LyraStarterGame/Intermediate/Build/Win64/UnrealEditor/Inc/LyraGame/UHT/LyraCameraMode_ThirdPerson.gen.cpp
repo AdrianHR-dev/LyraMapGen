@@ -5,9 +5,9 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Camera/LyraCameraMode_ThirdPerson.h"
+#include "Camera/LyraCameraMode_ThirdPerson.h"
+#include "Camera/LyraPenetrationAvoidanceFeeler.h"
 #include "Curves/CurveFloat.h"
-#include "LyraGame/Camera/LyraPenetrationAvoidanceFeeler.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

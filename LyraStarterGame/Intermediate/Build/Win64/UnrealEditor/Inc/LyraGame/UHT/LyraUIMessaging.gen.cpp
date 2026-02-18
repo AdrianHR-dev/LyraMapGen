@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/Subsystem/LyraUIMessaging.h"
+#include "UI/Subsystem/LyraUIMessaging.h"
 #include "Engine/LocalPlayer.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraEditor/Validation/EditorValidator_Blueprints.h"
+#include "Validation/EditorValidator_Blueprints.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

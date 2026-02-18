@@ -5,8 +5,8 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Equipment/LyraEquipmentManagerComponent.h"
-#include "LyraGame/AbilitySystem/LyraAbilitySet.h"
+#include "Equipment/LyraEquipmentManagerComponent.h"
+#include "AbilitySystem/LyraAbilitySet.h"
 #include "Net/Serialization/FastArraySerializerImplementation.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

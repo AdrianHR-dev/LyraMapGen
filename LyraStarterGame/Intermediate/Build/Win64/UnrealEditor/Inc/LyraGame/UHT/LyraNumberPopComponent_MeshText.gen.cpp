@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Feedback/NumberPops/LyraNumberPopComponent_MeshText.h"
+#include "Feedback/NumberPops/LyraNumberPopComponent_MeshText.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Settings/CustomSettings/LyraSettingValueDiscrete_OverallQuality.h"
+#include "Settings/CustomSettings/LyraSettingValueDiscrete_OverallQuality.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

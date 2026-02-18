@@ -172,8 +172,9 @@ void ATileMap::InitialiseMap()
 
 		//Length determine range on vertical axis; middle range of map
 
-		vertPos = (length * length) / 2;
+		vertPos = UKismetMathLibrary::RandomIntegerInRange((length/2) - 2, (length/2) + 2);
 	
+		vertPos = vertPos * 20;
 
 		int finalPos = randomUnits + vertPos;
 
@@ -289,7 +290,7 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 				lastNode = start;
 			}
 
-			if (tiles[lastNode]->type != 2)
+			if (tiles[lastNode]->type != 2 && tiles[lastNode]->type != 3)
 			{
 				tiles[lastNode]->type = 0;
 			}
@@ -374,8 +375,6 @@ void ATileMap::m_GenMaps()
 
 	//Bomb to bomb pathing
 
-	Dijsktra(bomb1, bomb2);
-
 	//SPAWNS SET SOMEWHERE IN MIDDLE OF TOP AND BOTTOM LAYER
 	tiles[spawn1]->type = 3;
 
@@ -400,6 +399,11 @@ void ATileMap::m_GenMaps()
 		if (tiles[i]->type == 4)
 		{
 			tiles[i]->type = 1;
+		}
+
+		if (i == bomb1 || i == bomb2)
+		{
+			tiles[i]->type = 2;
 		}
 	}
 

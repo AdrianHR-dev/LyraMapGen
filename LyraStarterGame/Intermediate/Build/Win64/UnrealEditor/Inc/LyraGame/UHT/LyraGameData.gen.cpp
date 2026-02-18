@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/System/LyraGameData.h"
+#include "System/LyraGameData.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

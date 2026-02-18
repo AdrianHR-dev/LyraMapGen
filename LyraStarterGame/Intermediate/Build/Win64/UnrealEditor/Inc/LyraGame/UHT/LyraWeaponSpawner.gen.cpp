@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Weapons/LyraWeaponSpawner.h"
+#include "Weapons/LyraWeaponSpawner.h"
 #include "Engine/HitResult.h"
 #include "GameplayTagContainer.h"
 

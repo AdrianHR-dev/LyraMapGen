@@ -5,8 +5,8 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Messages/LyraVerbMessageReplication.h"
-#include "LyraGame/Messages/LyraVerbMessage.h"
+#include "Messages/LyraVerbMessageReplication.h"
+#include "Messages/LyraVerbMessage.h"
 #include "Net/Serialization/FastArraySerializerImplementation.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

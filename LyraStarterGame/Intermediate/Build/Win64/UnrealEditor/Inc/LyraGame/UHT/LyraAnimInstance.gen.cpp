@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Animation/LyraAnimInstance.h"
+#include "Animation/LyraAnimInstance.h"
 #include "Components/SkeletalMeshComponent.h"
 #include "GameplayEffectTypes.h"
 

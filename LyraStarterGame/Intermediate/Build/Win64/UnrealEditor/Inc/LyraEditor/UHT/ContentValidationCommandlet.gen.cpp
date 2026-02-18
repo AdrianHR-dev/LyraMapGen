@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraEditor/Commandlets/ContentValidationCommandlet.h"
+#include "Commandlets/ContentValidationCommandlet.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

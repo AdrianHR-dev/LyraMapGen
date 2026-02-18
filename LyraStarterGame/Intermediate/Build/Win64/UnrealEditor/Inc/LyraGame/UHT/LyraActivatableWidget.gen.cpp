@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/LyraActivatableWidget.h"
+#include "UI/LyraActivatableWidget.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Teams/AsyncAction_ObserveTeamColors.h"
+#include "Teams/AsyncAction_ObserveTeamColors.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

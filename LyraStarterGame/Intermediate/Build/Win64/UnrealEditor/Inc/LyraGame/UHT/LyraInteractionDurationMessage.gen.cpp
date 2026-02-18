@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Interaction/LyraInteractionDurationMessage.h"
+#include "Interaction/LyraInteractionDurationMessage.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

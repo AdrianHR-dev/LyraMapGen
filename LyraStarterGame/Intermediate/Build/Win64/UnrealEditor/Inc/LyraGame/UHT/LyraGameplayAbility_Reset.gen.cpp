@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/AbilitySystem/Abilities/LyraGameplayAbility_Reset.h"
+#include "AbilitySystem/Abilities/LyraGameplayAbility_Reset.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

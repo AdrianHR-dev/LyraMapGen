@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/IndicatorSystem/IndicatorDescriptor.h"
+#include "UI/IndicatorSystem/IndicatorDescriptor.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Settings/CustomSettings/LyraSettingAction_SafeZoneEditor.h"
+#include "Settings/CustomSettings/LyraSettingAction_SafeZoneEditor.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

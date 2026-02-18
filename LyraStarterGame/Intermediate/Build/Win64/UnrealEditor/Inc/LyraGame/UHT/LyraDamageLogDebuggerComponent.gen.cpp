@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Weapons/LyraDamageLogDebuggerComponent.h"
+#include "Weapons/LyraDamageLogDebuggerComponent.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
