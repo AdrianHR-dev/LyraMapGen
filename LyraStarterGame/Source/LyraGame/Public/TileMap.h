@@ -128,9 +128,12 @@ public:
 
 	UFUNCTION(BlueprintCallable) void m_GenMaps();
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
+	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
+	UFUNCTION(BlueprintCallable) int m_WallCount(int tile);
 
 	FTiles* tiles[400];		
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int fitness;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length = 20;
 

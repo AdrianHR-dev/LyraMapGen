@@ -20,13 +20,13 @@ public:
 	ALevelGeneratorCPP();
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_offset;
-	//UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<AGenMap>> m_maps;
-	//UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<AGenMap> m_finalMap;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 10;
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<ATileMap> m_maps;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<ATileMap> m_finalMap;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<ATileMap>> m_maps;
 
 	UFUNCTION(BlueprintCallable) void m_GenMap();
-	UFUNCTION(BlueprintCallable) int m_ReturnTile(int tileNum);
+	UFUNCTION(BlueprintCallable) void m_CompareMaps();
 
 
 protected:

@@ -38,6 +38,7 @@ void ATileMap::InitialiseMap()
 	spawn1 = rand;
 
 	rand = UKismetMathLibrary::RandomIntegerInRange((length * length) - (2 * length) + 1, (length * length) - length - 1);
+
 	spawn2 = rand;
 
 	//HORIZONTAL EDGES
@@ -52,8 +53,6 @@ void ATileMap::InitialiseMap()
 			if (i == 0)
 			{
 				edges[j + (sets)] = { j + sets, (j + sets) + 1, 1 };
-
-
 			}
 
 			else
@@ -438,10 +437,86 @@ void ATileMap::m_GenMaps()
 
 }
 
+void ATileMap::m_FitnessFunction()
+{
+	bool visible = true;
+
+	//Are spawns visible from eachother?
+	for (int i = 0; i < length; i++)
+	{
+		if (tiles[spawn1 + length]->type == 1)
+		{
+			visible = false;
+		}
+	}
+
+	//Dcrease if spawns visible
+	if (!visible)
+	{
+		fitness = fitness + 5;
+	}
+
+	else
+	{
+		fitness = fitness - 5;
+	}
+
+	//Check for dead ends
+
+	for (int i = 0; i < length * length; i++)
+	{
+		if (tiles[i]->type == 0 || tiles[i]->type == 4)
+		{
+			if (m_WallCount(i) >= 3)
+			{
+				fitness = fitness - 5;
+			}
+		}
+
+		if (tiles[i]->type == 2)
+		{
+			if (m_WallCount(i) >= 3)
+			{
+				fitness = fitness - 5;
+			}
+		}
+	}
+
+}
+
 int ATileMap::m_ConvertMap(int tileNum)
 {
 
 	return tiles[tileNum]->type;
 	
+}
+
+int ATileMap::m_WallCount(int tile)
+{
+	int walls = 0;
+
+	//Count walls surrounding current tile
+	if (tiles[tile + 1]->type == 1)
+	{
+		walls++;
+	}
+
+	if (tiles[tile - 1]->type == 1)
+	{
+		walls++;
+	}
+
+	if (tiles[tile - length]->type == 1)
+	{
+		walls++;
+	}
+
+	if (tiles[tile + length]->type == 1)
+	{
+		walls++;
+	}
+
+	return walls;
+
 }
 

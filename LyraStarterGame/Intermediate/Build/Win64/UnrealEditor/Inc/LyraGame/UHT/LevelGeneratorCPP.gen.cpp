@@ -19,6 +19,35 @@ LYRAGAME_API UClass* Z_Construct_UClass_ATileMap_NoRegister();
 UPackage* Z_Construct_UPackage__Script_LyraGame();
 // ********** End Cross Module References **********************************************************
 
+// ********** Begin Class ALevelGeneratorCPP Function m_CompareMaps ********************************
+struct Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/LevelGeneratorCPP.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ALevelGeneratorCPP, nullptr, "m_CompareMaps", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps_Statics::Function_MetaDataParams), Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps_Statics::Function_MetaDataParams)},  };
+UFunction* Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(ALevelGeneratorCPP::execm_CompareMaps)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->m_CompareMaps();
+	P_NATIVE_END;
+}
+// ********** End Class ALevelGeneratorCPP Function m_CompareMaps **********************************
+
 // ********** Begin Class ALevelGeneratorCPP Function m_GenMap *************************************
 struct Z_Construct_UFunction_ALevelGeneratorCPP_m_GenMap_Statics
 {
@@ -48,59 +77,13 @@ DEFINE_FUNCTION(ALevelGeneratorCPP::execm_GenMap)
 }
 // ********** End Class ALevelGeneratorCPP Function m_GenMap ***************************************
 
-// ********** Begin Class ALevelGeneratorCPP Function m_ReturnTile *********************************
-struct Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics
-{
-	struct LevelGeneratorCPP_eventm_ReturnTile_Parms
-	{
-		int32 tileNum;
-		int32 ReturnValue;
-	};
-#if WITH_METADATA
-	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
-		{ "ModuleRelativePath", "Public/LevelGeneratorCPP.h" },
-	};
-#endif // WITH_METADATA
-	static const UECodeGen_Private::FIntPropertyParams NewProp_tileNum;
-	static const UECodeGen_Private::FIntPropertyParams NewProp_ReturnValue;
-	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
-	static const UECodeGen_Private::FFunctionParams FuncParams;
-};
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::NewProp_tileNum = { "tileNum", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(LevelGeneratorCPP_eventm_ReturnTile_Parms, tileNum), METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(LevelGeneratorCPP_eventm_ReturnTile_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::PropPointers[] = {
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::NewProp_tileNum,
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::NewProp_ReturnValue,
-};
-static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ALevelGeneratorCPP, nullptr, "m_ReturnTile", Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::PropPointers), sizeof(Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::LevelGeneratorCPP_eventm_ReturnTile_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::Function_MetaDataParams), Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::Function_MetaDataParams)},  };
-static_assert(sizeof(Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::LevelGeneratorCPP_eventm_ReturnTile_Parms) < MAX_uint16);
-UFunction* Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile()
-{
-	static UFunction* ReturnFunction = nullptr;
-	if (!ReturnFunction)
-	{
-		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile_Statics::FuncParams);
-	}
-	return ReturnFunction;
-}
-DEFINE_FUNCTION(ALevelGeneratorCPP::execm_ReturnTile)
-{
-	P_GET_PROPERTY(FIntProperty,Z_Param_tileNum);
-	P_FINISH;
-	P_NATIVE_BEGIN;
-	*(int32*)Z_Param__Result=P_THIS->m_ReturnTile(Z_Param_tileNum);
-	P_NATIVE_END;
-}
-// ********** End Class ALevelGeneratorCPP Function m_ReturnTile ***********************************
-
 // ********** Begin Class ALevelGeneratorCPP *******************************************************
 void ALevelGeneratorCPP::StaticRegisterNativesALevelGeneratorCPP()
 {
 	UClass* Class = ALevelGeneratorCPP::StaticClass();
 	static const FNameNativePtrPair Funcs[] = {
+		{ "m_CompareMaps", &ALevelGeneratorCPP::execm_CompareMaps },
 		{ "m_GenMap", &ALevelGeneratorCPP::execm_GenMap },
-		{ "m_ReturnTile", &ALevelGeneratorCPP::execm_ReturnTile },
 	};
 	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
 }
@@ -148,24 +131,29 @@ struct Z_Construct_UClass_ALevelGeneratorCPP_Statics
 		{ "Category", "LevelGeneratorCPP" },
 		{ "ModuleRelativePath", "Public/LevelGeneratorCPP.h" },
 	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_m_population_MetaData[] = {
+		{ "Category", "LevelGeneratorCPP" },
+		{ "ModuleRelativePath", "Public/LevelGeneratorCPP.h" },
+	};
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_m_finalMap_MetaData[] = {
+		{ "Category", "LevelGeneratorCPP" },
+		{ "ModuleRelativePath", "Public/LevelGeneratorCPP.h" },
+	};
 	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_m_maps_MetaData[] = {
 		{ "Category", "LevelGeneratorCPP" },
-#if !UE_BUILD_SHIPPING
-		{ "Comment", "//UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<AGenMap>> m_maps;\n//UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<AGenMap> m_finalMap;\n" },
-#endif
 		{ "ModuleRelativePath", "Public/LevelGeneratorCPP.h" },
-#if !UE_BUILD_SHIPPING
-		{ "ToolTip", "UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<AGenMap>> m_maps;\nUPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<AGenMap> m_finalMap;" },
-#endif
 	};
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FIntPropertyParams NewProp_m_offset;
-	static const UECodeGen_Private::FObjectPropertyParams NewProp_m_maps;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_m_population;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_m_finalMap;
+	static const UECodeGen_Private::FObjectPropertyParams NewProp_m_maps_Inner;
+	static const UECodeGen_Private::FArrayPropertyParams NewProp_m_maps;
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
+		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps, "m_CompareMaps" }, // 1785514611
 		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_GenMap, "m_GenMap" }, // 1134817768
-		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_ReturnTile, "m_ReturnTile" }, // 791509549
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -174,9 +162,15 @@ struct Z_Construct_UClass_ALevelGeneratorCPP_Statics
 	static const UECodeGen_Private::FClassParams ClassParams;
 };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_offset = { "m_offset", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALevelGeneratorCPP, m_offset), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_offset_MetaData), NewProp_m_offset_MetaData) };
-const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps = { "m_maps", nullptr, (EPropertyFlags)0x0114000000000005, UECodeGen_Private::EPropertyGenFlags::Object | UECodeGen_Private::EPropertyGenFlags::ObjectPtr, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALevelGeneratorCPP, m_maps), Z_Construct_UClass_ATileMap_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_maps_MetaData), NewProp_m_maps_MetaData) };
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_population = { "m_population", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALevelGeneratorCPP, m_population), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_population_MetaData), NewProp_m_population_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_finalMap = { "m_finalMap", nullptr, (EPropertyFlags)0x0114000000000005, UECodeGen_Private::EPropertyGenFlags::Object | UECodeGen_Private::EPropertyGenFlags::ObjectPtr, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALevelGeneratorCPP, m_finalMap), Z_Construct_UClass_ATileMap_NoRegister, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_finalMap_MetaData), NewProp_m_finalMap_MetaData) };
+const UECodeGen_Private::FObjectPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps_Inner = { "m_maps", nullptr, (EPropertyFlags)0x0104000000000000, UECodeGen_Private::EPropertyGenFlags::Object | UECodeGen_Private::EPropertyGenFlags::ObjectPtr, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, 0, Z_Construct_UClass_ATileMap_NoRegister, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FArrayPropertyParams Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps = { "m_maps", nullptr, (EPropertyFlags)0x0114000000000005, UECodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ALevelGeneratorCPP, m_maps), EArrayPropertyFlags::None, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_maps_MetaData), NewProp_m_maps_MetaData) };
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_ALevelGeneratorCPP_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_offset,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_population,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_finalMap,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps_Inner,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ALevelGeneratorCPP_Statics::NewProp_m_maps,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ALevelGeneratorCPP_Statics::PropPointers) < 2048);
@@ -216,10 +210,10 @@ ALevelGeneratorCPP::~ALevelGeneratorCPP() {}
 struct Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_ALevelGeneratorCPP, ALevelGeneratorCPP::StaticClass, TEXT("ALevelGeneratorCPP"), &Z_Registration_Info_UClass_ALevelGeneratorCPP, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALevelGeneratorCPP), 2550507801U) },
+		{ Z_Construct_UClass_ALevelGeneratorCPP, ALevelGeneratorCPP::StaticClass, TEXT("ALevelGeneratorCPP"), &Z_Registration_Info_UClass_ALevelGeneratorCPP, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALevelGeneratorCPP), 468023904U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_209473532(TEXT("/Script/LyraGame"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_3129893303(TEXT("/Script/LyraGame"),
 	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);

@@ -45,6 +45,8 @@ struct FTiles;
 
 // ********** Begin Class ATileMap *****************************************************************
 #define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_110_RPC_WRAPPERS_NO_PURE_DECLS \
+	DECLARE_FUNCTION(execm_WallCount); \
+	DECLARE_FUNCTION(execm_FitnessFunction); \
 	DECLARE_FUNCTION(execm_ConvertMap); \
 	DECLARE_FUNCTION(execm_GenMaps);
 

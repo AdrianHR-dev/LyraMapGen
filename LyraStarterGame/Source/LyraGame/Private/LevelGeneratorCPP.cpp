@@ -29,19 +29,32 @@ void ALevelGeneratorCPP::Tick(float DeltaTime)
 
 void ALevelGeneratorCPP::m_GenMap()
 {
-	FVector location(0.0f, 0.0f, -200);
-	FRotator rotation(0.0f, 0.0f, 0.0f);
-	m_maps = GetWorld()->SpawnActor<ATileMap>(location, rotation);
+	for (int i = 0; i < m_population; i++)
+	{
+		m_maps.Push(GetWorld()->SpawnActor<ATileMap>());
+		//Procure a tile map
+		m_maps[i]->m_GenMaps();
+		m_maps[i]->m_FitnessFunction();
+	}
 
-	////Procure a tile map
-	m_maps->m_GenMaps();
+	m_CompareMaps();
+
 }
 
-int ALevelGeneratorCPP::m_ReturnTile(int tileNum)
+void ALevelGeneratorCPP::m_CompareMaps()
 {
-	//Find tile at current location
-	return m_maps->m_ConvertMap(tileNum);
+	//initialised as first map
+	m_finalMap = m_maps[0];
+
+	for (int i = 0; i < m_population; i++)
+	{
+		if (m_maps[i]->fitness > m_finalMap->fitness)
+		{
+			m_finalMap = m_maps[i];
+		}
+	}
 }
+
 
 
 
