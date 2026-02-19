@@ -373,8 +373,6 @@ void ATileMap::m_GenMaps()
 
 	Dijsktra(spawn2, bomb2);
 
-	//Bomb to bomb pathing
-
 	//SPAWNS SET SOMEWHERE IN MIDDLE OF TOP AND BOTTOM LAYER
 	tiles[spawn1]->type = 3;
 
@@ -399,6 +397,37 @@ void ATileMap::m_GenMaps()
 		if (tiles[i]->type == 4)
 		{
 			tiles[i]->type = 1;
+		}
+
+		if (tiles[i]->type == 0)
+		{
+			//HORIZONTAL PATH WIDENED
+			if ((tiles[i + 1]->type == 0 || tiles[i-1] == 0))
+			{
+				if (i < (length * length) - length*2 && (tiles[i + length]->type == 1))
+				{
+					tiles[i + length]->type = 4;
+				}
+
+				if (i > length * 2 && (tiles[i + length]->type == 1))
+				{
+					tiles[i - length]->type = 4;
+				}
+			}
+
+			//VERTICAL PATH WIDENED
+			if (tiles[i + length]->type == 0 || tiles[i - length] == 0)
+			{
+				if (i % length < (length - 2) && (tiles[i+1]->type == 1))
+				{
+					tiles[i + 1]->type = 4;
+				}
+
+				if (i % length > 1 && (tiles[i - 1]->type == 1))
+				{
+					tiles[i - 1]->type = 4;
+				}
+			}
 		}
 
 		if (i == bomb1 || i == bomb2)

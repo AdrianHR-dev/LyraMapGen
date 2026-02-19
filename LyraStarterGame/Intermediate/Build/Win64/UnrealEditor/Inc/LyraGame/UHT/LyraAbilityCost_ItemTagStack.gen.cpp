@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "AbilitySystem/Abilities/LyraAbilityCost_ItemTagStack.h"
+#include "LyraGame/AbilitySystem/Abilities/LyraAbilityCost_ItemTagStack.h"
 #include "GameplayTagContainer.h"
 #include "ScalableFloat.h"
 

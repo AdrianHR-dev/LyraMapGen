@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Player/LyraCheatManager.h"
+#include "LyraGame/Player/LyraCheatManager.h"
 #include "GameFramework/PlayerController.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

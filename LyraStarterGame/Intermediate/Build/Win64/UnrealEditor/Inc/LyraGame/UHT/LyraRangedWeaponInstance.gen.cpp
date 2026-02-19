@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Weapons/LyraRangedWeaponInstance.h"
+#include "LyraGame/Weapons/LyraRangedWeaponInstance.h"
 #include "Curves/CurveFloat.h"
 #include "GameplayTagContainer.h"
 

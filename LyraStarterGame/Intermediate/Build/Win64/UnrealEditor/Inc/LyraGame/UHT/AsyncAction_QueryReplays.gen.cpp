@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Replays/AsyncAction_QueryReplays.h"
+#include "LyraGame/Replays/AsyncAction_QueryReplays.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

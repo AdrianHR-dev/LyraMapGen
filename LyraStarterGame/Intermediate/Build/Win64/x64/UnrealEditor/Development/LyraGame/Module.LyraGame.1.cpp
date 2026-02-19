@@ -32,4 +32,3 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraAbilityCost_PlayerTagStack.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraGameplayAbility.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraGameplayAbility_Death.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraGameplayAbility_Jump.cpp"

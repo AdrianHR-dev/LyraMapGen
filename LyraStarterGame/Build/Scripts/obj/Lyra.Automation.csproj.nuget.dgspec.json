@@ -179,7 +179,7 @@
             "Magick.NET-Q16-HDRI-AnyCPU": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[14.7.0, )"
+              "version": "[14.0.0, )"
             },
             "System.Drawing.Common": {
               "target": "Package",
@@ -396,7 +396,7 @@
             "Magick.NET-Q16-HDRI-AnyCPU": {
               "suppressParent": "All",
               "target": "Package",
-              "version": "[14.7.0, )"
+              "version": "[14.0.0, )"
             },
             "Microsoft.CSharp": {
               "target": "Package",

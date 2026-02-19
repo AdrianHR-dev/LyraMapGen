@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Interaction/InteractionStatics.h"
+#include "LyraGame/Interaction/InteractionStatics.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

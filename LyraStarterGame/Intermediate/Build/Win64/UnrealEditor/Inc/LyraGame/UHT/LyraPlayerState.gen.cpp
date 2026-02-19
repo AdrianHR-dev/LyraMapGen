@@ -5,11 +5,11 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Player/LyraPlayerState.h"
+#include "LyraGame/Player/LyraPlayerState.h"
 #include "GameplayTagContainer.h"
 #include "GenericTeamAgentInterface.h"
-#include "Messages/LyraVerbMessage.h"
-#include "System/GameplayTagStack.h"
+#include "LyraGame/Messages/LyraVerbMessage.h"
+#include "LyraGame/System/GameplayTagStack.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

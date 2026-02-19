@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Equipment/LyraPickupDefinition.h"
+#include "LyraGame/Equipment/LyraPickupDefinition.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

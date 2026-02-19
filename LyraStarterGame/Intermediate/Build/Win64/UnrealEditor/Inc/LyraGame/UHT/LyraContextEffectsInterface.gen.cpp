@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Feedback/ContextEffects/LyraContextEffectsInterface.h"
+#include "LyraGame/Feedback/ContextEffects/LyraContextEffectsInterface.h"
 #include "Engine/HitResult.h"
 #include "GameplayTagContainer.h"
 

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "GameFeatures/GameFeatureAction_AddAbilities.h"
+#include "LyraGame/GameFeatures/GameFeatureAction_AddAbilities.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

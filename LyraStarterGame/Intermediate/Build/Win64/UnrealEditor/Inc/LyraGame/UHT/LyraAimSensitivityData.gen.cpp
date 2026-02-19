@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Input/LyraAimSensitivityData.h"
+#include "LyraGame/Input/LyraAimSensitivityData.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

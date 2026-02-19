@@ -5,10 +5,10 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Weapons/LyraWeaponInstance.h"
-#include "Cosmetics/LyraCosmeticAnimationTypes.h"
+#include "LyraGame/Weapons/LyraWeaponInstance.h"
 #include "GameFramework/InputDevicePropertyHandle.h"
 #include "GameplayTagContainer.h"
+#include "LyraGame/Cosmetics/LyraCosmeticAnimationTypes.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
