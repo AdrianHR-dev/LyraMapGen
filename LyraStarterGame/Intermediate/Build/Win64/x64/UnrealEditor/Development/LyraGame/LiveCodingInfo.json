@@ -33,10 +33,10 @@
 			"LyraAbilityCost_InventoryItem.cpp.obj",
 			"LyraAbilityCost_ItemTagStack.cpp.obj",
 			"LyraAbilityCost_PlayerTagStack.cpp.obj",
-			"LyraGameplayAbility.cpp.obj",
-			"LyraGameplayAbility_Death.cpp.obj"
+			"LyraGameplayAbility.cpp.obj"
 		],
 		"Module.LyraGame.2.cpp.obj": [
+			"LyraGameplayAbility_Death.cpp.obj",
 			"LyraGameplayAbility_Jump.cpp.obj",
 			"LyraGameplayAbility_Reset.cpp.obj",
 			"LyraAttributeSet.cpp.obj",
@@ -113,12 +113,12 @@
 			"LyraGameState.cpp.obj",
 			"LyraUserFacingExperienceDefinition.cpp.obj",
 			"LyraWorldSettings.cpp.obj",
-			"LyraHotfixManager.cpp.obj",
-			"LyraRuntimeOptions.cpp.obj",
-			"LyraTextHotfixConfig.cpp.obj",
-			"LyraAimSensitivityData.cpp.obj"
+			"LyraHotfixManager.cpp.obj"
 		],
 		"Module.LyraGame.3.cpp.obj": [
+			"LyraRuntimeOptions.cpp.obj",
+			"LyraTextHotfixConfig.cpp.obj",
+			"LyraAimSensitivityData.cpp.obj",
 			"LyraInputComponent.cpp.obj",
 			"LyraInputConfig.cpp.obj",
 			"LyraInputModifiers.cpp.obj",
@@ -179,10 +179,10 @@
 			"LyraGameSettingRegistry_PerfStats.cpp.obj",
 			"LyraGameSettingRegistry_Video.cpp.obj",
 			"LyraSettingsLocal.cpp.obj",
-			"LyraSettingsShared.cpp.obj",
-			"LyraBrightnessEditor.cpp.obj"
+			"LyraSettingsShared.cpp.obj"
 		],
 		"Module.LyraGame.4.cpp.obj": [
+			"LyraBrightnessEditor.cpp.obj",
 			"LyraSafeZoneEditor.cpp.obj",
 			"LyraSettingsListEntrySetting_KeyboardInput.cpp.obj",
 			"GameplayTagStack.cpp.obj",

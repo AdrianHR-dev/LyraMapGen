@@ -274,6 +274,8 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 	tiles[lastNode]->type = 0;
 
+	tiles[lastNode]->protect = true;
+
 	while (lastNode != start)
 	{ 
 			path.Push(lastNode);
@@ -293,6 +295,9 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 			{
 				tiles[lastNode]->type = 0;
 			}
+
+			//path tiles are initially protected: they are set in stone (for now: in future, mutations will be performed)
+			tiles[lastNode]->protect = true;
 	}
 
 	path.Push(start);
@@ -393,6 +398,7 @@ void ATileMap::m_GenMaps()
 
 	for (int i = 0; i < size; i++)
 	{
+		//Map filled with walls
 		if (tiles[i]->type == 4)
 		{
 			tiles[i]->type = 1;
@@ -450,7 +456,7 @@ void ATileMap::m_FitnessFunction()
 		}
 	}
 
-	//Dcrease if spawns visible
+	//Decrease if spawns visible
 	if (!visible)
 	{
 		fitness = fitness + 5;
@@ -467,6 +473,7 @@ void ATileMap::m_FitnessFunction()
 	{
 		if (tiles[i]->type == 0 || tiles[i]->type == 4)
 		{
+
 			if (m_WallCount(i) >= 3)
 			{
 				fitness = fitness - 5;
@@ -482,6 +489,15 @@ void ATileMap::m_FitnessFunction()
 		}
 	}
 
+}
+
+void ATileMap::m_RegenMaps()
+{
+	//Possible update for each tile
+	for (int i = 0; i < length * length; i++)
+	{
+		
+	}
 }
 
 int ATileMap::m_ConvertMap(int tileNum)

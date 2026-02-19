@@ -100,6 +100,7 @@ USTRUCT(Blueprintable) struct FTiles
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int to;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int weight;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool protect;
 	FTiles* next;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 4;	//0 = PATH, 1 = WALL, 2 = BOMB, 3 = SPAWN, 4 = FLOOR
 };
@@ -130,6 +131,7 @@ public:
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
 	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
 	UFUNCTION(BlueprintCallable) int m_WallCount(int tile);
+	UFUNCTION(BlueprintCallable) void m_RegenMaps();
 
 	FTiles* tiles[400];		
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size;
