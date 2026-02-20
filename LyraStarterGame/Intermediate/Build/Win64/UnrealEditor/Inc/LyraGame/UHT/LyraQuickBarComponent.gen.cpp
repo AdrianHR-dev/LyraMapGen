@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Equipment/LyraQuickBarComponent.h"
+#include "Equipment/LyraQuickBarComponent.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

@@ -5,8 +5,8 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Teams/LyraTeamInfoBase.h"
-#include "LyraGame/System/GameplayTagStack.h"
+#include "Teams/LyraTeamInfoBase.h"
+#include "System/GameplayTagStack.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

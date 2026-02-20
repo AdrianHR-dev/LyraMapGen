@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/AbilitySystem/LyraGameplayAbilityTargetData_SingleTargetHit.h"
+#include "AbilitySystem/LyraGameplayAbilityTargetData_SingleTargetHit.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

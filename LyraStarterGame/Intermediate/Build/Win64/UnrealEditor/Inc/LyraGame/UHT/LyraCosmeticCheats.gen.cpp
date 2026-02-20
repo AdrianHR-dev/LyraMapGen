@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Cosmetics/LyraCosmeticCheats.h"
+#include "Cosmetics/LyraCosmeticCheats.h"
 #include "GameFramework/CheatManager.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

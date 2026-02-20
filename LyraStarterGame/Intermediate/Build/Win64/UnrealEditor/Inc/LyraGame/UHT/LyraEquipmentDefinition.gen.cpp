@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Equipment/LyraEquipmentDefinition.h"
+#include "Equipment/LyraEquipmentDefinition.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

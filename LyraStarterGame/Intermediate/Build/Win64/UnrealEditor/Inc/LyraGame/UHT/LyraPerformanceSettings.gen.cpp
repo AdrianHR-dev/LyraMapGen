@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Performance/LyraPerformanceSettings.h"
+#include "Performance/LyraPerformanceSettings.h"
 #include "Engine/PlatformSettings.h"
 #include "GameplayTagContainer.h"
 

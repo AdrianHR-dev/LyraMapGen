@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/GameModes/LyraExperienceManager.h"
+#include "GameModes/LyraExperienceManager.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

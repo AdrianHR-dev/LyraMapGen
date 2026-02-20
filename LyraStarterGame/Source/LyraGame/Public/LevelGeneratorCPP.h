@@ -20,7 +20,7 @@ public:
 	ALevelGeneratorCPP();
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_offset;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 10;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 100;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<ATileMap> m_finalMap;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<ATileMap>> m_maps;

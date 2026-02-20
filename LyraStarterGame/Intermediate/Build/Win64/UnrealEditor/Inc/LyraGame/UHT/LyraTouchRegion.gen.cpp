@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/LyraTouchRegion.h"
+#include "UI/LyraTouchRegion.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

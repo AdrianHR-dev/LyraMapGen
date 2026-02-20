@@ -134,8 +134,6 @@ void ATileMap::InitialiseMap()
 
 	}
 
-	GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("edges: %i"), numEdges));
-
 	size = length * length;
 
 	//Create null tiles
@@ -158,6 +156,24 @@ void ATileMap::InitialiseMap()
 	int vertPos = 0;
 	bomb1 = 0;
 	bomb2 = 0;
+
+	randomUnits = UKismetMathLibrary::RandomIntegerInRange(1, length/2);
+
+	vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
+
+	vertPos = vertPos * length;
+
+	bomb1 = randomUnits + vertPos;
+
+	tiles[bomb1]->type = 2;
+
+	randomUnits = UKismetMathLibrary::RandomIntegerInRange(length/2, length);
+
+	vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
+
+	bomb2 = randomUnits + vertPos;
+
+	tiles[bomb2]->type = 2;
 
 	for (int i = 0; i < 2; i++)
 	{
@@ -300,6 +316,8 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 			tiles[lastNode]->protect = true;
 	}
 
+	tiles[start]->protect = true;
+
 	path.Push(start);
 
 	pi.path = path;
@@ -387,6 +405,9 @@ void ATileMap::m_GenMaps()
 	{
 		tiles[i]->type = 1;
 		tiles[(length * length) - i - 1]->type = 1;
+
+		tiles[i]->protect = true;
+		tiles[(length * length) - i - 1]->protect = true;
 	}
 
 	//vertical border walls
@@ -394,46 +415,13 @@ void ATileMap::m_GenMaps()
 	{
 		tiles[length*i]->type = 1;
 		tiles[(length*i) + length - 1]->type = 1;
+
+		tiles[length * i]->protect = true;
+		tiles[(length * i) + length - 1]->protect = true;
 	}
 
 	for (int i = 0; i < size; i++)
 	{
-		//Map filled with walls
-		if (tiles[i]->type == 4)
-		{
-			tiles[i]->type = 1;
-		}
-
-		if (tiles[i]->type == 0)
-		{
-			//HORIZONTAL PATH WIDENED
-			if ((tiles[i + 1]->type == 0 || tiles[i-1] == 0))
-			{
-				if (i < (length * length) - length*2 && (tiles[i + length]->type == 1))
-				{
-					tiles[i + length]->type = 4;
-				}
-
-				if (i > length * 2 && (tiles[i + length]->type == 1))
-				{
-					tiles[i - length]->type = 4;
-				}
-			}
-
-			//VERTICAL PATH WIDENED
-			if (tiles[i + length]->type == 0 || tiles[i - length] == 0)
-			{
-				if (i % length < (length - 2) && (tiles[i+1]->type == 1))
-				{
-					tiles[i + 1]->type = 4;
-				}
-
-				if (i % length > 1 && (tiles[i - 1]->type == 1))
-				{
-					tiles[i - 1]->type = 4;
-				}
-			}
-		}
 
 		if (i == bomb1 || i == bomb2)
 		{
@@ -447,6 +435,25 @@ void ATileMap::m_FitnessFunction()
 {
 	bool visible = true;
 
+	//FIND PATHS TO BOMB
+
+	FPathInformation bombRoute = Dijsktra(bomb1, bomb2);
+
+	if (bombRoute.length > length)
+	{
+		fitness = fitness + 1000;
+	}
+
+	else if (bombRoute.length > length/2)
+	{
+		fitness = fitness + 500;
+	}
+
+	else
+	{
+		fitness = fitness - 1500;
+	}
+
 	//Are spawns visible from eachother?
 	for (int i = 0; i < length; i++)
 	{
@@ -459,24 +466,29 @@ void ATileMap::m_FitnessFunction()
 	//Decrease if spawns visible
 	if (!visible)
 	{
-		fitness = fitness + 5;
+		fitness = fitness + 100;
 	}
 
 	else
 	{
-		fitness = fitness - 5;
+		fitness = fitness - 500;
 	}
 
 	//Check for dead ends
 
 	for (int i = 0; i < length * length; i++)
 	{
-		if (tiles[i]->type == 0 || tiles[i]->type == 4)
+		if (tiles[i]->type == 0 || tiles[i]->type == 4 || tiles[i]->type == 2)
 		{
 
 			if (m_WallCount(i) >= 3)
 			{
-				fitness = fitness - 5;
+				fitness = fitness - (10 * (length*length));
+			}
+
+			else
+			{
+				fitness = fitness + 10;
 			}
 		}
 
@@ -484,7 +496,12 @@ void ATileMap::m_FitnessFunction()
 		{
 			if (m_WallCount(i) >= 3)
 			{
-				fitness = fitness - 5;
+				fitness = fitness - (10*(length*length));
+			}
+			
+			else
+			{
+				fitness = fitness + 10;
 			}
 		}
 	}
@@ -496,8 +513,15 @@ void ATileMap::m_RegenMaps()
 	//Possible update for each tile
 	for (int i = 0; i < length * length; i++)
 	{
-		
+		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
+
+		if (rand < 5 && tiles[i]->type == 4)
+		{
+			tiles[i]->type = 1;
+		}
 	}
+
+	m_FitnessFunction();
 }
 
 int ATileMap::m_ConvertMap(int tileNum)
@@ -511,21 +535,33 @@ int ATileMap::m_WallCount(int tile)
 {
 	int walls = 0;
 
-	//Count walls surrounding current tile
-	if (tiles[tile + 1]->type == 1)
+	//First if statement checks to ensure following if doesnt call nullptr
+	if (tile % 20 != 19)
 	{
-		walls++;
+		//Count walls surrounding current tile
+		if (tiles[tile + 1]->type == 1)
+		{
+			walls++;
+		}
 	}
 
-	if (tiles[tile - 1]->type == 1)
+	if (tile % 20 > 0)
 	{
-		walls++;
+		if (tiles[tile - 1]->type == 1)
+		{
+			walls++;
+		}
 	}
 
-	if (tiles[tile - length]->type == 1)
+	if (tile > length)
 	{
-		walls++;
+		if (tiles[tile - length]->type == 1)
+		{
+			walls++;
+		}
 	}
+
+	if(tile < (length*length) - (length) - 1)
 
 	if (tiles[tile + length]->type == 1)
 	{

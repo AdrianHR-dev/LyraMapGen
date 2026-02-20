@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/PerformanceStats/LyraPerfStatContainerBase.h"
+#include "UI/PerformanceStats/LyraPerfStatContainerBase.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

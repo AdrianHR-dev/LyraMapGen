@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Player/LyraPlayerSpawningManagerComponent.h"
+#include "Player/LyraPlayerSpawningManagerComponent.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

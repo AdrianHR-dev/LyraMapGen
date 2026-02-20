@@ -46,11 +46,44 @@ void ALevelGeneratorCPP::m_CompareMaps()
 	//initialised as first map
 	m_finalMap = m_maps[0];
 
+	//Find best map, set all maps to best map
 	for (int i = 0; i < m_population; i++)
 	{
 		if (m_maps[i]->fitness > m_finalMap->fitness)
 		{
 			m_finalMap = m_maps[i];
+		}
+	}
+
+	for (int i = 0; i < m_population; i++)
+	{
+		m_maps[i] = m_finalMap;
+	}
+
+	//How many times to regen maps?
+	for (int i = 0; i < 10; i++)
+	{
+		//Regen maps
+		for (int j = 0; j < m_population; j++)
+		{
+			m_maps[j]->m_RegenMaps();
+		}
+
+		//Compare maps
+		for (int j = 0; j < m_population; j++)
+		{
+			if (m_maps[j]->fitness > m_finalMap->fitness)
+			{
+				m_finalMap = m_maps[j];
+			}
+		}
+
+		GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("edges: %i"), m_finalMap->fitness));
+
+		//Set maps
+		for (int j = 0; j < m_population; j++)
+		{
+			m_maps[j] = m_finalMap;
 		}
 	}
 }

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Interaction/Tasks/AbilityTask_GrantNearbyInteraction.h"
+#include "Interaction/Tasks/AbilityTask_GrantNearbyInteraction.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

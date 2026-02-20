@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Feedback/ContextEffects/LyraContextEffectsSubsystem.h"
+#include "Feedback/ContextEffects/LyraContextEffectsSubsystem.h"
 #include "GameplayTagContainer.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

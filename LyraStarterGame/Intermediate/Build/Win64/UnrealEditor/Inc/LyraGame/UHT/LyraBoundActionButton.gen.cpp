@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/Common/LyraBoundActionButton.h"
+#include "UI/Common/LyraBoundActionButton.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
