@@ -78,7 +78,7 @@ void ALevelGeneratorCPP::m_CompareMaps()
 			}
 		}
 
-		GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("edges: %i"), m_finalMap->fitness));
+		GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("fitness: %i"), m_finalMap->fitness));
 
 		//Set maps
 		for (int j = 0; j < m_population; j++)

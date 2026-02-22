@@ -157,7 +157,7 @@ void ATileMap::InitialiseMap()
 	bomb1 = 0;
 	bomb2 = 0;
 
-	randomUnits = UKismetMathLibrary::RandomIntegerInRange(1, length/2);
+	randomUnits = UKismetMathLibrary::RandomIntegerInRange(1, (length/2) - 1);
 
 	vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
 
@@ -166,47 +166,8 @@ void ATileMap::InitialiseMap()
 	bomb1 = randomUnits + vertPos;
 
 	tiles[bomb1]->type = 2;
+	tiles[bomb1]->protect = true;
 
-	randomUnits = UKismetMathLibrary::RandomIntegerInRange(length/2, length);
-
-	vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
-
-	bomb2 = randomUnits + vertPos;
-
-	tiles[bomb2]->type = 2;
-
-	for (int i = 0; i < 2; i++)
-	{
-		//Calculate a random central location to place bomb 
-		while (bomb1 % 20 == randomUnits || randomUnits == 0 || randomUnits == 20)
-		{
-			randomUnits = UKismetMathLibrary::RandomIntegerInRange(1, length-1);
-		}
-
-		//Units determines range on horixontal axis;
-
-		//Length determine range on vertical axis; middle range of map
-
-		vertPos = UKismetMathLibrary::RandomIntegerInRange((length/2) - 2, (length/2) + 2);
-	
-		vertPos = vertPos * 20;
-
-		int finalPos = randomUnits + vertPos;
-
-		if (i == 0)
-		{
-			bomb1 = finalPos;
-		}
-
-		else
-		{
-			bomb2 = finalPos;
-		}
-
-		tiles[finalPos]->type = 2;
-	
-
-	}
 }
 
 FPathInformation ATileMap::Dijsktra(int start, int end)
@@ -239,7 +200,7 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 	int i = 0;
 
-	while (frontier.IsEmpty() == false && i < 100)
+	while (frontier.IsEmpty() == false)
 	{
 		TPair nextPair = frontier.Pop();
 		int next = nextPair.Value;
@@ -271,11 +232,11 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 					}
 
-					if (edge->to == end)
-					{
+					//if (edge->to == end)
+					//{
 
-						i = 100;
-					}
+					//	i = 100;
+					//}
 				}
 				edge = edge->next;
 			}
@@ -400,6 +361,31 @@ void ATileMap::m_GenMaps()
 
 	tiles[spawn2]->type = 3;
 
+	tiles[bomb1]->type = 2;
+
+	tiles[bomb1]->protect = true;
+
+	int randomUnits = UKismetMathLibrary::RandomIntegerInRange(length / 2, length - 2);
+
+	int vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
+
+	vertPos = vertPos * length;
+
+	GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("bomb2: %i"), vertPos + randomUnits));
+
+	tiles[randomUnits+vertPos]->type = 2;
+	tiles[randomUnits + vertPos]->protect = true;
+
+	for (int i = 0; i < size; i++)
+	{
+
+		if (tiles[i]->type == 4)
+		{
+			tiles[i]->type = 1;
+		}
+
+	}
+
 	//horizontal border walls
 	for (int i = 0; i < length; i++)
 	{
@@ -413,46 +399,17 @@ void ATileMap::m_GenMaps()
 	//vertical border walls
 	for (int i = 0; i < length; i++)
 	{
-		tiles[length*i]->type = 1;
-		tiles[(length*i) + length - 1]->type = 1;
+		tiles[length * i]->type = 1;
+		tiles[(length * i) + length - 1]->type = 1;
 
 		tiles[length * i]->protect = true;
 		tiles[(length * i) + length - 1]->protect = true;
 	}
-
-	for (int i = 0; i < size; i++)
-	{
-
-		if (i == bomb1 || i == bomb2)
-		{
-			tiles[i]->type = 2;
-		}
-	}
-
 }
 
 void ATileMap::m_FitnessFunction()
 {
 	bool visible = true;
-
-	//FIND PATHS TO BOMB
-
-	FPathInformation bombRoute = Dijsktra(bomb1, bomb2);
-
-	if (bombRoute.length > length)
-	{
-		fitness = fitness + 1000;
-	}
-
-	else if (bombRoute.length > length/2)
-	{
-		fitness = fitness + 500;
-	}
-
-	else
-	{
-		fitness = fitness - 1500;
-	}
 
 	//Are spawns visible from eachother?
 	for (int i = 0; i < length; i++)
@@ -513,12 +470,7 @@ void ATileMap::m_RegenMaps()
 	//Possible update for each tile
 	for (int i = 0; i < length * length; i++)
 	{
-		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
-
-		if (rand < 5 && tiles[i]->type == 4)
-		{
-			tiles[i]->type = 1;
-		}
+	
 	}
 
 	m_FitnessFunction();

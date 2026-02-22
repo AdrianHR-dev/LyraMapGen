@@ -21,6 +21,7 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_offset;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 100;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool m_genComplete = false;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<ATileMap> m_finalMap;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) TArray<TObjectPtr<ATileMap>> m_maps;
