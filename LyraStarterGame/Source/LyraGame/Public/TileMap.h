@@ -132,7 +132,10 @@ public:
 	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
 	UFUNCTION(BlueprintCallable) int m_WallCount(int tile);
 	UFUNCTION(BlueprintCallable) void m_RegenMaps();
-
+	UFUNCTION(BlueprintCallable) void m_WallRatio(int numWalls);
+	UFUNCTION(BlueprintCallable) void m_BuildingCheck(int i);
+	UFUNCTION(BlueprintCallable) void m_BombChecks(int i);
+ 
 	FTiles* tiles[400];		
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int fitness;

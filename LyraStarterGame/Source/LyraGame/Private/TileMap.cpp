@@ -371,15 +371,24 @@ void ATileMap::m_GenMaps()
 
 	vertPos = vertPos * length;
 
-	GEngine->AddOnScreenDebugMessage(-10, 1.f, FColor::Yellow, FString::Printf(TEXT("bomb2: %i"), vertPos + randomUnits));
+	while((vertPos + randomUnits) % length == length -1 )
+	{ 
+		randomUnits = UKismetMathLibrary::RandomIntegerInRange(length / 2, length - 2);
+
+		vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
+
+		vertPos = vertPos * length;
+	}
 
 	tiles[randomUnits+vertPos]->type = 2;
 	tiles[randomUnits + vertPos]->protect = true;
 
 	for (int i = 0; i < size; i++)
 	{
+		//Place walls randomly
+		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
 
-		if (tiles[i]->type == 4)
+		if (rand < 200 && tiles[i]->type == 4)
 		{
 			tiles[i]->type = 1;
 		}
@@ -409,10 +418,13 @@ void ATileMap::m_GenMaps()
 
 void ATileMap::m_FitnessFunction()
 {
+	//fitness reset
+	fitness = 0;
+
 	bool visible = true;
 
 	//Are spawns visible from eachother?
-	for (int i = 0; i < length; i++)
+	for (int i = 0; i < length-1; i++)
 	{
 		if (tiles[spawn1 + length]->type == 1)
 		{
@@ -428,19 +440,28 @@ void ATileMap::m_FitnessFunction()
 
 	else
 	{
-		fitness = fitness - 500;
+		fitness = fitness - 100;
 	}
 
-	//Check for dead ends
+	//Var for calculating accesible percentage of map; should be approx. 40% inaccessible with leeway
+	//Remember; outer walls already make approx. 19% of map inaccessible
+	int numWalls = 0;
+
+	//Check for dead ends around floors or bombs, or for singular building blocks
 
 	for (int i = 0; i < length * length; i++)
 	{
-		if (tiles[i]->type == 0 || tiles[i]->type == 4 || tiles[i]->type == 2)
+		if (tiles[i]->type == 0 || tiles[i]->type == 4)
 		{
 
 			if (m_WallCount(i) >= 3)
 			{
-				fitness = fitness - (10 * (length*length));
+				fitness = fitness - (10 * (length));
+			}
+
+			if (m_WallCount(i) == 4)
+			{
+				tiles[i]->type = 1;
 			}
 
 			else
@@ -451,18 +472,246 @@ void ATileMap::m_FitnessFunction()
 
 		if (tiles[i]->type == 2)
 		{
-			if (m_WallCount(i) >= 3)
+			m_BombChecks(i);
+		}
+
+		if (tiles[i]->type == 1)
+		{
+			numWalls++;
+
+			//Building check on tiles that are not outer walls
+			if ((i%length != 0 && i%length != length-1) && (i > length-1 && i < (length*length) - length))
 			{
-				fitness = fitness - (10*(length*length));
-			}
-			
-			else
-			{
-				fitness = fitness + 10;
+				m_BuildingCheck(i);
 			}
 		}
 	}
 
+
+	//Accessible map range calced here + fitness val applied
+	m_WallRatio(numWalls);
+	
+}
+
+void ATileMap::m_WallRatio(int numWalls)
+{
+	float wallsRatio = numWalls / (length * length);
+
+	if (wallsRatio >= 40 && wallsRatio <= 50)
+	{
+		fitness = fitness + 100;
+	}
+
+	else if ((wallsRatio < 40 && wallsRatio >= 35) || (wallsRatio > 50 && wallsRatio <= 60))
+	{
+		fitness = fitness + 50;
+	}
+
+	else
+	{
+		fitness = fitness - (1000*length);
+	}
+}
+
+void ATileMap::m_BombChecks(int i)
+{
+	//Check bomb does not have too many walls around it
+	if (m_WallCount(i) >= 3)
+	{
+		fitness = fitness - ((length * length));
+	}
+
+	else
+	{
+		fitness = fitness + 10;
+	}
+
+	//Check cover from bomb in each direction (should be 2 - 6 seperations each way)
+	
+	TArray<int> tileNums;
+	int numWalls = 0;
+	//UPWARDS
+
+	for (int j = i; j > length; j = j - length)
+	{
+		if (tiles[j]->type == 1)
+		{
+			numWalls++;
+			tileNums.Add(j);
+		}
+	}
+
+	if (numWalls >= 2 && numWalls <= 6)
+	{
+		fitness = fitness + 100;
+
+		for (int j = 0; j < tileNums.Num(); j++)
+		{
+			tiles[tileNums[j]]->protect = true;
+		}
+	}
+
+	else
+	{
+		fitness = fitness - 100;
+	}
+
+	tileNums.Empty();
+	numWalls = 0;
+
+	//DOWNWARDS
+
+	for (int j = i; j < (length*length) - length; j = j + length)
+	{
+		if (tiles[j]->type == 1)
+		{
+			numWalls++;
+			tileNums.Add(j);
+		}
+	}
+
+	if (numWalls >= 2 && numWalls <= 6)
+	{
+		fitness = fitness + 100;
+		for (int j = 0; j < tileNums.Num(); j++)
+		{
+			tiles[tileNums[j]]->protect = true;
+		}
+	}
+
+
+	else
+	{
+		fitness = fitness - 100;
+	}
+
+	tileNums.Empty();
+	numWalls = 0;
+
+	//LEFTWARDS
+
+	for (int j = i; j%length > 0; j--)
+	{
+		if (tiles[j]->type == 1)
+		{
+			numWalls++;
+			tileNums.Add(j);
+		}
+	}
+
+	if (numWalls >= 2 && numWalls <= 6)
+	{
+		fitness = fitness + 100;
+		for (int j = 0; j < tileNums.Num(); j++)
+		{
+			tiles[tileNums[j]]->protect = true;
+		}
+	}
+
+
+	else
+	{
+		fitness = fitness - 100;
+	}
+
+	tileNums.Empty();
+	numWalls = 0;
+
+	//RIGHTWARDS
+
+	for (int j = i; j % length < length-2; j++)
+	{
+		if (tiles[j]->type == 1)
+		{
+			numWalls++;
+			tileNums.Add(j);
+		}
+	}
+
+	if (numWalls >= 2 && numWalls <= 6)
+	{
+		fitness = fitness + 100;
+		for (int j = 0; j < tileNums.Num(); j++)
+		{
+			tiles[tileNums[j]]->protect = true;
+		}
+	}
+
+
+	else
+	{
+		fitness = fitness - 100;
+	}
+	
+	tileNums.Empty();
+	numWalls = 0;
+	
+}
+
+void ATileMap::m_BuildingCheck(int i)
+{
+	bool successTile = true;
+
+	//CHECK 1: NO SINGLES
+
+	if (m_WallCount(i) < 1)
+	{
+		//Individuals very bad for form
+		fitness = fitness - (length * 10);
+
+		successTile = false;
+	}
+	
+	else
+	{
+		fitness = fitness + 10;
+	}
+
+	//CHECK 2; DIAGONALS
+	//upper diagonals
+	if ((tiles[i + length + 1]->type == 1 && tiles[i+1]->type != 1) || (tiles[i+length-1]->type == 1 && tiles[i-1]->type != 1))
+	{
+		fitness = fitness - (length * 10);
+
+		successTile = false;
+	}
+
+	//lower diagonals
+	else if ((tiles[i - length + 1]->type == 1 && tiles[i + 1]->type != 1) || (tiles[i - length - 1]->type == 1 && tiles[i - 1]->type != 1))
+	{
+		fitness = fitness - (length * 10);
+
+		successTile = false;
+	}
+
+	else
+	{
+		fitness = fitness + 10;
+	}
+
+	//CHECK 3: PROTRUSIONS
+
+	if (tiles[i + 1]->type != 1 && tiles[i + length]->type != 1 && tiles[i - length]->type != 1)
+	{
+		fitness = fitness - (length * 10);
+
+		successTile = false;
+	}
+
+	else
+	{
+		fitness = fitness + 10;
+	}
+
+	if (successTile == true)
+	{
+		tiles[i]->protect = true;
+	}
+
+	else
+	{
+		tiles[i]->protect = false;
+	}
 }
 
 void ATileMap::m_RegenMaps()
@@ -470,7 +719,20 @@ void ATileMap::m_RegenMaps()
 	//Possible update for each tile
 	for (int i = 0; i < length * length; i++)
 	{
-	
+		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 10);
+
+		if (rand <= 5 && tiles[i]->protect == false)
+		{
+			if (tiles[i]->type == 1)
+			{
+				tiles[i]->type = 4;
+			}
+
+			else if(tiles[i]->type == 4)
+			{
+				tiles[i]->type = 1;
+			}
+		}
 	}
 
 	m_FitnessFunction();
