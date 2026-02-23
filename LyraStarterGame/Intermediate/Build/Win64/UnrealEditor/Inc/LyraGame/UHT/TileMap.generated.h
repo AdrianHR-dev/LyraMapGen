@@ -53,6 +53,7 @@ struct FTiles;
 	DECLARE_FUNCTION(execm_WallRatio); \
 	DECLARE_FUNCTION(execm_RegenMaps); \
 	DECLARE_FUNCTION(execm_WallCount); \
+	DECLARE_FUNCTION(execm_FitnessPass1); \
 	DECLARE_FUNCTION(execm_FitnessFunction); \
 	DECLARE_FUNCTION(execm_ConvertMap); \
 	DECLARE_FUNCTION(execm_GenMaps);

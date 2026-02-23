@@ -306,27 +306,27 @@ void ATileMap::m_GenMaps()
 	int quad3 = 0;
 	int quad4 = 0;
 	
-	quad1 = UKismetMathLibrary::RandomIntegerInRange(22, 197);
-	quad2 = UKismetMathLibrary::RandomIntegerInRange(22, 197);
-	quad3 = UKismetMathLibrary::RandomIntegerInRange(202, 377);
-	quad4 = UKismetMathLibrary::RandomIntegerInRange(202, 377);
+	quad1 = UKismetMathLibrary::RandomIntegerInRange(21, 198);
+	quad2 = UKismetMathLibrary::RandomIntegerInRange(21, 198);
+	quad3 = UKismetMathLibrary::RandomIntegerInRange(201, 378);
+	quad4 = UKismetMathLibrary::RandomIntegerInRange(201, 378);
 
-	while (quad1 % length >= 10)
+	while (quad1 % length >= 10 || quad1 % length == 0)
 	{
 		quad1 = UKismetMathLibrary::RandomIntegerInRange((length+2), (length*length/2) - 3);
 	}
 
-	while (quad2 % length < 10)
+	while (quad2 % length < 10 || quad2 % length == 19)
 	{
 		quad2 = UKismetMathLibrary::RandomIntegerInRange((length + 2), (length * length / 2) - 3);
 	}
 
-	while (quad3 % length >= 10)
+	while (quad3 % length >= 10 || quad3 % length == 0)
 	{
 		quad3 = UKismetMathLibrary::RandomIntegerInRange((length*length/2) + 2, (length*length) - length - 3);
 	}
 
-	while (quad4 % length < 10)
+	while (quad4 % length < 10 || quad4 % length == length-1)
 	{
 		quad4 = UKismetMathLibrary::RandomIntegerInRange((length * length / 2) + 2, (length * length) - length - 3);
 	}
@@ -368,32 +368,27 @@ void ATileMap::m_GenMaps()
 
 	int prev = 0;
 
-	for (int i = 0; i < size; i++)
-	{
-		//Place walls randomly
-		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+	//for (int i = 0; i < size; i++)
+	//{
+	//	//Place walls randomly
+	//	int rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
 
-		while (prev == rand)
-		{
-			rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
-		}
+	//	while (prev == rand)
+	//	{
+	//		rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+	//	}
 
-		prev = rand;
-		
-		if (rand <= 50 && tiles[i]->type == 1 && tiles[i]->protect == false)
-		{
-			if (tiles[i]->type == 1)
-			{
-				tiles[i]->type = 4;
-			}
-			
-			else if (tiles[i]->type == 4)
-			{
-				tiles[i]->type = 1;
-			}
-		}
+	//	prev = rand;
+	//	
+	//	if (rand <= 20 && tiles[i]->type == 1 && tiles[i]->protect == false)
+	//	{
+	//		if (tiles[i]->type == 1)
+	//		{
+	//			tiles[i]->type = 4;
+	//		}		
+	//	}
 
-	}
+	//}
 
 
 	int randomUnits = UKismetMathLibrary::RandomIntegerInRange(length / 2, length - 2);
@@ -414,12 +409,13 @@ void ATileMap::m_GenMaps()
 	tiles[randomUnits + vertPos]->type = 2;
 	tiles[randomUnits + vertPos]->protect = true;
 
-
 	m_Dijsktra(spawn2, quad3);
 	m_Dijsktra(quad3, randomUnits + vertPos);
 
 	m_Dijsktra(spawn2, quad4);
 	m_Dijsktra(quad4, randomUnits + vertPos);
+
+	bomb2 = randomUnits + vertPos;
 
 	//horizontal border walls
 	for (int i = 0; i < length; i++)
@@ -439,6 +435,33 @@ void ATileMap::m_GenMaps()
 
 		tiles[length * i]->protect = true;
 		tiles[(length * i) + length - 1]->protect = true;
+	}
+}
+
+void ATileMap::m_FitnessPass1()
+{
+	fitness = 0;
+
+	FPathInformation bombPath = m_PathLength(bomb1, bomb2);
+
+	FPathInformation s1b1 = m_PathLength(spawn1, bomb1);
+	FPathInformation s1b2 = m_PathLength(spawn1, bomb2);
+
+	FPathInformation s2b1 = m_PathLength(spawn2, bomb1);
+	FPathInformation s2b2 = m_PathLength(spawn2, bomb2);
+
+	FPathInformation s2s = m_PathLength(spawn1, spawn2);
+
+	fitness = fitness + bombPath.length;
+
+	fitness = fitness + s1b1.length;
+	fitness = fitness + s1b2.length;
+	fitness = fitness + s2b1.length;
+	fitness = fitness + s2b2.length;
+
+	if (s2s.length > length + length / 4)
+	{
+		fitness = fitness + 10;
 	}
 }
 
@@ -466,7 +489,7 @@ void ATileMap::m_FitnessFunction()
 
 	else
 	{
-		fitness = fitness - 100;
+		//fitness = fitness - 100;
 	}
 
 	//Var for calculating accesible percentage of map; should be approx. 40% inaccessible with leeway
@@ -482,7 +505,7 @@ void ATileMap::m_FitnessFunction()
 
 			if (m_WallCount(i) >= 3)
 			{
-				fitness = fitness - (10 * (length));
+				//fitness = fitness - (10 * (length));
 
 				if (tiles[i]->type == 4)
 				{
@@ -547,7 +570,7 @@ void ATileMap::m_BombChecks(int i)
 	//Check bomb does not have too many walls around it
 	if (m_WallCount(i) >= 3)
 	{
-		fitness = fitness - (1000 * (length * length));
+		//fitness = fitness - (1000 * (length * length));
 	}
 
 	else
@@ -582,7 +605,7 @@ void ATileMap::m_BombChecks(int i)
 
 	else
 	{
-		fitness = fitness - 1000;
+		//fitness = fitness - 1000;
 	}
 
 	tileNums.Empty();
@@ -611,7 +634,7 @@ void ATileMap::m_BombChecks(int i)
 
 	else
 	{
-		fitness = fitness - 1000;
+		//fitness = fitness - 1000;
 	}
 
 	tileNums.Empty();
@@ -640,7 +663,7 @@ void ATileMap::m_BombChecks(int i)
 
 	else
 	{
-		fitness = fitness - 1000;
+		//fitness = fitness - 1000;
 	}
 
 	tileNums.Empty();
@@ -669,7 +692,7 @@ void ATileMap::m_BombChecks(int i)
 
 	else
 	{
-		fitness = fitness - 1000;
+		//fitness = fitness - 1000;
 	}
 	
 	tileNums.Empty();
@@ -679,70 +702,14 @@ void ATileMap::m_BombChecks(int i)
 
 void ATileMap::m_BuildingCheck(int i)
 {
-	bool successTile = true;
 
-	//CHECK 1: NO SINGLES
-
-	if (m_WallCount(i) < 1)
-	{
-		//Individuals very bad for form
-		fitness = fitness - (length * 10);
-
-		successTile = false;
-	}
-	
-	else
+	//Wall should be next to other tiles of type wall
+	if (m_WallCount(i >= 2))
 	{
 		fitness = fitness + 10;
 	}
+	//Space here for calculating building size
 
-	//CHECK 2; DIAGONALS
-	//upper diagonals
-	if ((tiles[i + length + 1]->type == 1 && tiles[i+1]->type != 1) || (tiles[i+length-1]->type == 1 && tiles[i-1]->type != 1))
-	{
-		fitness = fitness - (length * 10);
-
-		successTile = false;
-	}
-
-	//lower diagonals
-	else if ((tiles[i - length + 1]->type == 1 && tiles[i + 1]->type != 1) || (tiles[i - length - 1]->type == 1 && tiles[i - 1]->type != 1))
-	{
-		fitness = fitness - (length * 10);
-
-		successTile = false;
-	}
-
-	else
-	{
-		fitness = fitness + 10;
-	}
-
-	//CHECK 3: PROTRUSIONS
-
-	if (tiles[i + 1]->type != 1 && tiles[i + length]->type != 1 && tiles[i - length]->type != 1)
-	{
-		fitness = fitness - (length * 10);
-
-		successTile = false;
-	}
-
-	else
-	{
-		fitness = fitness + 10;
-	}
-
-	if (successTile == true)
-	{
-		//tiles[i]->protect = true;
-		fitness = fitness + 100;
-	}
-
-	else
-	{
-		//tiles[i]->protect = false;
-		fitness = fitness - 100;
-	}
 }
 
 void ATileMap::m_RegenMaps()
@@ -760,9 +727,9 @@ void ATileMap::m_RegenMaps()
 		}
 
 		//Flip tile
-		if (rand <= 50 && tiles[i]->protect == false)
+		if (rand <= 70 && tiles[i]->protect == false)
 		{
-			if (tiles[i]->type == 1)
+			if (tiles[i]->type == 1 && rand <= 50)
 			{
 				tiles[i]->type = 4;
 			}
@@ -832,6 +799,93 @@ int ATileMap::m_WallCount(int tile)
 FPathInformation ATileMap::m_PathLength(int start, int end)
 {
 	FPathInformation fp;
+
+	TMap<int, int> distanceTo;
+	TMap<int, int> pathTaken;
+	TMap<int, bool> visited;
+
+	PriorityQueue<TPair<int, int>> frontier;
+	int priority = 1;
+
+	distanceTo.Add(start, 0);
+	frontier.Push({ 0, start }, priority);
+
+	for (int i = 0; i < size; i++)
+	{
+		visited.Add(i, false);
+
+		if (i != start)
+		{
+			distanceTo.Add(i, INT_MAX);
+		
+		}
+	}
+
+	int i = 0;
+
+	while (frontier.IsEmpty() == false)
+	{
+		TPair nextPair = frontier.Pop();
+		int next = nextPair.Value;
+
+		if (visited[next]) continue;
+
+		visited.Add(next, true);
+
+		FTiles* edge = tiles[next];
+
+		while (edge)
+		{
+			int newDist = (distanceTo[next] + edge->weight);
+			if (distanceTo.Contains(edge->to))
+			{
+				if (newDist < distanceTo[edge->to])
+				{
+					distanceTo.Add(edge->to, newDist);
+
+					pathTaken.Add(edge->to, next);
+
+					priority++;
+
+					frontier.Push({ newDist, edge->to }, priority);
+
+				}
+
+			}
+			edge = edge->next;
+		}
+
+	}
+
+		//Pathing
+
+	fp.length = distanceTo[end];
+	TArray<int> path;
+	int lastNode = end;
+
+	while (lastNode != start)
+	{
+		path.Push(lastNode);
+
+		if (pathTaken.Contains(lastNode))
+		{
+			lastNode = pathTaken[lastNode];
+		}
+
+		else
+		{
+			pathTaken.Add(lastNode);
+			lastNode = start;
+		}
+
+		//path tiles are initially protected: they are set in stone (for now: in future, mutations will be performed)
+
+	}
+
+	path.Push(start);
+
+	fp.path = path;
+	fp.length = path.Num();
 
 	return fp;
 

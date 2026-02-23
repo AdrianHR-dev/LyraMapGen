@@ -37,7 +37,7 @@ void ALevelGeneratorCPP::m_GenMap()
 		m_maps.Push(GetWorld()->SpawnActor<ATileMap>());
 		//Procure a tile map
 		m_maps[i]->m_GenMaps();
-		m_maps[i]->m_FitnessFunction();
+		m_maps[i]->m_FitnessPass1();
 	}
 
 	m_CompareMaps();

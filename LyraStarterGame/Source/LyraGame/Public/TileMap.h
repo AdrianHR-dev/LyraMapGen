@@ -131,6 +131,7 @@ public:
 	UFUNCTION(BlueprintCallable) void m_GenMaps();
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
 	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
+	UFUNCTION(BlueprintCallable) void m_FitnessPass1();
 	UFUNCTION(BlueprintCallable) int m_WallCount(int tile);
 	UFUNCTION(BlueprintCallable) void m_RegenMaps();
 	UFUNCTION(BlueprintCallable) void m_WallRatio(int numWalls);
@@ -150,6 +151,7 @@ public:
 
 	//Locations of interest stored
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb1;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb2;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn1;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn2;
