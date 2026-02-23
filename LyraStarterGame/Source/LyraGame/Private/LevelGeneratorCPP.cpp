@@ -2,7 +2,8 @@
 
 
 #include "LevelGeneratorCPP.h"
-#include "Kismet/KismetMathLibrary.h"
+
+
 
 // Sets default values
 ALevelGeneratorCPP::ALevelGeneratorCPP()
@@ -29,6 +30,8 @@ void ALevelGeneratorCPP::Tick(float DeltaTime)
 
 void ALevelGeneratorCPP::m_GenMap()
 {
+	srand(time(0));
+
 	for (int i = 0; i < m_population; i++)
 	{
 		m_maps.Push(GetWorld()->SpawnActor<ATileMap>());
@@ -61,7 +64,7 @@ void ALevelGeneratorCPP::m_CompareMaps()
 	}
 
 	//How many times to regen maps?
-	for (int i = 0; i < 1000; i++)
+	for (int i = 0; i < 100; i++)
 	{
 		//Regen maps
 		for (int j = 0; j < m_population; j++)

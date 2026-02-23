@@ -37,7 +37,13 @@ void ATileMap::InitialiseMap()
 
 	spawn1 = rand;
 
-	rand = UKismetMathLibrary::RandomIntegerInRange((length * length) - (2 * length) + 1, (length * length) - length - 1);
+	rand = UKismetMathLibrary::RandomIntegerInRange((length * length) - (2 * length) + 1, (length * length) - length - 2);
+
+	while (rand == spawn1)
+	{
+		rand = UKismetMathLibrary::RandomIntegerInRange((length * length) - (2 * length) + 2, (length * length) - length - 2);
+	
+	}
 
 	spawn2 = rand;
 
@@ -155,7 +161,6 @@ void ATileMap::InitialiseMap()
 	int randomUnits = 0;
 	int vertPos = 0;
 	bomb1 = 0;
-	bomb2 = 0;
 
 	randomUnits = UKismetMathLibrary::RandomIntegerInRange(1, (length/2) - 1);
 
@@ -170,7 +175,7 @@ void ATileMap::InitialiseMap()
 
 }
 
-FPathInformation ATileMap::Dijsktra(int start, int end)
+FPathInformation ATileMap::m_Dijsktra(int start, int end)
 {
 	FPathInformation pi;
 
@@ -180,8 +185,6 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 	PriorityQueue<TPair<int, int>> frontier;
 	int priority = 1;
-
-	//distanceTo[start] = 0;
 
 	distanceTo.Add(start, 0);
 	frontier.Push({ 0, start }, priority);
@@ -232,11 +235,6 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 					}
 
-					//if (edge->to == end)
-					//{
-
-					//	i = 100;
-					//}
 				}
 				edge = edge->next;
 			}
@@ -249,9 +247,11 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 	TArray<int> path;
 	int lastNode = end;
 
-	tiles[lastNode]->type = 0;
-
-	tiles[lastNode]->protect = true;
+	if (tiles[lastNode]->type != 2 && tiles[lastNode]->type != 3)
+	{
+		tiles[lastNode]->type = 0;
+		tiles[lastNode]->protect = true;
+	}
 
 	while (lastNode != start)
 	{ 
@@ -275,6 +275,11 @@ FPathInformation ATileMap::Dijsktra(int start, int end)
 
 			//path tiles are initially protected: they are set in stone (for now: in future, mutations will be performed)
 			tiles[lastNode]->protect = true;
+	}
+
+	if (tiles[start]->type != 3 && tiles[start]->type != 2)
+	{
+		tiles[start]->type = 0;
 	}
 
 	tiles[start]->protect = true;
@@ -301,69 +306,95 @@ void ATileMap::m_GenMaps()
 	int quad3 = 0;
 	int quad4 = 0;
 	
-	quad1 = UKismetMathLibrary::RandomIntegerInRange(20, 199);
-	quad2 = UKismetMathLibrary::RandomIntegerInRange(20, 199);
-	quad3 = UKismetMathLibrary::RandomIntegerInRange(200, 379);
-	quad4 = UKismetMathLibrary::RandomIntegerInRange(200, 379);
+	quad1 = UKismetMathLibrary::RandomIntegerInRange(22, 197);
+	quad2 = UKismetMathLibrary::RandomIntegerInRange(22, 197);
+	quad3 = UKismetMathLibrary::RandomIntegerInRange(202, 377);
+	quad4 = UKismetMathLibrary::RandomIntegerInRange(202, 377);
 
 	while (quad1 % length >= 10)
 	{
-		quad1 = UKismetMathLibrary::RandomIntegerInRange(20, 199);
+		quad1 = UKismetMathLibrary::RandomIntegerInRange((length+2), (length*length/2) - 3);
 	}
 
 	while (quad2 % length < 10)
 	{
-		quad2 = UKismetMathLibrary::RandomIntegerInRange(20, 199);
+		quad2 = UKismetMathLibrary::RandomIntegerInRange((length + 2), (length * length / 2) - 3);
 	}
 
 	while (quad3 % length >= 10)
 	{
-		quad3 = UKismetMathLibrary::RandomIntegerInRange(200, 379);
+		quad3 = UKismetMathLibrary::RandomIntegerInRange((length*length/2) + 2, (length*length) - length - 3);
 	}
 
 	while (quad4 % length < 10)
 	{
-		quad4 = UKismetMathLibrary::RandomIntegerInRange(200, 379);
+		quad4 = UKismetMathLibrary::RandomIntegerInRange((length * length / 2) + 2, (length * length) - length - 3);
 	}
 
 	////Random points paired
-	Dijsktra(spawn1, quad1);
-	Dijsktra(quad1, bomb1);
+	m_Dijsktra(spawn1, quad1);
+	m_Dijsktra(quad1, bomb1);
 
-	Dijsktra(spawn1, quad2);
-	Dijsktra(quad2, bomb1);
+	m_Dijsktra(spawn1, quad2);
+	m_Dijsktra(quad2, bomb1);
 
-	Dijsktra(spawn2, quad3);
-	Dijsktra(quad3, bomb2);
-
-	Dijsktra(spawn2, quad4);
-	Dijsktra(quad4, bomb2);
-
-	Dijsktra(quad3, quad4);
-	Dijsktra(quad1, quad2);
-	Dijsktra(quad1, quad3);
-	Dijsktra(quad2, quad4);
+	m_Dijsktra(quad3, quad4);
+	m_Dijsktra(quad1, quad2);
+	m_Dijsktra(quad1, quad3);
+	m_Dijsktra(quad2, quad4);
 
 	//// disjktra test to bombs from spawn 1
 
-	Dijsktra(spawn1, bomb1);
+	//Dijsktra(spawn1, bomb1);
 
-	Dijsktra(spawn1, bomb2);
+	//Dijsktra(spawn1, bomb2);
 
 	// disjktra test to bombs from spawn 2
 
-	Dijsktra(spawn2, bomb1);
+	//Dijsktra(spawn2, bomb1);
 
-	Dijsktra(spawn2, bomb2);
+	//Dijsktra(spawn2, bomb2);
 
 	//SPAWNS SET SOMEWHERE IN MIDDLE OF TOP AND BOTTOM LAYER
 	tiles[spawn1]->type = 3;
+	tiles[spawn1]->protect = true;
 
 	tiles[spawn2]->type = 3;
+	tiles[spawn2]->protect = true;
 
 	tiles[bomb1]->type = 2;
 
 	tiles[bomb1]->protect = true;
+
+	int prev = 0;
+
+	for (int i = 0; i < size; i++)
+	{
+		//Place walls randomly
+		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+
+		while (prev == rand)
+		{
+			rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+		}
+
+		prev = rand;
+		
+		if (rand <= 50 && tiles[i]->type == 1 && tiles[i]->protect == false)
+		{
+			if (tiles[i]->type == 1)
+			{
+				tiles[i]->type = 4;
+			}
+			
+			else if (tiles[i]->type == 4)
+			{
+				tiles[i]->type = 1;
+			}
+		}
+
+	}
+
 
 	int randomUnits = UKismetMathLibrary::RandomIntegerInRange(length / 2, length - 2);
 
@@ -371,8 +402,8 @@ void ATileMap::m_GenMaps()
 
 	vertPos = vertPos * length;
 
-	while((vertPos + randomUnits) % length == length -1 )
-	{ 
+	while ((vertPos + randomUnits) % length == length - 1 || vertPos + randomUnits == bomb1)
+	{
 		randomUnits = UKismetMathLibrary::RandomIntegerInRange(length / 2, length - 2);
 
 		vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
@@ -380,20 +411,15 @@ void ATileMap::m_GenMaps()
 		vertPos = vertPos * length;
 	}
 
-	tiles[randomUnits+vertPos]->type = 2;
+	tiles[randomUnits + vertPos]->type = 2;
 	tiles[randomUnits + vertPos]->protect = true;
 
-	for (int i = 0; i < size; i++)
-	{
-		//Place walls randomly
-		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
 
-		if (rand < 200 && tiles[i]->type == 4)
-		{
-			tiles[i]->type = 1;
-		}
+	m_Dijsktra(spawn2, quad3);
+	m_Dijsktra(quad3, randomUnits + vertPos);
 
-	}
+	m_Dijsktra(spawn2, quad4);
+	m_Dijsktra(quad4, randomUnits + vertPos);
 
 	//horizontal border walls
 	for (int i = 0; i < length; i++)
@@ -423,10 +449,10 @@ void ATileMap::m_FitnessFunction()
 
 	bool visible = true;
 
-	//Are spawns visible from eachother?
+	//Are spawns visible from eachother? are bombs visible from spawns?
 	for (int i = 0; i < length-1; i++)
 	{
-		if (tiles[spawn1 + length]->type == 1)
+		if (tiles[spawn1 + length]->type == 1 || tiles[spawn1 + length]->type == 2)
 		{
 			visible = false;
 		}
@@ -457,12 +483,13 @@ void ATileMap::m_FitnessFunction()
 			if (m_WallCount(i) >= 3)
 			{
 				fitness = fitness - (10 * (length));
+
+				if (tiles[i]->type == 4)
+				{
+					tiles[i]->type = 1;
+				}
 			}
 
-			if (m_WallCount(i) == 4)
-			{
-				tiles[i]->type = 1;
-			}
 
 			else
 			{
@@ -497,19 +524,21 @@ void ATileMap::m_WallRatio(int numWalls)
 {
 	float wallsRatio = numWalls / (length * length);
 
-	if (wallsRatio >= 40 && wallsRatio <= 50)
+	if (wallsRatio >= .35 && wallsRatio <= .50)
 	{
-		fitness = fitness + 100;
+		fitness = fitness + 5000;
+		m_successfulRatio = true;
 	}
 
-	else if ((wallsRatio < 40 && wallsRatio >= 35) || (wallsRatio > 50 && wallsRatio <= 60))
+	else if ((wallsRatio < .35 && wallsRatio >= .25) || (wallsRatio > .50 && wallsRatio <= .55))
 	{
-		fitness = fitness + 50;
+		fitness = fitness + 1000;
+		m_successfulRatio = true;
 	}
 
 	else
 	{
-		fitness = fitness - (1000*length);
+		fitness = fitness - 10000;
 	}
 }
 
@@ -518,12 +547,12 @@ void ATileMap::m_BombChecks(int i)
 	//Check bomb does not have too many walls around it
 	if (m_WallCount(i) >= 3)
 	{
-		fitness = fitness - ((length * length));
+		fitness = fitness - (1000 * (length * length));
 	}
 
 	else
 	{
-		fitness = fitness + 10;
+		fitness = fitness + 100;
 	}
 
 	//Check cover from bomb in each direction (should be 2 - 6 seperations each way)
@@ -543,7 +572,7 @@ void ATileMap::m_BombChecks(int i)
 
 	if (numWalls >= 2 && numWalls <= 6)
 	{
-		fitness = fitness + 100;
+		fitness = fitness + 1000;
 
 		for (int j = 0; j < tileNums.Num(); j++)
 		{
@@ -553,7 +582,7 @@ void ATileMap::m_BombChecks(int i)
 
 	else
 	{
-		fitness = fitness - 100;
+		fitness = fitness - 1000;
 	}
 
 	tileNums.Empty();
@@ -572,7 +601,7 @@ void ATileMap::m_BombChecks(int i)
 
 	if (numWalls >= 2 && numWalls <= 6)
 	{
-		fitness = fitness + 100;
+		fitness = fitness + 1000;
 		for (int j = 0; j < tileNums.Num(); j++)
 		{
 			tiles[tileNums[j]]->protect = true;
@@ -582,7 +611,7 @@ void ATileMap::m_BombChecks(int i)
 
 	else
 	{
-		fitness = fitness - 100;
+		fitness = fitness - 1000;
 	}
 
 	tileNums.Empty();
@@ -601,7 +630,7 @@ void ATileMap::m_BombChecks(int i)
 
 	if (numWalls >= 2 && numWalls <= 6)
 	{
-		fitness = fitness + 100;
+		fitness = fitness + 1000;
 		for (int j = 0; j < tileNums.Num(); j++)
 		{
 			tiles[tileNums[j]]->protect = true;
@@ -611,7 +640,7 @@ void ATileMap::m_BombChecks(int i)
 
 	else
 	{
-		fitness = fitness - 100;
+		fitness = fitness - 1000;
 	}
 
 	tileNums.Empty();
@@ -630,7 +659,7 @@ void ATileMap::m_BombChecks(int i)
 
 	if (numWalls >= 2 && numWalls <= 6)
 	{
-		fitness = fitness + 100;
+		fitness = fitness + 1000;
 		for (int j = 0; j < tileNums.Num(); j++)
 		{
 			tiles[tileNums[j]]->protect = true;
@@ -640,7 +669,7 @@ void ATileMap::m_BombChecks(int i)
 
 	else
 	{
-		fitness = fitness - 100;
+		fitness = fitness - 1000;
 	}
 	
 	tileNums.Empty();
@@ -705,34 +734,46 @@ void ATileMap::m_BuildingCheck(int i)
 
 	if (successTile == true)
 	{
-		tiles[i]->protect = true;
+		//tiles[i]->protect = true;
+		fitness = fitness + 100;
 	}
 
 	else
 	{
-		tiles[i]->protect = false;
+		//tiles[i]->protect = false;
+		fitness = fitness - 100;
 	}
 }
 
 void ATileMap::m_RegenMaps()
 {
+	int prev = 0;
+
 	//Possible update for each tile
 	for (int i = 0; i < length * length; i++)
 	{
-		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 10);
+		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
 
-		if (rand <= 5 && tiles[i]->protect == false)
+		while (prev == rand)
+		{
+			rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+		}
+
+		//Flip tile
+		if (rand <= 50 && tiles[i]->protect == false)
 		{
 			if (tiles[i]->type == 1)
 			{
 				tiles[i]->type = 4;
 			}
 
-			else if(tiles[i]->type == 4)
+			else if (tiles[i]->type == 4)
 			{
 				tiles[i]->type = 1;
 			}
 		}
+
+		prev = rand;
 	}
 
 	m_FitnessFunction();
@@ -775,14 +816,25 @@ int ATileMap::m_WallCount(int tile)
 		}
 	}
 
-	if(tile < (length*length) - (length) - 1)
+	if (tile < (length * length) - (length)-1)
 
-	if (tiles[tile + length]->type == 1)
 	{
-		walls++;
+		if (tiles[tile + length]->type == 1)
+		{
+			walls++;
+		}
 	}
 
 	return walls;
 
 }
+
+FPathInformation ATileMap::m_PathLength(int start, int end)
+{
+	FPathInformation fp;
+
+	return fp;
+
+}
+
 

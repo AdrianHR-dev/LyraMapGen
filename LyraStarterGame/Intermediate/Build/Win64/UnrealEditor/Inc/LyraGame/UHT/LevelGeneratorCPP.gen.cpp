@@ -77,6 +77,47 @@ DEFINE_FUNCTION(ALevelGeneratorCPP::execm_GenMap)
 }
 // ********** End Class ALevelGeneratorCPP Function m_GenMap ***************************************
 
+// ********** Begin Class ALevelGeneratorCPP Function m_GetFitness *********************************
+struct Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics
+{
+	struct LevelGeneratorCPP_eventm_GetFitness_Parms
+	{
+		int32 ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/LevelGeneratorCPP.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FIntPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(LevelGeneratorCPP_eventm_GetFitness_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ALevelGeneratorCPP, nullptr, "m_GetFitness", Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::PropPointers), sizeof(Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::LevelGeneratorCPP_eventm_GetFitness_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::Function_MetaDataParams), Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::LevelGeneratorCPP_eventm_GetFitness_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(ALevelGeneratorCPP::execm_GetFitness)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(int32*)Z_Param__Result=P_THIS->m_GetFitness();
+	P_NATIVE_END;
+}
+// ********** End Class ALevelGeneratorCPP Function m_GetFitness ***********************************
+
 // ********** Begin Class ALevelGeneratorCPP *******************************************************
 void ALevelGeneratorCPP::StaticRegisterNativesALevelGeneratorCPP()
 {
@@ -84,6 +125,7 @@ void ALevelGeneratorCPP::StaticRegisterNativesALevelGeneratorCPP()
 	static const FNameNativePtrPair Funcs[] = {
 		{ "m_CompareMaps", &ALevelGeneratorCPP::execm_CompareMaps },
 		{ "m_GenMap", &ALevelGeneratorCPP::execm_GenMap },
+		{ "m_GetFitness", &ALevelGeneratorCPP::execm_GetFitness },
 	};
 	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
 }
@@ -160,6 +202,7 @@ struct Z_Construct_UClass_ALevelGeneratorCPP_Statics
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
 		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps, "m_CompareMaps" }, // 1785514611
 		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_GenMap, "m_GenMap" }, // 1134817768
+		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness, "m_GetFitness" }, // 2306681851
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -222,10 +265,10 @@ ALevelGeneratorCPP::~ALevelGeneratorCPP() {}
 struct Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_ALevelGeneratorCPP, ALevelGeneratorCPP::StaticClass, TEXT("ALevelGeneratorCPP"), &Z_Registration_Info_UClass_ALevelGeneratorCPP, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALevelGeneratorCPP), 141747470U) },
+		{ Z_Construct_UClass_ALevelGeneratorCPP, ALevelGeneratorCPP::StaticClass, TEXT("ALevelGeneratorCPP"), &Z_Registration_Info_UClass_ALevelGeneratorCPP, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALevelGeneratorCPP), 1112279851U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_222506967(TEXT("/Script/LyraGame"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_2895692022(TEXT("/Script/LyraGame"),
 	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);

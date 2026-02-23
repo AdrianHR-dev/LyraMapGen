@@ -20,7 +20,7 @@ public:
 	ALevelGeneratorCPP();
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_offset;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 100;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 1000;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool m_genComplete = false;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<ATileMap> m_finalMap;
@@ -28,6 +28,11 @@ public:
 
 	UFUNCTION(BlueprintCallable) void m_GenMap();
 	UFUNCTION(BlueprintCallable) void m_CompareMaps();
+
+	UFUNCTION(BlueprintCallable) int m_GetFitness()
+	{
+		return m_finalMap->fitness;
+	}
 
 
 protected:

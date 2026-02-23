@@ -16,6 +16,8 @@
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
+struct FPathInformation;
+
 // ********** Begin ScriptStruct FPathInformation **************************************************
 #define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_82_GENERATED_BODY \
 	friend struct Z_Construct_UScriptStruct_FPathInformation_Statics; \
@@ -45,6 +47,7 @@ struct FTiles;
 
 // ********** Begin Class ATileMap *****************************************************************
 #define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_111_RPC_WRAPPERS_NO_PURE_DECLS \
+	DECLARE_FUNCTION(execm_PathLength); \
 	DECLARE_FUNCTION(execm_BombChecks); \
 	DECLARE_FUNCTION(execm_BuildingCheck); \
 	DECLARE_FUNCTION(execm_WallRatio); \

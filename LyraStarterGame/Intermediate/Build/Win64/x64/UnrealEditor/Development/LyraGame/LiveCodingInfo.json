@@ -178,10 +178,10 @@
 			"LyraGameSettingRegistry_MouseAndKeyboard.cpp.obj",
 			"LyraGameSettingRegistry_PerfStats.cpp.obj",
 			"LyraGameSettingRegistry_Video.cpp.obj",
-			"LyraSettingsLocal.cpp.obj",
-			"LyraSettingsShared.cpp.obj"
+			"LyraSettingsLocal.cpp.obj"
 		],
 		"Module.LyraGame.4.cpp.obj": [
+			"LyraSettingsShared.cpp.obj",
 			"LyraBrightnessEditor.cpp.obj",
 			"LyraSafeZoneEditor.cpp.obj",
 			"LyraSettingsListEntrySetting_KeyboardInput.cpp.obj",

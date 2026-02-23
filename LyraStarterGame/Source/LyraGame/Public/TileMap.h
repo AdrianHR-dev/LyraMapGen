@@ -125,7 +125,8 @@ public:
 		return newTile;
 	}
 
-	FPathInformation Dijsktra(int start, int end);
+	//This pathfiniding algorithm creates paths
+	FPathInformation m_Dijsktra(int start, int end);
 
 	UFUNCTION(BlueprintCallable) void m_GenMaps();
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
@@ -135,6 +136,9 @@ public:
 	UFUNCTION(BlueprintCallable) void m_WallRatio(int numWalls);
 	UFUNCTION(BlueprintCallable) void m_BuildingCheck(int i);
 	UFUNCTION(BlueprintCallable) void m_BombChecks(int i);
+
+	//This pathfinding algorithm does not create paths, but instead finds a apth
+	UFUNCTION(BlueprintCallable) FPathInformation m_PathLength(int start, int end);
  
 	FTiles* tiles[400];		
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size;
@@ -146,23 +150,11 @@ public:
 
 	//Locations of interest stored
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb1;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb2;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn1;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn2;
 
-	int getBombs(int bombNum)
-	{
-		if (bombNum == 1)
-		{
-			return bomb1;
-		}
-
-		else
-		{
-			return bomb2;
-		}
-	}
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool m_successfulRatio = true;
 
 
 protected:

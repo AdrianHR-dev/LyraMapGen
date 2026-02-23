@@ -18,6 +18,7 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
 // ********** Begin Class ALevelGeneratorCPP *******************************************************
 #define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h_16_RPC_WRAPPERS_NO_PURE_DECLS \
+	DECLARE_FUNCTION(execm_GetFitness); \
 	DECLARE_FUNCTION(execm_CompareMaps); \
 	DECLARE_FUNCTION(execm_GenMap);
 
