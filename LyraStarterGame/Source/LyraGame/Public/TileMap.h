@@ -130,11 +130,16 @@ public:
 
 	UFUNCTION(BlueprintCallable) void m_GenMaps();
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
+
 	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
 	UFUNCTION(BlueprintCallable) void m_FitnessPass1();
-	UFUNCTION(BlueprintCallable) int m_WallCount(int tile);
 	UFUNCTION(BlueprintCallable) void m_RegenMaps();
+
+	UFUNCTION(BlueprintCallable) int m_WallCount(int tile);
+	UFUNCTION(BlueprintCallable) int m_PathCount(int tile);
+
 	UFUNCTION(BlueprintCallable) void m_WallRatio(int numWalls);
+
 	UFUNCTION(BlueprintCallable) void m_BuildingCheck(int i);
 	UFUNCTION(BlueprintCallable) void m_BombChecks(int i);
 

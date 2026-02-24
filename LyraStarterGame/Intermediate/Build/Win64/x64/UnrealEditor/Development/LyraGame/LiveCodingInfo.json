@@ -28,14 +28,14 @@
 			"LyraReplicationGraphSettings.gen.cpp.obj",
 			"LyraReplicationGraphTypes.gen.cpp.obj",
 			"LyraVerbMessage.gen.cpp.obj",
-			"TileMap.gen.cpp.obj",
+			"TileMap.gen.cpp.obj"
+		],
+		"Module.LyraGame.2.cpp.obj": [
 			"PerModuleInline.gen.cpp.obj",
 			"LyraAbilityCost_InventoryItem.cpp.obj",
 			"LyraAbilityCost_ItemTagStack.cpp.obj",
 			"LyraAbilityCost_PlayerTagStack.cpp.obj",
-			"LyraGameplayAbility.cpp.obj"
-		],
-		"Module.LyraGame.2.cpp.obj": [
+			"LyraGameplayAbility.cpp.obj",
 			"LyraGameplayAbility_Death.cpp.obj",
 			"LyraGameplayAbility_Jump.cpp.obj",
 			"LyraGameplayAbility_Reset.cpp.obj",
@@ -109,13 +109,13 @@
 			"LyraExperienceDefinition.cpp.obj",
 			"LyraExperienceManager.cpp.obj",
 			"LyraExperienceManagerComponent.cpp.obj",
-			"LyraGameMode.cpp.obj",
+			"LyraGameMode.cpp.obj"
+		],
+		"Module.LyraGame.3.cpp.obj": [
 			"LyraGameState.cpp.obj",
 			"LyraUserFacingExperienceDefinition.cpp.obj",
 			"LyraWorldSettings.cpp.obj",
-			"LyraHotfixManager.cpp.obj"
-		],
-		"Module.LyraGame.3.cpp.obj": [
+			"LyraHotfixManager.cpp.obj",
 			"LyraRuntimeOptions.cpp.obj",
 			"LyraTextHotfixConfig.cpp.obj",
 			"LyraAimSensitivityData.cpp.obj",
