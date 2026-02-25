@@ -102,7 +102,7 @@ USTRUCT(Blueprintable) struct FTiles
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int weight;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool protect;
 	FTiles* next;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 4;	//0 = PATH, 1 = WALL, 2 = BOMB, 3 = SPAWN, 4 = FLOOR
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 4;	//0 = PATH, 1 = WALL, 2 = BOMB, 3 = SPAWN, 4 = FLOOR, 5 = BUILDING
 };
 
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent), Blueprintable)
@@ -131,28 +131,23 @@ public:
 	UFUNCTION(BlueprintCallable) void m_GenMaps();
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
 
-	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
+	UFUNCTION(BlueprintCallable) void m_BuildingGen(int i);
+	UFUNCTION(BlueprintCallable) int m_WallCount(int i);
+
+
 	UFUNCTION(BlueprintCallable) void m_FitnessPass1();
 	UFUNCTION(BlueprintCallable) void m_RegenMaps();
-
-	UFUNCTION(BlueprintCallable) int m_WallCount(int tile);
-	UFUNCTION(BlueprintCallable) int m_PathCount(int tile);
-
-	UFUNCTION(BlueprintCallable) void m_WallRatio(int numWalls);
-
-	UFUNCTION(BlueprintCallable) void m_BuildingCheck(int i);
-	UFUNCTION(BlueprintCallable) void m_BombChecks(int i);
 
 	//This pathfinding algorithm does not create paths, but instead finds a apth
 	UFUNCTION(BlueprintCallable) FPathInformation m_PathLength(int start, int end);
  
 	FTiles* tiles[400];		
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int fitness;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) float fitness;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length = 20;
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bombRange = length / 2;// number of nodes.
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_numWalls;
 
 	//Locations of interest stored
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb1;
@@ -160,8 +155,6 @@ public:
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn1;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn2;
-
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool m_successfulRatio = true;
 
 
 protected:

@@ -248,10 +248,10 @@ UScriptStruct* Z_Construct_UScriptStruct_FTiles()
 }
 // ********** End ScriptStruct FTiles **************************************************************
 
-// ********** Begin Class ATileMap Function m_BombChecks *******************************************
-struct Z_Construct_UFunction_ATileMap_m_BombChecks_Statics
+// ********** Begin Class ATileMap Function m_BuildingGen ******************************************
+struct Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics
 {
-	struct TileMap_eventm_BombChecks_Parms
+	struct TileMap_eventm_BuildingGen_Parms
 	{
 		int32 i;
 	};
@@ -264,73 +264,31 @@ struct Z_Construct_UFunction_ATileMap_m_BombChecks_Statics
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::NewProp_i = { "i", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_BombChecks_Parms, i), METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::PropPointers[] = {
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::NewProp_i,
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::NewProp_i = { "i", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_BuildingGen_Parms, i), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::NewProp_i,
 };
-static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ATileMap, nullptr, "m_BombChecks", Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::PropPointers), sizeof(Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::TileMap_eventm_BombChecks_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::Function_MetaDataParams), Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::Function_MetaDataParams)},  };
-static_assert(sizeof(Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::TileMap_eventm_BombChecks_Parms) < MAX_uint16);
-UFunction* Z_Construct_UFunction_ATileMap_m_BombChecks()
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ATileMap, nullptr, "m_BuildingGen", Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::PropPointers), sizeof(Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::TileMap_eventm_BuildingGen_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::Function_MetaDataParams), Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::TileMap_eventm_BuildingGen_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_ATileMap_m_BuildingGen()
 {
 	static UFunction* ReturnFunction = nullptr;
 	if (!ReturnFunction)
 	{
-		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ATileMap_m_BombChecks_Statics::FuncParams);
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ATileMap_m_BuildingGen_Statics::FuncParams);
 	}
 	return ReturnFunction;
 }
-DEFINE_FUNCTION(ATileMap::execm_BombChecks)
+DEFINE_FUNCTION(ATileMap::execm_BuildingGen)
 {
 	P_GET_PROPERTY(FIntProperty,Z_Param_i);
 	P_FINISH;
 	P_NATIVE_BEGIN;
-	P_THIS->m_BombChecks(Z_Param_i);
+	P_THIS->m_BuildingGen(Z_Param_i);
 	P_NATIVE_END;
 }
-// ********** End Class ATileMap Function m_BombChecks *********************************************
-
-// ********** Begin Class ATileMap Function m_BuildingCheck ****************************************
-struct Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics
-{
-	struct TileMap_eventm_BuildingCheck_Parms
-	{
-		int32 i;
-	};
-#if WITH_METADATA
-	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
-		{ "ModuleRelativePath", "Public/TileMap.h" },
-	};
-#endif // WITH_METADATA
-	static const UECodeGen_Private::FIntPropertyParams NewProp_i;
-	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
-	static const UECodeGen_Private::FFunctionParams FuncParams;
-};
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::NewProp_i = { "i", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_BuildingCheck_Parms, i), METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::PropPointers[] = {
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::NewProp_i,
-};
-static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ATileMap, nullptr, "m_BuildingCheck", Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::PropPointers), sizeof(Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::TileMap_eventm_BuildingCheck_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::Function_MetaDataParams), Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::Function_MetaDataParams)},  };
-static_assert(sizeof(Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::TileMap_eventm_BuildingCheck_Parms) < MAX_uint16);
-UFunction* Z_Construct_UFunction_ATileMap_m_BuildingCheck()
-{
-	static UFunction* ReturnFunction = nullptr;
-	if (!ReturnFunction)
-	{
-		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ATileMap_m_BuildingCheck_Statics::FuncParams);
-	}
-	return ReturnFunction;
-}
-DEFINE_FUNCTION(ATileMap::execm_BuildingCheck)
-{
-	P_GET_PROPERTY(FIntProperty,Z_Param_i);
-	P_FINISH;
-	P_NATIVE_BEGIN;
-	P_THIS->m_BuildingCheck(Z_Param_i);
-	P_NATIVE_END;
-}
-// ********** End Class ATileMap Function m_BuildingCheck ******************************************
+// ********** End Class ATileMap Function m_BuildingGen ********************************************
 
 // ********** Begin Class ATileMap Function m_ConvertMap *******************************************
 struct Z_Construct_UFunction_ATileMap_m_ConvertMap_Statics
@@ -377,35 +335,6 @@ DEFINE_FUNCTION(ATileMap::execm_ConvertMap)
 	P_NATIVE_END;
 }
 // ********** End Class ATileMap Function m_ConvertMap *********************************************
-
-// ********** Begin Class ATileMap Function m_FitnessFunction **************************************
-struct Z_Construct_UFunction_ATileMap_m_FitnessFunction_Statics
-{
-#if WITH_METADATA
-	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
-		{ "ModuleRelativePath", "Public/TileMap.h" },
-	};
-#endif // WITH_METADATA
-	static const UECodeGen_Private::FFunctionParams FuncParams;
-};
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ATileMap_m_FitnessFunction_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ATileMap, nullptr, "m_FitnessFunction", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_FitnessFunction_Statics::Function_MetaDataParams), Z_Construct_UFunction_ATileMap_m_FitnessFunction_Statics::Function_MetaDataParams)},  };
-UFunction* Z_Construct_UFunction_ATileMap_m_FitnessFunction()
-{
-	static UFunction* ReturnFunction = nullptr;
-	if (!ReturnFunction)
-	{
-		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ATileMap_m_FitnessFunction_Statics::FuncParams);
-	}
-	return ReturnFunction;
-}
-DEFINE_FUNCTION(ATileMap::execm_FitnessFunction)
-{
-	P_FINISH;
-	P_NATIVE_BEGIN;
-	P_THIS->m_FitnessFunction();
-	P_NATIVE_END;
-}
-// ********** End Class ATileMap Function m_FitnessFunction ****************************************
 
 // ********** Begin Class ATileMap Function m_FitnessPass1 *****************************************
 struct Z_Construct_UFunction_ATileMap_m_FitnessPass1_Statics
@@ -464,52 +393,6 @@ DEFINE_FUNCTION(ATileMap::execm_GenMaps)
 	P_NATIVE_END;
 }
 // ********** End Class ATileMap Function m_GenMaps ************************************************
-
-// ********** Begin Class ATileMap Function m_PathCount ********************************************
-struct Z_Construct_UFunction_ATileMap_m_PathCount_Statics
-{
-	struct TileMap_eventm_PathCount_Parms
-	{
-		int32 tile;
-		int32 ReturnValue;
-	};
-#if WITH_METADATA
-	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
-		{ "ModuleRelativePath", "Public/TileMap.h" },
-	};
-#endif // WITH_METADATA
-	static const UECodeGen_Private::FIntPropertyParams NewProp_tile;
-	static const UECodeGen_Private::FIntPropertyParams NewProp_ReturnValue;
-	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
-	static const UECodeGen_Private::FFunctionParams FuncParams;
-};
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_PathCount_Statics::NewProp_tile = { "tile", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_PathCount_Parms, tile), METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_PathCount_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_PathCount_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ATileMap_m_PathCount_Statics::PropPointers[] = {
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_PathCount_Statics::NewProp_tile,
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_PathCount_Statics::NewProp_ReturnValue,
-};
-static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_PathCount_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ATileMap_m_PathCount_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ATileMap, nullptr, "m_PathCount", Z_Construct_UFunction_ATileMap_m_PathCount_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_PathCount_Statics::PropPointers), sizeof(Z_Construct_UFunction_ATileMap_m_PathCount_Statics::TileMap_eventm_PathCount_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_PathCount_Statics::Function_MetaDataParams), Z_Construct_UFunction_ATileMap_m_PathCount_Statics::Function_MetaDataParams)},  };
-static_assert(sizeof(Z_Construct_UFunction_ATileMap_m_PathCount_Statics::TileMap_eventm_PathCount_Parms) < MAX_uint16);
-UFunction* Z_Construct_UFunction_ATileMap_m_PathCount()
-{
-	static UFunction* ReturnFunction = nullptr;
-	if (!ReturnFunction)
-	{
-		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ATileMap_m_PathCount_Statics::FuncParams);
-	}
-	return ReturnFunction;
-}
-DEFINE_FUNCTION(ATileMap::execm_PathCount)
-{
-	P_GET_PROPERTY(FIntProperty,Z_Param_tile);
-	P_FINISH;
-	P_NATIVE_BEGIN;
-	*(int32*)Z_Param__Result=P_THIS->m_PathCount(Z_Param_tile);
-	P_NATIVE_END;
-}
-// ********** End Class ATileMap Function m_PathCount **********************************************
 
 // ********** Begin Class ATileMap Function m_PathLength *******************************************
 struct Z_Construct_UFunction_ATileMap_m_PathLength_Statics
@@ -602,7 +485,7 @@ struct Z_Construct_UFunction_ATileMap_m_WallCount_Statics
 {
 	struct TileMap_eventm_WallCount_Parms
 	{
-		int32 tile;
+		int32 i;
 		int32 ReturnValue;
 	};
 #if WITH_METADATA
@@ -610,15 +493,15 @@ struct Z_Construct_UFunction_ATileMap_m_WallCount_Statics
 		{ "ModuleRelativePath", "Public/TileMap.h" },
 	};
 #endif // WITH_METADATA
-	static const UECodeGen_Private::FIntPropertyParams NewProp_tile;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_i;
 	static const UECodeGen_Private::FIntPropertyParams NewProp_ReturnValue;
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static const UECodeGen_Private::FFunctionParams FuncParams;
 };
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_WallCount_Statics::NewProp_tile = { "tile", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_WallCount_Parms, tile), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_WallCount_Statics::NewProp_i = { "i", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_WallCount_Parms, i), METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_WallCount_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_WallCount_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ATileMap_m_WallCount_Statics::PropPointers[] = {
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_WallCount_Statics::NewProp_tile,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_WallCount_Statics::NewProp_i,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_WallCount_Statics::NewProp_ReturnValue,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_WallCount_Statics::PropPointers) < 2048);
@@ -635,72 +518,26 @@ UFunction* Z_Construct_UFunction_ATileMap_m_WallCount()
 }
 DEFINE_FUNCTION(ATileMap::execm_WallCount)
 {
-	P_GET_PROPERTY(FIntProperty,Z_Param_tile);
+	P_GET_PROPERTY(FIntProperty,Z_Param_i);
 	P_FINISH;
 	P_NATIVE_BEGIN;
-	*(int32*)Z_Param__Result=P_THIS->m_WallCount(Z_Param_tile);
+	*(int32*)Z_Param__Result=P_THIS->m_WallCount(Z_Param_i);
 	P_NATIVE_END;
 }
 // ********** End Class ATileMap Function m_WallCount **********************************************
-
-// ********** Begin Class ATileMap Function m_WallRatio ********************************************
-struct Z_Construct_UFunction_ATileMap_m_WallRatio_Statics
-{
-	struct TileMap_eventm_WallRatio_Parms
-	{
-		int32 numWalls;
-	};
-#if WITH_METADATA
-	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
-		{ "ModuleRelativePath", "Public/TileMap.h" },
-	};
-#endif // WITH_METADATA
-	static const UECodeGen_Private::FIntPropertyParams NewProp_numWalls;
-	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
-	static const UECodeGen_Private::FFunctionParams FuncParams;
-};
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::NewProp_numWalls = { "numWalls", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_WallRatio_Parms, numWalls), METADATA_PARAMS(0, nullptr) };
-const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::PropPointers[] = {
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::NewProp_numWalls,
-};
-static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::PropPointers) < 2048);
-const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ATileMap, nullptr, "m_WallRatio", Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::PropPointers), sizeof(Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::TileMap_eventm_WallRatio_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::Function_MetaDataParams), Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::Function_MetaDataParams)},  };
-static_assert(sizeof(Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::TileMap_eventm_WallRatio_Parms) < MAX_uint16);
-UFunction* Z_Construct_UFunction_ATileMap_m_WallRatio()
-{
-	static UFunction* ReturnFunction = nullptr;
-	if (!ReturnFunction)
-	{
-		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ATileMap_m_WallRatio_Statics::FuncParams);
-	}
-	return ReturnFunction;
-}
-DEFINE_FUNCTION(ATileMap::execm_WallRatio)
-{
-	P_GET_PROPERTY(FIntProperty,Z_Param_numWalls);
-	P_FINISH;
-	P_NATIVE_BEGIN;
-	P_THIS->m_WallRatio(Z_Param_numWalls);
-	P_NATIVE_END;
-}
-// ********** End Class ATileMap Function m_WallRatio **********************************************
 
 // ********** Begin Class ATileMap *****************************************************************
 void ATileMap::StaticRegisterNativesATileMap()
 {
 	UClass* Class = ATileMap::StaticClass();
 	static const FNameNativePtrPair Funcs[] = {
-		{ "m_BombChecks", &ATileMap::execm_BombChecks },
-		{ "m_BuildingCheck", &ATileMap::execm_BuildingCheck },
+		{ "m_BuildingGen", &ATileMap::execm_BuildingGen },
 		{ "m_ConvertMap", &ATileMap::execm_ConvertMap },
-		{ "m_FitnessFunction", &ATileMap::execm_FitnessFunction },
 		{ "m_FitnessPass1", &ATileMap::execm_FitnessPass1 },
 		{ "m_GenMaps", &ATileMap::execm_GenMaps },
-		{ "m_PathCount", &ATileMap::execm_PathCount },
 		{ "m_PathLength", &ATileMap::execm_PathLength },
 		{ "m_RegenMaps", &ATileMap::execm_RegenMaps },
 		{ "m_WallCount", &ATileMap::execm_WallCount },
-		{ "m_WallRatio", &ATileMap::execm_WallRatio },
 	};
 	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
 }
@@ -756,7 +593,7 @@ struct Z_Construct_UClass_ATileMap_Statics
 		{ "Category", "TileMap" },
 		{ "ModuleRelativePath", "Public/TileMap.h" },
 	};
-	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_bombRange_MetaData[] = {
+	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_m_numWalls_MetaData[] = {
 		{ "Category", "TileMap" },
 		{ "ModuleRelativePath", "Public/TileMap.h" },
 	};
@@ -782,35 +619,25 @@ struct Z_Construct_UClass_ATileMap_Statics
 		{ "Category", "TileMap" },
 		{ "ModuleRelativePath", "Public/TileMap.h" },
 	};
-	static constexpr UECodeGen_Private::FMetaDataPairParam NewProp_m_successfulRatio_MetaData[] = {
-		{ "Category", "TileMap" },
-		{ "ModuleRelativePath", "Public/TileMap.h" },
-	};
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FIntPropertyParams NewProp_size;
-	static const UECodeGen_Private::FIntPropertyParams NewProp_fitness;
+	static const UECodeGen_Private::FFloatPropertyParams NewProp_fitness;
 	static const UECodeGen_Private::FIntPropertyParams NewProp_length;
-	static const UECodeGen_Private::FIntPropertyParams NewProp_bombRange;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_m_numWalls;
 	static const UECodeGen_Private::FIntPropertyParams NewProp_bomb1;
 	static const UECodeGen_Private::FIntPropertyParams NewProp_bomb2;
 	static const UECodeGen_Private::FIntPropertyParams NewProp_spawn1;
 	static const UECodeGen_Private::FIntPropertyParams NewProp_spawn2;
-	static void NewProp_m_successfulRatio_SetBit(void* Obj);
-	static const UECodeGen_Private::FBoolPropertyParams NewProp_m_successfulRatio;
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
-		{ &Z_Construct_UFunction_ATileMap_m_BombChecks, "m_BombChecks" }, // 647345384
-		{ &Z_Construct_UFunction_ATileMap_m_BuildingCheck, "m_BuildingCheck" }, // 1135696451
+		{ &Z_Construct_UFunction_ATileMap_m_BuildingGen, "m_BuildingGen" }, // 2775685400
 		{ &Z_Construct_UFunction_ATileMap_m_ConvertMap, "m_ConvertMap" }, // 2101536748
-		{ &Z_Construct_UFunction_ATileMap_m_FitnessFunction, "m_FitnessFunction" }, // 172594384
 		{ &Z_Construct_UFunction_ATileMap_m_FitnessPass1, "m_FitnessPass1" }, // 1352109005
 		{ &Z_Construct_UFunction_ATileMap_m_GenMaps, "m_GenMaps" }, // 1047804100
-		{ &Z_Construct_UFunction_ATileMap_m_PathCount, "m_PathCount" }, // 667037194
 		{ &Z_Construct_UFunction_ATileMap_m_PathLength, "m_PathLength" }, // 3214853599
 		{ &Z_Construct_UFunction_ATileMap_m_RegenMaps, "m_RegenMaps" }, // 3419872229
-		{ &Z_Construct_UFunction_ATileMap_m_WallCount, "m_WallCount" }, // 387706669
-		{ &Z_Construct_UFunction_ATileMap_m_WallRatio, "m_WallRatio" }, // 3825019341
+		{ &Z_Construct_UFunction_ATileMap_m_WallCount, "m_WallCount" }, // 2440763229
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
 	static constexpr FCppClassTypeInfoStatic StaticCppClassTypeInfo = {
@@ -819,28 +646,22 @@ struct Z_Construct_UClass_ATileMap_Statics
 	static const UECodeGen_Private::FClassParams ClassParams;
 };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_size = { "size", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, size), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_size_MetaData), NewProp_size_MetaData) };
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_fitness = { "fitness", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, fitness), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_fitness_MetaData), NewProp_fitness_MetaData) };
+const UECodeGen_Private::FFloatPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_fitness = { "fitness", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Float, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, fitness), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_fitness_MetaData), NewProp_fitness_MetaData) };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_length = { "length", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, length), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_length_MetaData), NewProp_length_MetaData) };
-const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_bombRange = { "bombRange", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, bombRange), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bombRange_MetaData), NewProp_bombRange_MetaData) };
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_m_numWalls = { "m_numWalls", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, m_numWalls), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_numWalls_MetaData), NewProp_m_numWalls_MetaData) };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_bomb1 = { "bomb1", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, bomb1), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bomb1_MetaData), NewProp_bomb1_MetaData) };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_bomb2 = { "bomb2", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, bomb2), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_bomb2_MetaData), NewProp_bomb2_MetaData) };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_spawn1 = { "spawn1", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, spawn1), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_spawn1_MetaData), NewProp_spawn1_MetaData) };
 const UECodeGen_Private::FIntPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_spawn2 = { "spawn2", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(ATileMap, spawn2), METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_spawn2_MetaData), NewProp_spawn2_MetaData) };
-void Z_Construct_UClass_ATileMap_Statics::NewProp_m_successfulRatio_SetBit(void* Obj)
-{
-	((ATileMap*)Obj)->m_successfulRatio = 1;
-}
-const UECodeGen_Private::FBoolPropertyParams Z_Construct_UClass_ATileMap_Statics::NewProp_m_successfulRatio = { "m_successfulRatio", nullptr, (EPropertyFlags)0x0010000000000005, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(ATileMap), &Z_Construct_UClass_ATileMap_Statics::NewProp_m_successfulRatio_SetBit, METADATA_PARAMS(UE_ARRAY_COUNT(NewProp_m_successfulRatio_MetaData), NewProp_m_successfulRatio_MetaData) };
 const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UClass_ATileMap_Statics::PropPointers[] = {
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_size,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_fitness,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_length,
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_bombRange,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_m_numWalls,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_bomb1,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_bomb2,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_spawn1,
 	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_spawn2,
-	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UClass_ATileMap_Statics::NewProp_m_successfulRatio,
 };
 static_assert(UE_ARRAY_COUNT(Z_Construct_UClass_ATileMap_Statics::PropPointers) < 2048);
 UObject* (*const Z_Construct_UClass_ATileMap_Statics::DependentSingletons[])() = {
@@ -884,10 +705,10 @@ struct Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraS
 		{ FTiles::StaticStruct, Z_Construct_UScriptStruct_FTiles_Statics::NewStructOps, TEXT("Tiles"), &Z_Registration_Info_UScriptStruct_FTiles, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTiles), 1783300122U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_ATileMap, ATileMap::StaticClass, TEXT("ATileMap"), &Z_Registration_Info_UClass_ATileMap, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ATileMap), 2657504033U) },
+		{ Z_Construct_UClass_ATileMap, ATileMap::StaticClass, TEXT("ATileMap"), &Z_Registration_Info_UClass_ATileMap, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ATileMap), 825422071U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_1900116517(TEXT("/Script/LyraGame"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_1102374457(TEXT("/Script/LyraGame"),
 	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_Statics::ClassInfo),
 	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_Statics::ScriptStructInfo),
 	nullptr, 0);
