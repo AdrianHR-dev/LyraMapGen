@@ -833,20 +833,7 @@
             "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyraaudiosettings.generated.h",
             "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\source\\lyragame\\audio\\lyraaudiomixeffectssubsystem.h",
             "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyraaudiomixeffectssubsystem.generated.h",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyrasettingslocal.gen.cpp",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\source\\lyragame\\settings\\lyrasettingsshared.cpp",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\kismet\\gameplaystatics.h",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\kismet\\kismetsystemlibrary.h",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\coreuobject\\public\\uobject\\propertyaccessutil.h",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\kismetsystemlibrary.generated.h",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\sound\\dialoguetypes.h",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\dialoguetypes.generated.h",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\kismet\\gameplaystaticstypes.h",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gameplaystaticstypes.generated.h",
-            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gameplaystatics.generated.h",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\plugins\\gamesubtitles\\source\\public\\subtitledisplaysubsystem.h",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\plugins\\gamesubtitles\\intermediate\\build\\win64\\unrealeditor\\inc\\gamesubtitles\\uht\\subtitledisplaysubsystem.generated.h",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyrasettingsshared.gen.cpp"
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyragame\\uht\\lyrasettingslocal.gen.cpp"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
