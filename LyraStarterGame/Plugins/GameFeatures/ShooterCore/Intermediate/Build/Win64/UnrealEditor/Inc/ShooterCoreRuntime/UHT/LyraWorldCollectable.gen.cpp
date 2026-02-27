@@ -6,8 +6,8 @@
 
 #include "UObject/GeneratedCppIncludes.h"
 #include "LyraWorldCollectable.h"
-#include "Interaction/InteractionOption.h"
-#include "Inventory/IPickupable.h"
+#include "LyraGame/Interaction/InteractionOption.h"
+#include "LyraGame/Inventory/IPickupable.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

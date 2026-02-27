@@ -148,6 +148,7 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length = 20;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_numWalls;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_buildingCount;
 
 	//Locations of interest stored
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb1;

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Camera/LyraPenetrationAvoidanceFeeler.h"
+#include "LyraGame/Camera/LyraPenetrationAvoidanceFeeler.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

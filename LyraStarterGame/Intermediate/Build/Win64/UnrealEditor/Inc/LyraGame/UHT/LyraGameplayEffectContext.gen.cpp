@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "AbilitySystem/LyraGameplayEffectContext.h"
+#include "LyraGame/AbilitySystem/LyraGameplayEffectContext.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

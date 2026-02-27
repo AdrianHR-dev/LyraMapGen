@@ -402,12 +402,13 @@ void ATileMap::m_GenMaps()
 
 			prev = rand;
 
-			if (rand <= 25 && m_numWalls < (size/10) * 7)
+			if (rand <= 15 && m_numWalls < (size/10) * 7)
 			{
 				tiles[i]->type = 5;
 				m_numWalls++;
 
 				m_BuildingGen(i);
+				m_buildingCount++;
 
 			}
 
@@ -470,57 +471,6 @@ void ATileMap::m_GenMaps()
 
 	}
 
-	for (int i = 0; i < size; i++)
-	{
-
-		//remove oddities; dead ends, singular walls, singular floors
-		if ((tiles[i]->type == 4) && m_WallCount(i) >= 3)
-		{
-			tiles[i]->type = 5;
-		}
-
-		else if ((tiles[i]->type == 1 || tiles[i]->type == 5) && m_WallCount(i) == 0 && tiles[i]->protect == false)
-		{
-			tiles[i]->type = 4;
-		}
-
-
-	}
-
-	for (int i = 0; i < size; i++)
-	{
-
-		//remove oddities; dead ends, singular walls, singular floors
-		if ((tiles[i]->type == 4) && m_WallCount(i) >= 3)
-		{
-			tiles[i]->type = 5;
-		}
-
-		else if ((tiles[i]->type == 1 || tiles[i]->type == 5) && m_WallCount(i) == 0 && tiles[i]->protect == false)
-		{
-			tiles[i]->type = 4;
-		}
-
-
-	}
-
-	for (int i = 0; i < size; i++)
-	{
-
-		//remove oddities; dead ends, singular walls, singular floors
-		if ((tiles[i]->type == 4) && m_WallCount(i) >= 3)
-		{
-			tiles[i]->type = 5;
-		}
-
-		else if ((tiles[i]->type == 1 || tiles[i]->type == 5) && m_WallCount(i) == 0 && tiles[i]->protect == false)
-		{
-			tiles[i]->type = 4;
-		}
-
-
-	}
-
 }
 
 void ATileMap::m_FitnessPass1()
@@ -538,16 +488,84 @@ void ATileMap::m_FitnessPass1()
 
 	FPathInformation s2s = m_PathLength(spawn1, spawn2);
 
-	fitness = fitness + bombPath.length*2;
+	//OBJECTIVE DISTANCE
+	//BOMB TO BOMB
+	if (bombPath.length > (length / 2))
+	{
+		fitness = fitness + 2;
+	}
 
-	fitness = fitness + s1b1.length;
-	fitness = fitness + s1b2.length;
-	fitness = fitness + s2b1.length;
-	fitness = fitness + s2b2.length;
+	else
+	{
+		fitness--;
+	}
+
+	//BOMB TO SPAWNS
+	//Spawn 1 should be slightly closer to bombs; if distance is equal for one bomb not major issue
+	if (s1b1.length < s2b1.length)
+	{
+		fitness++;
+	}
+
+	else if (s1b1.length > s2b1.length)
+	{
+		fitness--;
+	}
+
+	if (s1b2.length < s2b2.length)
+	{
+		fitness++;
+	}
+
+	else if (s1b2.length > s2b2.length)
+	{
+		fitness--;
+	}
+
+	//3/4 length of map
+	if (s1b1.length >= (length / 2))
+	{
+		fitness++;
+	}
+
+	else
+	{
+		fitness--;
+	}
+
+	if (s1b2.length >= (length / 2))
+	{
+		fitness++;
+	}
+
+	else
+	{
+		fitness--;
+	}
 
 	//Check bombs are not in direct line of a spawn
 
-	
+	if (spawn1 % 20 == bomb1 % 20)
+	{
+		fitness = fitness - 2;
+	}
+
+	//Check building count
+
+	if (m_buildingCount < 5)
+	{
+		fitness = fitness - 5;
+	}
+
+	else if(m_buildingCount > 10)
+	{
+		fitness = fitness - 2;
+	}
+
+	else
+	{
+		fitness = fitness + 2;
+	}
 }
 
 
@@ -574,7 +592,7 @@ void ATileMap::m_BuildingGen(int i)
 {
 	int rand = 0;
 	bool direction = 0;
-	int depth = 0;
+	int depth = 1;
 
 	//MAX BUILDING DIMENSIONS ARE: 
 	//LENGTH/5
@@ -588,7 +606,7 @@ void ATileMap::m_BuildingGen(int i)
 		{
 			rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
 
-			if (rand < 800)
+			if (rand < 800 || depth < 2)
 			{
 				if ((m_numWalls < (size / 10) * 7) && (i + j) % length < length - 1 && tiles[i + j]->type == 4)
 				{
@@ -611,8 +629,7 @@ void ATileMap::m_BuildingGen(int i)
 
 		for (int j = 0; j < length/5; j++)
 		{
-			if (depth > 0)
-			{
+			
 				for (int k = 0; k < depth; k++)
 				{
 					rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
@@ -630,7 +647,7 @@ void ATileMap::m_BuildingGen(int i)
 					{
 						j = length / 5;
 					}
-				}
+				
 			}
 		}
 	}

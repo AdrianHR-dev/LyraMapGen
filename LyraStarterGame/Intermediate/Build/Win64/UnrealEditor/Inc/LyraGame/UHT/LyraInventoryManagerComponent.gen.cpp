@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Inventory/LyraInventoryManagerComponent.h"
+#include "LyraGame/Inventory/LyraInventoryManagerComponent.h"
 #include "Net/Serialization/FastArraySerializerImplementation.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "GameFeatures/GameFeatureAction_AddInputBinding.h"
+#include "LyraGame/GameFeatures/GameFeatureAction_AddInputBinding.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

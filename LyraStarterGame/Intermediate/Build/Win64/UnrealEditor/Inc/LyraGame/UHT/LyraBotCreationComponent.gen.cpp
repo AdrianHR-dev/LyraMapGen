@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "GameModes/LyraBotCreationComponent.h"
+#include "LyraGame/GameModes/LyraBotCreationComponent.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

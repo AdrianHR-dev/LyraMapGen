@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "UI/Foundation/LyraConfirmationScreen.h"
+#include "LyraGame/UI/Foundation/LyraConfirmationScreen.h"
 #include "Components/SlateWrapperTypes.h"
 #include "Engine/DataTable.h"
 #include "Input/Events.h"

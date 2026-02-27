@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Settings/CustomSettings/LyraSettingValueDiscreteDynamic_AudioOutputDevice.h"
+#include "LyraGame/Settings/CustomSettings/LyraSettingValueDiscreteDynamic_AudioOutputDevice.h"
 #include "AudioMixerBlueprintLibrary.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

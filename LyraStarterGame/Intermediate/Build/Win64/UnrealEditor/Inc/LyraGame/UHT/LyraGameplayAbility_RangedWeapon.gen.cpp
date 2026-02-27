@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Weapons/LyraGameplayAbility_RangedWeapon.h"
+#include "LyraGame/Weapons/LyraGameplayAbility_RangedWeapon.h"
 #include "Abilities/GameplayAbilityTargetTypes.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

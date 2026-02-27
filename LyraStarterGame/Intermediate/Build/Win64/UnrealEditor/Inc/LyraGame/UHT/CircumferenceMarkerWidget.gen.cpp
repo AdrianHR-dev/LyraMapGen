@@ -5,9 +5,9 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "UI/Weapons/CircumferenceMarkerWidget.h"
+#include "LyraGame/UI/Weapons/CircumferenceMarkerWidget.h"
+#include "LyraGame/UI/Weapons/SCircumferenceMarkerWidget.h"
 #include "Styling/SlateBrush.h"
-#include "UI/Weapons/SCircumferenceMarkerWidget.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

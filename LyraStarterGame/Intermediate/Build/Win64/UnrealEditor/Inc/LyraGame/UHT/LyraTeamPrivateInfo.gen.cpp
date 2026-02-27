@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Teams/LyraTeamPrivateInfo.h"
+#include "LyraGame/Teams/LyraTeamPrivateInfo.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

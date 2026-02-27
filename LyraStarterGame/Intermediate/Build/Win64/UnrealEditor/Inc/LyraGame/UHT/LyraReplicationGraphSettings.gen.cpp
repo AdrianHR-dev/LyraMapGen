@@ -5,8 +5,8 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "System/LyraReplicationGraphSettings.h"
-#include "System/LyraReplicationGraphTypes.h"
+#include "LyraGame/System/LyraReplicationGraphSettings.h"
+#include "LyraGame/System/LyraReplicationGraphTypes.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

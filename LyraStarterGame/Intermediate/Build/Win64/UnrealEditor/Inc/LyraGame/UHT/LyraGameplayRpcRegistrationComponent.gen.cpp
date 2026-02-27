@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Tests/LyraGameplayRpcRegistrationComponent.h"
+#include "LyraGame/Tests/LyraGameplayRpcRegistrationComponent.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

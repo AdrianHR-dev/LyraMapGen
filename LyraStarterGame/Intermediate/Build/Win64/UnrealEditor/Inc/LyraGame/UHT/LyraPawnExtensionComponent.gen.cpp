@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Character/LyraPawnExtensionComponent.h"
+#include "LyraGame/Character/LyraPawnExtensionComponent.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

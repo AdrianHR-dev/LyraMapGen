@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "AbilitySystem/Abilities/LyraGameplayAbility_Jump.h"
+#include "LyraGame/AbilitySystem/Abilities/LyraGameplayAbility_Jump.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
