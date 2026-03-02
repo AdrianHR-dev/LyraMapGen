@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Interaction/InteractionQuery.h"
+#include "Interaction/InteractionQuery.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

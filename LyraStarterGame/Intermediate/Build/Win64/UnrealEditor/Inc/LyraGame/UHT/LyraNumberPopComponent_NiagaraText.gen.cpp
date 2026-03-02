@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Feedback/NumberPops/LyraNumberPopComponent_NiagaraText.h"
+#include "Feedback/NumberPops/LyraNumberPopComponent_NiagaraText.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

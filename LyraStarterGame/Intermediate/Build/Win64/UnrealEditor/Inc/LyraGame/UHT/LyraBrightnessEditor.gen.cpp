@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Settings/Screens/LyraBrightnessEditor.h"
+#include "Settings/Screens/LyraBrightnessEditor.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

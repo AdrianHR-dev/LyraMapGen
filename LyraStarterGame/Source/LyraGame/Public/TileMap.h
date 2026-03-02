@@ -102,7 +102,7 @@ USTRUCT(Blueprintable) struct FTiles
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int weight;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool protect;
 	FTiles* next;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 4;	//0 = PATH, 1 = WALL, 2 = BOMB, 3 = SPAWN, 4 = FLOOR, 5 = BUILDING
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int type = 4;	//0 = PATH, 1 = WALL, 2 = BOMB, 3 = SPAWN, 4 = FLOOR, 5 = BUILDING, 6 = SCover, 7 = LCover
 };
 
 UCLASS(ClassGroup = (Custom), meta = (BlueprintSpawnableComponent), Blueprintable)
@@ -133,6 +133,7 @@ public:
 
 	UFUNCTION(BlueprintCallable) void m_BuildingGen(int i);
 	UFUNCTION(BlueprintCallable) int m_WallCount(int i);
+	UFUNCTION(BlueprintCallable) void m_PathChange(int i);
 
 
 	UFUNCTION(BlueprintCallable) void m_FitnessPass1();
@@ -142,20 +143,21 @@ public:
 	UFUNCTION(BlueprintCallable) FPathInformation m_PathLength(int start, int end);
  
 	FTiles* tiles[400];		
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) float fitness;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) float fitness = 0;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length = 20;
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_numWalls;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_buildingCount;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_numWalls = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_buildingCount = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_coverCount = 0;
 
 	//Locations of interest stored
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb1;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb2;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb1 = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int bomb2 = 0;
 
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn1;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn2;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn1 = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int spawn2 = 0;
 
 
 protected:

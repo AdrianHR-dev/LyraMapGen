@@ -5,8 +5,8 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Interaction/Abilities/LyraGameplayAbility_Interact.h"
-#include "LyraGame/Interaction/InteractionOption.h"
+#include "Interaction/Abilities/LyraGameplayAbility_Interact.h"
+#include "Interaction/InteractionOption.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

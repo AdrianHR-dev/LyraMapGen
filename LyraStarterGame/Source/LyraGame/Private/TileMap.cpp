@@ -412,6 +412,10 @@ void ATileMap::m_GenMaps()
 
 			}
 
+			
+
+
+
 		}
 
 	}
@@ -456,6 +460,51 @@ void ATileMap::m_GenMaps()
 
 	for (int i = 0; i < size; i++)
 	{
+
+		rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+
+		if (rand <= 10 && (tiles[i]->type == 0 || tiles[i]->type == 4) && m_WallCount(i) == 0)
+		{
+			//ensure tiles not placed against eachother
+			if(tiles[i+1]->type < 6 && tiles[i-1]->type < 6 && tiles[i+length]->type < 6 && tiles[i-length]->type < 6 && tiles[i+length + 1]->type < 6 && tiles[i+length - 1]->type < 6 && tiles[i - length + 1]->type < 6 && tiles[i - length - 1]->type < 6)
+
+
+			//ensure tile not placed against wall
+
+			if ((tiles[i + length]->type == 4 || tiles[i + length]->type == 0) || (tiles[i - length]->type == 4 || tiles[i - length]->type == 0))
+			{
+				if (tiles[i]->type == 4)
+				{
+					tiles[i]->type = 6;
+					m_coverCount++;
+				}
+
+				else
+				{
+					bool large = UKismetMathLibrary::RandomBool();
+
+					if (large)
+					{
+						tiles[i]->type = 7;
+						m_coverCount++;
+					}
+
+					else
+					{
+						tiles[i]->type = 6;
+						m_coverCount++;
+					}
+				}
+			}
+
+		}
+
+		//Random path variation chance
+		/*else if (rand <= 20)
+		{
+			m_PathChange(i);
+		}*/
+
 
 		//remove oddities; dead ends, singular walls, singular floors
 		if ((tiles[i]->type == 4) && m_WallCount(i) >= 3)
@@ -566,6 +615,18 @@ void ATileMap::m_FitnessPass1()
 	{
 		fitness = fitness + 2;
 	}
+
+	//Num cover points
+
+	if (m_coverCount < 5 || m_coverCount > 8)
+	{
+		fitness--;
+	}
+
+	else
+	{
+		fitness++;
+	}
 }
 
 
@@ -648,10 +709,102 @@ void ATileMap::m_BuildingGen(int i)
 						j = length / 5;
 					}
 				
-			}
+				}
 		}
 	}
 
+}
+
+void ATileMap::m_PathChange(int i)
+{
+	//Randomly decide to alter left or right
+	bool right = UKismetMathLibrary::RandomBool();
+
+	//Check that tiles exist and can be swapped
+
+
+	if (right == true && ((i+1)%length < length - 1) && i+1 < size)
+	{
+		if (tiles[i + 1]->type != 4)
+		{
+			int len = 0;
+			bool path = true;
+
+			while (path)
+			{
+				if (i + (length * len) < length)
+				{
+					if (tiles[i + (length * len)]->type == 4)
+					{
+						len++;
+					}
+
+					else
+					{
+						path = false;
+					}
+				}
+
+				else
+				{
+					path = false;
+				}
+			}
+
+			tiles[i + 1]->type = 4;
+
+			for (int j = 1; j < len; j++)
+			{
+				tiles[i + (length * j) + 1]->type = 4;
+				tiles[i + (length*j)]->type = 0;
+			}
+
+			tiles[i + (length * len) + 1]->type = 4;
+
+		}
+	}
+
+	else if(right == false &&((i-1) > 0))
+	{
+		if (tiles[i - 1]->type != 4)
+		{
+			int len = 0;
+			bool path = true;
+
+			while (path)
+			{
+				if (i + (length * len) < length)
+				{
+					if (tiles[i + (length * len)]->type == 4)
+					{
+						len++;
+					}
+
+					else
+					{
+						path = false;
+					}
+				}
+
+				else
+				{
+					path = false;
+				}
+				
+			}
+
+			tiles[i - 1]->type = 4;
+
+			for (int j = 1; j < len; j++)
+			{
+				tiles[i + (length * j) - 1]->type = 4;
+				tiles[i + (length * j)]->type = 0;
+			}
+
+			tiles[i + (length * len) - 1]->type = 4;
+
+		}
+	}
 }
 
 int ATileMap::m_ConvertMap(int tileNum)

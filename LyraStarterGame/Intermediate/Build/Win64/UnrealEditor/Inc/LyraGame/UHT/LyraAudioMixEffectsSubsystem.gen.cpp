@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Audio/LyraAudioMixEffectsSubsystem.h"
+#include "Audio/LyraAudioMixEffectsSubsystem.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

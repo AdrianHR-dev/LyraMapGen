@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Character/LyraCharacter.h"
+#include "Character/LyraCharacter.h"
 #include "Engine/ReplicatedState.h"
 #include "GenericTeamAgentInterface.h"
 

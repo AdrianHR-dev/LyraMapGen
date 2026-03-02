@@ -5,10 +5,10 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/Cosmetics/LyraPawnComponent_CharacterParts.h"
+#include "Cosmetics/LyraPawnComponent_CharacterParts.h"
+#include "Cosmetics/LyraCharacterPartTypes.h"
+#include "Cosmetics/LyraCosmeticAnimationTypes.h"
 #include "GameplayTagContainer.h"
-#include "LyraGame/Cosmetics/LyraCharacterPartTypes.h"
-#include "LyraGame/Cosmetics/LyraCosmeticAnimationTypes.h"
 #include "Net/Serialization/FastArraySerializerImplementation.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

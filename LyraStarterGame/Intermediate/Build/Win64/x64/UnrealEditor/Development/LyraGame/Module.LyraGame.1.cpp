@@ -29,5 +29,3 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Intermediate/Build/Win64/x64/UnrealEditor/Development/LyraGame/PerModuleInline.gen.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraAbilityCost_InventoryItem.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraAbilityCost_ItemTagStack.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraAbilityCost_PlayerTagStack.cpp"
-#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Source/LyraGame/AbilitySystem/Abilities/LyraGameplayAbility.cpp"

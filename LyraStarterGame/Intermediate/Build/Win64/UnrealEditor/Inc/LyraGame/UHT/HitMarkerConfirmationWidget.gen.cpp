@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/Weapons/HitMarkerConfirmationWidget.h"
+#include "UI/Weapons/HitMarkerConfirmationWidget.h"
 #include "GameplayTagContainer.h"
 #include "Styling/SlateBrush.h"
 

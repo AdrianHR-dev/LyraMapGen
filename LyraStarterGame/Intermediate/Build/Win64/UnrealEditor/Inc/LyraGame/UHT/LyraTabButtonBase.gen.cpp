@@ -5,8 +5,8 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/Common/LyraTabButtonBase.h"
-#include "LyraGame/UI/Common/LyraTabListWidgetBase.h"
+#include "UI/Common/LyraTabButtonBase.h"
+#include "UI/Common/LyraTabListWidgetBase.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

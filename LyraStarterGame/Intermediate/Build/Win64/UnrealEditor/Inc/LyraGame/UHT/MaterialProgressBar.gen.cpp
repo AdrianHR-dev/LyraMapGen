@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "LyraGame/UI/Basic/MaterialProgressBar.h"
+#include "UI/Basic/MaterialProgressBar.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

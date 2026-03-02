@@ -35,3 +35,10 @@ D:\build\++UE5\Sync\Samples\Games\Lyra\Build\Scripts\obj\Development\Lyra.Aut.14
 D:\build\++UE5\Sync\Samples\Games\Lyra\Build\Scripts\obj\Development\Lyra.Automation.dll
 D:\build\++UE5\Sync\Samples\Games\Lyra\Build\Scripts\obj\Development\refint\Lyra.Automation.dll
 D:\build\++UE5\Sync\Samples\Games\Lyra\Build\Scripts\obj\Development\Lyra.Automation.pdb
+C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Build\Scripts\obj\Development\Lyra.Automation.csproj.AssemblyReference.cache
+C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Build\Scripts\obj\Development\Lyra.Automation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Build\Scripts\obj\Development\Lyra.Automation.AssemblyInfoInputs.cache
+C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Build\Scripts\obj\Development\Lyra.Automation.AssemblyInfo.cs
+C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Build\Scripts\obj\Development\Lyra.Automation.csproj.CoreCompileInputs.cache
+C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Build\Scripts\obj\Development\Lyra.Automation.sourcelink.json
+C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Build\Scripts\obj\Development\Lyra.Automation.pdb

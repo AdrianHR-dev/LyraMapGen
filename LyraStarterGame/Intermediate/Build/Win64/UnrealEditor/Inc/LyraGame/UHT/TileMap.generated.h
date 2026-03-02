@@ -50,6 +50,7 @@ struct FTiles;
 	DECLARE_FUNCTION(execm_PathLength); \
 	DECLARE_FUNCTION(execm_RegenMaps); \
 	DECLARE_FUNCTION(execm_FitnessPass1); \
+	DECLARE_FUNCTION(execm_PathChange); \
 	DECLARE_FUNCTION(execm_WallCount); \
 	DECLARE_FUNCTION(execm_BuildingGen); \
 	DECLARE_FUNCTION(execm_ConvertMap); \
