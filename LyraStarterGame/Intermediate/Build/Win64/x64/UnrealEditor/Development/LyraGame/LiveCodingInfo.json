@@ -28,12 +28,12 @@
 			"LyraReplicationGraphSettings.gen.cpp.obj",
 			"LyraReplicationGraphTypes.gen.cpp.obj",
 			"LyraVerbMessage.gen.cpp.obj",
-			"TileMap.gen.cpp.obj",
-			"PerModuleInline.gen.cpp.obj",
-			"LyraAbilityCost_InventoryItem.cpp.obj",
-			"LyraAbilityCost_ItemTagStack.cpp.obj"
+			"TileMap.gen.cpp.obj"
 		],
 		"Module.LyraGame.2.cpp.obj": [
+			"PerModuleInline.gen.cpp.obj",
+			"LyraAbilityCost_InventoryItem.cpp.obj",
+			"LyraAbilityCost_ItemTagStack.cpp.obj",
 			"LyraAbilityCost_PlayerTagStack.cpp.obj",
 			"LyraGameplayAbility.cpp.obj",
 			"LyraGameplayAbility_Death.cpp.obj",

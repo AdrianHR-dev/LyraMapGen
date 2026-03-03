@@ -49,8 +49,9 @@ struct FTiles;
 #define FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h_111_RPC_WRAPPERS_NO_PURE_DECLS \
 	DECLARE_FUNCTION(execm_PathLength); \
 	DECLARE_FUNCTION(execm_RegenMaps); \
+	DECLARE_FUNCTION(execm_FitnessFunction); \
 	DECLARE_FUNCTION(execm_FitnessPass1); \
-	DECLARE_FUNCTION(execm_PathChange); \
+	DECLARE_FUNCTION(execm_RangeScan); \
 	DECLARE_FUNCTION(execm_WallCount); \
 	DECLARE_FUNCTION(execm_BuildingGen); \
 	DECLARE_FUNCTION(execm_ConvertMap); \

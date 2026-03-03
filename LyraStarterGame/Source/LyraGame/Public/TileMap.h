@@ -133,10 +133,11 @@ public:
 
 	UFUNCTION(BlueprintCallable) void m_BuildingGen(int i);
 	UFUNCTION(BlueprintCallable) int m_WallCount(int i);
-	UFUNCTION(BlueprintCallable) void m_PathChange(int i);
+	UFUNCTION(BlueprintCallable) int m_RangeScan(int type, int range, int pos);	//Find tiles of given type in given range
 
 
 	UFUNCTION(BlueprintCallable) void m_FitnessPass1();
+	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
 	UFUNCTION(BlueprintCallable) void m_RegenMaps();
 
 	//This pathfinding algorithm does not create paths, but instead finds a apth
