@@ -646,7 +646,7 @@ void ATileMap::m_FitnessFunction()
 	//Map must contain walls, cover and buildings
 	if (m_numWalls < (size / 10) * 3 || m_coverCount < 5 || m_buildingCount < 4)
 	{
-		fitness = 0;
+		fitness = -100;
 	}
 }
 
@@ -749,38 +749,38 @@ void ATileMap::m_RegenMaps()
 		//Tile mutations
 		if (tiles[i]->protect == false && rand < 10)
 		{
-			switch (tiles[i]->type)
-			{
+			//switch (tiles[i]->type)
+			//{
 
-			case(1):
-			{
-				if (m_WallCount(i, false) < 3)
-				{
-					tiles[i]->type = 4;
-					m_numWalls--;
-				}
+			//case(1):
+			//{
+			//	if (m_WallCount(i, false) < 3)
+			//	{
+			//		tiles[i]->type = 4;
+			//		m_numWalls--;
+			//	}
 
-			};	break;
+			//};	break;
 
-			case(4):
-			{
-				if (m_WallCount(i, false) >= 2)
-				{
-					tiles[i]->type = 1;
-					m_numWalls++;
-				}
+			//case(4):
+			//{
+			//	if (m_WallCount(i, false) >= 2)
+			//	{
+			//		tiles[i]->type = 1;
+			//		m_numWalls++;
+			//	}
 
 
-			};	break;
+			//};	break;
 
-			case(5):
-			{
-				if (m_WallCount(i, false) < 4)
-				{
-					tiles[i]->type = 4;
-					m_numWalls--;
-				}
-			};	break;
+			//case(5):
+			//{
+			//	if (m_WallCount(i, false) < 4)
+			//	{
+			//		tiles[i]->type = 4;
+			//		m_numWalls--;
+			//	}
+			//};	break;
 
 			/*case(6):
 			{
@@ -801,7 +801,7 @@ void ATileMap::m_RegenMaps()
 
 			};	break;*/
 
-			}
+			//}
 		}
 	}
 
