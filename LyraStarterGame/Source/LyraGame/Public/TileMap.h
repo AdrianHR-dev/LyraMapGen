@@ -132,11 +132,10 @@ public:
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
 
 	UFUNCTION(BlueprintCallable) void m_BuildingGen(int i);
-	UFUNCTION(BlueprintCallable) int m_WallCount(int i);
+	UFUNCTION(BlueprintCallable) int m_WallCount(int i, bool diagonal);
 	UFUNCTION(BlueprintCallable) int m_RangeScan(int type, int range, int pos);	//Find tiles of given type in given range
 
 
-	UFUNCTION(BlueprintCallable) void m_FitnessPass1();
 	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
 	UFUNCTION(BlueprintCallable) void m_RegenMaps();
 

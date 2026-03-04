@@ -20,8 +20,8 @@ public:
 	ALevelGeneratorCPP();
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_offset;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 1000;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_selectedID = 0;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 100;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_genCount = 0;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool m_genComplete = false;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) TObjectPtr<ATileMap> m_finalMap;

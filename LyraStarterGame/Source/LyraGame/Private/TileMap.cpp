@@ -35,11 +35,10 @@ void ATileMap::InitialiseMap()
 	size = length * length;
 
 	//Set spawns
-	int rand = UKismetMathLibrary::RandomIntegerInRange(length + 1, length * 2 - 2);
 
-	spawn1 = rand;
+	spawn1 = length + 1;
 
-	spawn2 = (size - (length*2)) + ((length - 1) - (rand % length) );
+	spawn2 = size - length - 2;
 
 	//HORIZONTAL EDGES
 
@@ -300,19 +299,19 @@ void ATileMap::m_GenMaps()
 	int quad3 = 0;
 	int quad4 = 0;
 	
-	quad1 = UKismetMathLibrary::RandomIntegerInRange(41, 178);
-	quad2 = UKismetMathLibrary::RandomIntegerInRange(41, 178);
+	quad1 = UKismetMathLibrary::RandomIntegerInRange(21, 158);
+	quad2 = UKismetMathLibrary::RandomIntegerInRange(21, 158);
 	quad3 = UKismetMathLibrary::RandomIntegerInRange(221, 358);
 	quad4 = UKismetMathLibrary::RandomIntegerInRange(221, 358);
 
 	while (quad1 % length >= 10 || quad1 % length == 0)
 	{
-		quad1 = UKismetMathLibrary::RandomIntegerInRange((length+1), (size/2) - length - 2);
+		quad1 = UKismetMathLibrary::RandomIntegerInRange((length+1), (size/2) - (length*2) - 2);
 	}
 
 	while (quad2 % length < 10 || quad2 % length == length-1)
 	{
-		quad2 = UKismetMathLibrary::RandomIntegerInRange((length + 1), (size / 2) - length - 2);
+		quad2 = UKismetMathLibrary::RandomIntegerInRange((length + 1), (size / 2) - (length * 2) - 2);
 	}
 
 	while (quad3 % length >= 10 || quad3 % length == 0)
@@ -386,10 +385,10 @@ void ATileMap::m_GenMaps()
 	int rand = 0;
 	prev = 0;
 
+	//Randomly generate buildings
 	for (int i = 0; i < size; i++)
 	{
 
-		//Only on tiles that are not outer walls
 		if((tiles[i]->type == 4))
 		{ 
 
@@ -411,11 +410,6 @@ void ATileMap::m_GenMaps()
 				m_buildingCount++;
 
 			}
-
-			
-
-
-
 		}
 
 	}
@@ -427,25 +421,21 @@ void ATileMap::m_GenMaps()
 	m_Dijsktra(bomb2, quad2);
 
 	//Links to middle zone
-	if (spawn1 % length < length / 2)
-	{
-		m_Dijsktra(quad1, (size / 2 + length / 2));
-	}
+	
+	m_Dijsktra(quad1, (size / 2 + length / 2));
+	
 
-	else
-	{
-		m_Dijsktra(quad2, (size / 2 + length / 2));
-	}
 
-	if (spawn2 % length < length / 2)
-	{
-		m_Dijsktra(quad3, (size / 2 + length / 2));
-	}
+	//m_Dijsktra(quad2, (size / 2 + length / 2));
+	
 
-	else
-	{
-		m_Dijsktra(quad4, (size / 2 + length / 2));
-	}
+
+	//m_Dijsktra(quad3, (size / 2 + length / 2));
+	
+
+
+	m_Dijsktra(quad4, (size / 2 + length / 2));
+	
 
 	m_Dijsktra(spawn1, quad1);
 	m_Dijsktra(spawn2, quad4);
@@ -457,13 +447,13 @@ void ATileMap::m_GenMaps()
 	m_Dijsktra(spawn2, quad2);
 	m_Dijsktra(spawn1, quad4);
 
-
+	//Randomly placing cover points
 	for (int i = 0; i < size; i++)
 	{
 
 		rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
 
-		if (rand <= 10 && (tiles[i]->type == 0 || tiles[i]->type == 4) && m_WallCount(i) == 0)
+		if (rand <= 10 && (tiles[i]->type == 0 || tiles[i]->type == 4) && m_WallCount(i, false) == 0)
 		{
 			//ensure tiles not placed against eachother
 			if (tiles[i + 1]->type < 6 && tiles[i - 1]->type < 6 && tiles[i + length]->type < 6 && tiles[i - length]->type < 6 && tiles[i + length + 1]->type < 6 && tiles[i + length - 1]->type < 6 && tiles[i - length + 1]->type < 6 && tiles[i - length - 1]->type < 6)
@@ -473,27 +463,17 @@ void ATileMap::m_GenMaps()
 
 				if ((tiles[i + length]->type == 4 || tiles[i + length]->type == 0) || (tiles[i - length]->type == 4 || tiles[i - length]->type == 0))
 				{
-					if (tiles[i]->type == 4)
-					{
-						tiles[i]->type = 6;
+					//Large cover only spawns in open spaces
+					if (m_WallCount(i, true) <= 1 && tiles[i]->type == 4)
+					{					
+						tiles[i]->type = 7;
 						m_coverCount++;
 					}
 
 					else
 					{
-						bool large = UKismetMathLibrary::RandomBool();
-
-						if (large)
-						{
-							tiles[i]->type = 7;
-							m_coverCount++;
-						}
-
-						else
-						{
-							tiles[i]->type = 6;
-							m_coverCount++;
-						}
+						tiles[i]->type = 6;
+						m_coverCount++;
 					}
 				}
 
@@ -503,22 +483,22 @@ void ATileMap::m_GenMaps()
 
 	}
 
-	for (int i = 0; i < size; i++)
-	{
-		//remove oddities; dead ends, singular walls, singular floors
-		if ((tiles[i]->type == 4) && m_WallCount(i) >= 3)
-		{
-			tiles[i]->type = 5;
+	//for (int i = 0; i < size; i++)
+	//{
+	//	//remove oddities; dead ends, singular walls, singular floors
+	//	if ((tiles[i]->type == 4) && m_WallCount(i, false) >= 3)
+	//	{
+	//		tiles[i]->type = 5;
 
-		}
+	//	}
 
-		else if ((tiles[i]->type == 1 || tiles[i]->type == 5) && m_WallCount(i) == 0 && tiles[i]->protect == false)
-		{
-			tiles[i]->type = 4;
-		}
+	//	else if ((tiles[i]->type == 1 || tiles[i]->type == 5) && m_WallCount(i, false) == 0 && tiles[i]->protect == false)
+	//	{
+	//		tiles[i]->type = 4;
+	//	}
 
 
-	}
+	//}
 
 	tiles[bomb1]->protect = true;
 	tiles[bomb2]->protect = true;
@@ -526,7 +506,7 @@ void ATileMap::m_GenMaps()
 	tiles[spawn2]->protect = true;
 }
 
-void ATileMap::m_FitnessPass1()
+void ATileMap::m_FitnessFunction()
 {
 	fitness = 0;
 
@@ -596,26 +576,52 @@ void ATileMap::m_FitnessPass1()
 		fitness--;
 	}
 
-	//Check bombs are not in direct line of a spawn
-
-	if (spawn1 % 20 == bomb1 % 20 || spawn1 % 20 == (bomb1 % 20) - 1 || spawn1 % 20 == (bomb1 % 20) + 1)
+	//Ensure not too many walls around bombs
+	if (m_WallCount(bomb1, false) < 3)
 	{
-		fitness = fitness - 10;
+		fitness++;
 	}
 
-	if (spawn2 % 20 == bomb2 % 20 || spawn2 % 20 == (bomb2 % 20) - 1 || spawn2 % 20 == (bomb2 % 20) + 1)
+	else
 	{
-		fitness = fitness - 10;
+		fitness--;
+	}
+
+	if (m_WallCount(bomb2, false) < 3)
+	{
+		fitness++;
+	}
+
+	else
+	{
+		fitness--;
+	}
+
+	//Check spawns are open enough
+
+	if (m_WallCount(spawn1, true) <= 5)
+	{
+		fitness = fitness + 2;
+	}
+
+	else
+	{
+		fitness = fitness - 2;
+	}
+
+	if (m_WallCount(spawn2, true) <= 5)
+	{
+		fitness = fitness + 2;
+	}
+
+	else
+	{
+		fitness = fitness - 2;
 	}
 
 	//Check building count
 
-	if (m_buildingCount < 4)
-	{
-		fitness = fitness - 5;
-	}
-
-	else if (m_buildingCount > 8)
+	if (m_buildingCount > 10)
 	{
 		fitness = fitness - 2;
 	}
@@ -625,116 +631,22 @@ void ATileMap::m_FitnessPass1()
 		fitness = fitness + 2;
 	}
 
-	//Num cover points
+	int count = 0;
 
-	if (m_coverCount < 5 || m_coverCount > 8)
+	for (int i = 0; i < size; i++)
 	{
-		fitness--;
+		if (tiles[i]->type == 1 || tiles[i]->type == 5)
+		{
+			count++;
+		}
 	}
 
-	else
+	m_numWalls = count;
+
+	//Map must contain walls, cover and buildings
+	if (m_numWalls < (size / 10) * 3 || m_coverCount < 5 || m_buildingCount < 4)
 	{
-		fitness++;
-	}
-
-	//Check for cover around bombs.
-	if (m_RangeScan(6, 2, bomb1) >= 1 || m_RangeScan(7, 2, bomb1))
-	{
-		fitness = fitness + 2;
-	}
-
-	else
-	{
-		fitness = fitness - 2;
-	}
-
-	if (m_RangeScan(6, 2, bomb2) >= 1 || m_RangeScan(7, 2, bomb2))
-	{
-		fitness = fitness + 2;
-	}
-
-	else
-	{
-		fitness = fitness - 2;
-	}
-
-	if (m_WallCount(bomb1) > 0 && m_WallCount(bomb1) < 3)
-	{
-		fitness++;
-	}
-
-	else
-	{
-		fitness--;
-	}
-
-	if (m_WallCount(bomb2) > 0 && m_WallCount(bomb2) < 3)
-	{
-		fitness++;
-	}
-
-	else
-	{
-		fitness--;
-	}
-}
-
-void ATileMap::m_FitnessFunction()
-{
-
-	fitness = 0;
-
-	//Num cover points
-
-	if (m_coverCount < 5 || m_coverCount > 8)
-	{
-		fitness--;
-	}
-
-	else
-	{
-		fitness++;
-	}
-
-	//Check for cover around bombs.
-	if (m_RangeScan(6, 2, bomb1) >= 1 || m_RangeScan(7, 2, bomb1))
-	{
-		fitness = fitness + 2;
-	}
-
-	else
-	{
-		fitness = fitness - 2;
-	}
-
-	if (m_RangeScan(6, 2, bomb2) >= 1 || m_RangeScan(7, 2, bomb2))
-	{
-		fitness = fitness + 2;
-	}
-
-	else
-	{
-		fitness = fitness - 2;
-	}
-
-	if (m_WallCount(bomb1) > 0 && m_WallCount(bomb1) < 3)
-	{
-		fitness++;
-	}
-
-	else
-	{
-		fitness--;
-	}
-
-	if (m_WallCount(bomb2) > 0 && m_WallCount(bomb2) < 3)
-	{
-		fitness++;
-	}
-
-	else
-	{
-		fitness--;
+		fitness = 0;
 	}
 }
 
@@ -825,11 +737,11 @@ void ATileMap::m_RegenMaps()
 	for (int i = 0; i < size; i++)
 	{
 
-		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
 
 		while (prev == rand)
 		{
-			rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+			rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
 		}
 
 		prev = rand;
@@ -842,17 +754,20 @@ void ATileMap::m_RegenMaps()
 
 			case(1):
 			{
-				if (m_WallCount(i) < 4)
+				if (m_WallCount(i, false) < 3)
 				{
 					tiles[i]->type = 4;
+					m_numWalls--;
 				}
+
 			};	break;
 
 			case(4):
 			{
-				if (m_WallCount(i) >= 2)
+				if (m_WallCount(i, false) >= 2)
 				{
 					tiles[i]->type = 1;
+					m_numWalls++;
 				}
 
 
@@ -860,9 +775,10 @@ void ATileMap::m_RegenMaps()
 
 			case(5):
 			{
-				if (m_WallCount(i) < 4)
+				if (m_WallCount(i, false) < 4)
 				{
-					tiles[i]->type = 1;
+					tiles[i]->type = 4;
+					m_numWalls--;
 				}
 			};	break;
 
@@ -892,15 +808,17 @@ void ATileMap::m_RegenMaps()
 	for (int i = 0; i < size; i++)
 	{
 		//remove oddities; dead ends, singular walls, singular floors
-		if ((tiles[i]->type == 4) && m_WallCount(i) >= 3)
+		if ((tiles[i]->type == 4) && m_WallCount(i, false) >= 3)
 		{
 			tiles[i]->type = 5;
+			m_numWalls++;
 
 		}
 
-		else if ((tiles[i]->type == 1 || tiles[i]->type == 5) && m_WallCount(i) == 0 && tiles[i]->protect == false)
+		else if ((tiles[i]->type == 1 || tiles[i]->type == 5) && m_WallCount(i, false) == 0 && tiles[i]->protect == false)
 		{
 			tiles[i]->type = 4;
+			m_numWalls--;
 		}
 
 
@@ -982,7 +900,7 @@ int ATileMap::m_ConvertMap(int tileNum)
 	
 }
 
-int ATileMap::m_WallCount(int i)
+int ATileMap::m_WallCount(int i, bool diagonal)
 {
 	int walls = 0;
 
@@ -1019,6 +937,40 @@ int ATileMap::m_WallCount(int i)
 		}
 	}
 
+	if (diagonal)
+	{
+		if ((i + 1 + length) < size && (i + 1 + length) % length != 0)
+		{
+			if (tiles[i + 1 + length]->type == 1 || tiles[i + 1 + length]->type == 5)
+			{
+				walls++;
+			}
+		}
+
+		if ((i - 1 + length) >= 0 && (i - 1 + length) % length != length - 1)
+		{
+			if (tiles[i - 1 + length]->type == 1 || tiles[i - 1 + length]->type == 5)
+			{
+				walls++;
+			}
+		}
+
+		if (i + length + 1 < size)
+		{
+			if (tiles[i + length + 1]->type == 1 || tiles[i + length + 1]->type == 5)
+			{
+				walls++;
+			}
+		}
+
+		if (i - length + 1 > 0)
+		{
+			if (tiles[i - length + 1]->type == 1 || tiles[i - length + 1]->type == 5)
+			{
+				walls++;
+			}
+		}
+	}
 
 	return walls;
 }

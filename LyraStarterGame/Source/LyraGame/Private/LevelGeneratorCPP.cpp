@@ -37,7 +37,7 @@ void ALevelGeneratorCPP::m_GenMap()
 		m_maps.Push(GetWorld()->SpawnActor<ATileMap>());
 		//Procure a tile map
 		m_maps[i]->m_GenMaps();
-		m_maps[i]->m_FitnessPass1();
+		m_maps[i]->m_FitnessFunction();
 	}
 
 	m_CompareMaps();
@@ -55,7 +55,6 @@ void ALevelGeneratorCPP::m_CompareMaps()
 		if (m_maps[i]->fitness > m_finalMap->fitness)
 		{
 			m_finalMap = m_maps[i];
-			m_selectedID = i;
 		}
 	}
 
@@ -88,6 +87,14 @@ void ALevelGeneratorCPP::m_CompareMaps()
 		{
 			m_maps[j] = m_finalMap;
 		}
+	}
+
+	m_genCount++;
+
+	if (m_finalMap->fitness <= 0 && m_genCount < 10)
+	{
+		m_maps.Empty();
+		m_GenMap();
 	}
 }
 
