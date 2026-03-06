@@ -134,6 +134,8 @@ public:
 	UFUNCTION(BlueprintCallable) void m_BuildingGen(int i);
 	UFUNCTION(BlueprintCallable) int m_WallCount(int i, bool diagonal);
 	UFUNCTION(BlueprintCallable) int m_RangeScan(int type, int range, int pos);	//Find tiles of given type in given range
+	UFUNCTION(BlueprintCallable) int m_SightlineCheck(int currTile, bool vert);
+	UFUNCTION(BlueprintCallable) void m_SightlineChange(int currTile, bool vert, int change);
 
 
 	UFUNCTION(BlueprintCallable) void m_FitnessFunction();

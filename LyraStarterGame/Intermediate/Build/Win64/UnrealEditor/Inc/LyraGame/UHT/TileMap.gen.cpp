@@ -341,13 +341,7 @@ struct Z_Construct_UFunction_ATileMap_m_FitnessFunction_Statics
 {
 #if WITH_METADATA
 	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
-#if !UE_BUILD_SHIPPING
-		{ "Comment", "//Find tiles of given type in given range\n" },
-#endif
 		{ "ModuleRelativePath", "Public/TileMap.h" },
-#if !UE_BUILD_SHIPPING
-		{ "ToolTip", "Find tiles of given type in given range" },
-#endif
 	};
 #endif // WITH_METADATA
 	static const UECodeGen_Private::FFunctionParams FuncParams;
@@ -542,6 +536,125 @@ DEFINE_FUNCTION(ATileMap::execm_RegenMaps)
 }
 // ********** End Class ATileMap Function m_RegenMaps **********************************************
 
+// ********** Begin Class ATileMap Function m_SightlineChange **************************************
+struct Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics
+{
+	struct TileMap_eventm_SightlineChange_Parms
+	{
+		int32 currTile;
+		bool vert;
+		int32 change;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/TileMap.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FIntPropertyParams NewProp_currTile;
+	static void NewProp_vert_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_vert;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_change;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::NewProp_currTile = { "currTile", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_SightlineChange_Parms, currTile), METADATA_PARAMS(0, nullptr) };
+void Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::NewProp_vert_SetBit(void* Obj)
+{
+	((TileMap_eventm_SightlineChange_Parms*)Obj)->vert = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::NewProp_vert = { "vert", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TileMap_eventm_SightlineChange_Parms), &Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::NewProp_vert_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::NewProp_change = { "change", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_SightlineChange_Parms, change), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::NewProp_currTile,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::NewProp_vert,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::NewProp_change,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ATileMap, nullptr, "m_SightlineChange", Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::PropPointers), sizeof(Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::TileMap_eventm_SightlineChange_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::Function_MetaDataParams), Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::TileMap_eventm_SightlineChange_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_ATileMap_m_SightlineChange()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ATileMap_m_SightlineChange_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(ATileMap::execm_SightlineChange)
+{
+	P_GET_PROPERTY(FIntProperty,Z_Param_currTile);
+	P_GET_UBOOL(Z_Param_vert);
+	P_GET_PROPERTY(FIntProperty,Z_Param_change);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->m_SightlineChange(Z_Param_currTile,Z_Param_vert,Z_Param_change);
+	P_NATIVE_END;
+}
+// ********** End Class ATileMap Function m_SightlineChange ****************************************
+
+// ********** Begin Class ATileMap Function m_SightlineCheck ***************************************
+struct Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics
+{
+	struct TileMap_eventm_SightlineCheck_Parms
+	{
+		int32 currTile;
+		bool vert;
+		int32 ReturnValue;
+	};
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+#if !UE_BUILD_SHIPPING
+		{ "Comment", "//Find tiles of given type in given range\n" },
+#endif
+		{ "ModuleRelativePath", "Public/TileMap.h" },
+#if !UE_BUILD_SHIPPING
+		{ "ToolTip", "Find tiles of given type in given range" },
+#endif
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FIntPropertyParams NewProp_currTile;
+	static void NewProp_vert_SetBit(void* Obj);
+	static const UECodeGen_Private::FBoolPropertyParams NewProp_vert;
+	static const UECodeGen_Private::FIntPropertyParams NewProp_ReturnValue;
+	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::NewProp_currTile = { "currTile", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_SightlineCheck_Parms, currTile), METADATA_PARAMS(0, nullptr) };
+void Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::NewProp_vert_SetBit(void* Obj)
+{
+	((TileMap_eventm_SightlineCheck_Parms*)Obj)->vert = 1;
+}
+const UECodeGen_Private::FBoolPropertyParams Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::NewProp_vert = { "vert", nullptr, (EPropertyFlags)0x0010000000000080, UECodeGen_Private::EPropertyGenFlags::Bool | UECodeGen_Private::EPropertyGenFlags::NativeBool, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, sizeof(bool), sizeof(TileMap_eventm_SightlineCheck_Parms), &Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::NewProp_vert_SetBit, METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FIntPropertyParams Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::NewProp_ReturnValue = { "ReturnValue", nullptr, (EPropertyFlags)0x0010000000000580, UECodeGen_Private::EPropertyGenFlags::Int, RF_Public|RF_Transient|RF_MarkAsNative, nullptr, nullptr, 1, STRUCT_OFFSET(TileMap_eventm_SightlineCheck_Parms, ReturnValue), METADATA_PARAMS(0, nullptr) };
+const UECodeGen_Private::FPropertyParamsBase* const Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::PropPointers[] = {
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::NewProp_currTile,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::NewProp_vert,
+	(const UECodeGen_Private::FPropertyParamsBase*)&Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::NewProp_ReturnValue,
+};
+static_assert(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::PropPointers) < 2048);
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ATileMap, nullptr, "m_SightlineCheck", Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::PropPointers, UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::PropPointers), sizeof(Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::TileMap_eventm_SightlineCheck_Parms), RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::Function_MetaDataParams), Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::Function_MetaDataParams)},  };
+static_assert(sizeof(Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::TileMap_eventm_SightlineCheck_Parms) < MAX_uint16);
+UFunction* Z_Construct_UFunction_ATileMap_m_SightlineCheck()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ATileMap_m_SightlineCheck_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(ATileMap::execm_SightlineCheck)
+{
+	P_GET_PROPERTY(FIntProperty,Z_Param_currTile);
+	P_GET_UBOOL(Z_Param_vert);
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	*(int32*)Z_Param__Result=P_THIS->m_SightlineCheck(Z_Param_currTile,Z_Param_vert);
+	P_NATIVE_END;
+}
+// ********** End Class ATileMap Function m_SightlineCheck *****************************************
+
 // ********** Begin Class ATileMap Function m_WallCount ********************************************
 struct Z_Construct_UFunction_ATileMap_m_WallCount_Statics
 {
@@ -610,6 +723,8 @@ void ATileMap::StaticRegisterNativesATileMap()
 		{ "m_PathLength", &ATileMap::execm_PathLength },
 		{ "m_RangeScan", &ATileMap::execm_RangeScan },
 		{ "m_RegenMaps", &ATileMap::execm_RegenMaps },
+		{ "m_SightlineChange", &ATileMap::execm_SightlineChange },
+		{ "m_SightlineCheck", &ATileMap::execm_SightlineCheck },
 		{ "m_WallCount", &ATileMap::execm_WallCount },
 	};
 	FNativeFunctionRegistrar::RegisterFunctions(Class, Funcs, UE_ARRAY_COUNT(Funcs));
@@ -716,11 +831,13 @@ struct Z_Construct_UClass_ATileMap_Statics
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
 		{ &Z_Construct_UFunction_ATileMap_m_BuildingGen, "m_BuildingGen" }, // 2775685400
 		{ &Z_Construct_UFunction_ATileMap_m_ConvertMap, "m_ConvertMap" }, // 2101536748
-		{ &Z_Construct_UFunction_ATileMap_m_FitnessFunction, "m_FitnessFunction" }, // 668898820
+		{ &Z_Construct_UFunction_ATileMap_m_FitnessFunction, "m_FitnessFunction" }, // 172594384
 		{ &Z_Construct_UFunction_ATileMap_m_GenMaps, "m_GenMaps" }, // 1047804100
 		{ &Z_Construct_UFunction_ATileMap_m_PathLength, "m_PathLength" }, // 3214853599
 		{ &Z_Construct_UFunction_ATileMap_m_RangeScan, "m_RangeScan" }, // 997670786
 		{ &Z_Construct_UFunction_ATileMap_m_RegenMaps, "m_RegenMaps" }, // 3419872229
+		{ &Z_Construct_UFunction_ATileMap_m_SightlineChange, "m_SightlineChange" }, // 1485907941
+		{ &Z_Construct_UFunction_ATileMap_m_SightlineCheck, "m_SightlineCheck" }, // 1957080766
 		{ &Z_Construct_UFunction_ATileMap_m_WallCount, "m_WallCount" }, // 1883282845
 	};
 	static_assert(UE_ARRAY_COUNT(FuncInfo) < 2048);
@@ -793,10 +910,10 @@ struct Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraS
 		{ FTiles::StaticStruct, Z_Construct_UScriptStruct_FTiles_Statics::NewStructOps, TEXT("Tiles"), &Z_Registration_Info_UScriptStruct_FTiles, CONSTRUCT_RELOAD_VERSION_INFO(FStructReloadVersionInfo, sizeof(FTiles), 1783300122U) },
 	};
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_ATileMap, ATileMap::StaticClass, TEXT("ATileMap"), &Z_Registration_Info_UClass_ATileMap, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ATileMap), 4139674087U) },
+		{ Z_Construct_UClass_ATileMap, ATileMap::StaticClass, TEXT("ATileMap"), &Z_Registration_Info_UClass_ATileMap, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ATileMap), 1993239328U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_919343492(TEXT("/Script/LyraGame"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_3681123681(TEXT("/Script/LyraGame"),
 	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_Statics::ClassInfo),
 	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_Statics::ScriptStructInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_TileMap_h__Script_LyraGame_Statics::ScriptStructInfo),
 	nullptr, 0);

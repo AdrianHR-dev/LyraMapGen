@@ -1,0 +1,25 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\source\\lyraeditor\\validation\\editorvalidator_load.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\x64\\lyraeditor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\lyraeditor\\definitions.lyraeditor.h",
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\source\\lyraeditor\\validation\\editorvalidator_load.h",
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\source\\lyraeditor\\validation\\editorvalidator.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\plugins\\editor\\datavalidation\\source\\datavalidation\\public\\editorvalidatorbase.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\plugins\\editor\\datavalidation\\intermediate\\build\\win64\\unrealeditor\\inc\\datavalidation\\uht\\editorvalidatorbase.generated.h",
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyraeditor\\uht\\editorvalidator.generated.h",
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyraeditor\\uht\\editorvalidator_load.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\public\\assetcompilingmanager.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\assetcompilingmanager.generated.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\editor\\unrealed\\public\\kismet2\\blueprinteditorutils.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\editor\\classviewer\\public\\classviewermodule.h",
+            "c:\\program files\\epic games\\ue_5.6\\engine\\source\\editor\\unrealed\\public\\kismet2\\kismeteditorutilities.h",
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\intermediate\\build\\win64\\unrealeditor\\inc\\lyraeditor\\uht\\editorvalidator_load.gen.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
