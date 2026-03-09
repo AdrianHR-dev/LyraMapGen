@@ -401,7 +401,7 @@ void ATileMap::m_GenMaps()
 
 			prev = rand;
 
-			if (rand <= 15 && m_numWalls < (size/10) * 5)
+			if (rand <= 15 && m_numWalls < (size/10) * 6)
 			{
 				tiles[i]->type = 5;
 				m_numWalls++;
@@ -459,12 +459,12 @@ void ATileMap::m_GenMaps()
 			if (tiles[i + 1]->type < 6 && tiles[i - 1]->type < 6 && tiles[i + length]->type < 6 && tiles[i - length]->type < 6 && tiles[i + length + 1]->type < 6 && tiles[i + length - 1]->type < 6 && tiles[i - length + 1]->type < 6 && tiles[i - length - 1]->type < 6)
 			{
 
-				//ensure tile not placed against wall
+				//ensure tile not placed against too many walls wall
 
-				if ((tiles[i + length]->type == 4 || tiles[i + length]->type == 0) || (tiles[i - length]->type == 4 || tiles[i - length]->type == 0))
+				if (m_RangeScan(4,1, i) >= 6)
 				{
 					//Large cover only spawns in open spaces
-					if (m_WallCount(i, true) <= 1 && tiles[i]->type == 4)
+					if (m_WallCount(i, true) == 0 && tiles[i]->type == 4)
 					{					
 						tiles[i]->type = 7;
 						m_coverCount++;
@@ -645,11 +645,11 @@ void ATileMap::m_FitnessFunction()
 
 	else
 	{
-		fitness++;
+		fitness = fitness+5;
 	}
 
 	//Map must contain walls, cover and buildings
-	if (m_numWalls < (size / 10) * 3 || m_coverCount < 5 || m_buildingCount < 4)
+	if (m_numWalls < (size / 10) * 4 || m_buildingCount < 5)
 	{
 		fitness = -100;
 	}
@@ -837,54 +837,99 @@ void ATileMap::m_RegenMaps()
 {
 	int prev = 0;
 
-	//Possible update for each tile
-	for (int i = 0; i < size; i++)
+	//Split map into quads and perform regen as necessary
+	int floors = 0;
+	int obstacles = 0;
+	int quad = 1;
+	int xPos = 0;
+	int yPos = 0;
+	int rand = 0;
+
+	for (int j = 0; j < 4; j++)
 	{
 
-		int rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
-
-		while (prev == rand)
+		for (int i = 0; i < size / 4; i++)
 		{
-			rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
+
+			if (j != 0 && j % length == 0 || j%length == 10)
+			{
+				yPos++;
+
+				if(quad%2 == 0)
+				{ 
+					xPos = 10;
+				}
+
+				else
+				{
+					xPos = 0;
+				}
+			}
+
+			//Open space tile
+			if (tiles[xPos + (yPos*length)]->type == 0 || tiles[xPos + (yPos * length)]->type == 4 || tiles[xPos + (yPos * length)]->type == 3 || tiles[xPos + (yPos * length)]->type == 2)
+			{
+				floors++;
+			}
+
+			//Blocking tile
+			else
+			{
+				obstacles++;
+			}
+
+			xPos++;
 		}
 
-		prev = rand;
-		
-		//Tile mutations
-		if (tiles[i]->protect == false && rand <= 100)
+		if (obstacles > floors)
 		{
-			switch (tiles[i]->type)
+			for (int i = 0; i < size / 4; i++)
 			{
 
-			case(4):
-			{
-				if (i > (length*2) && i < size - (length*2) - 1 && i % length > 1 && i % length < length-2)
+				if (i != 0 && i % length == 0 || i%length == 10)
 				{
-					if (m_RangeScan(1, 2, i))
+					yPos++;
+
+					if (quad % 2 == 0)
 					{
-						tiles[i]->type = 5;
-						m_numWalls++;
-						m_BuildingGen(i);
+						xPos = 10;
+					}
+
+					else
+					{
+						xPos = 0;
 					}
 				}
-				
-				
-			};	break;
 
-			case(5):
-			{
-				if (m_WallCount(i, false) < 4)
+				if (tiles[xPos+(yPos*length)]->type == 5)
 				{
-					tiles[i]->type = 4;
-					m_numWalls--;
+					rand = UKismetMathLibrary::RandomIntegerInRange(1, 5);
+
+					if (rand == 1)	
+					{
+						tiles[xPos + (yPos * length)]->type = 4;
+					}
 				}
-			};	break;
+
+				xPos++;
+			}
+		}
+
+		else
+		{
+
+			if (m_numWalls < (size / 10) * 6)
+			{
+				tiles[xPos+(yPos*length)]->type = 5;
+
+				m_BuildingGen(xPos+(yPos*length));
+				m_buildingCount++;
 
 			}
 		}
 	}
 
-	int rand = 0;
+
 	int len = 0;
 
 	for (int i = 1; i < length-1; i++)
@@ -932,7 +977,7 @@ void ATileMap::m_BuildingGen(int i)
 	//MAX BUILDING DIMENSIONS ARE: 
 	//LENGTH/5
 
-	if ((m_numWalls < (size / 10) * 5))
+	if ((m_numWalls < (size / 10) * 6))
 	{
 
 		//HORIZONTAL BUILDING EXPANSION
@@ -943,7 +988,7 @@ void ATileMap::m_BuildingGen(int i)
 
 			if (rand < 800 || depth < 2)
 			{
-				if ((m_numWalls < (size / 10) * 5) && (i + j) % length < length - 1 && tiles[i + j]->type == 4)
+				if ((m_numWalls < (size / 10) * 6) && (i + j) % length < length - 1 && tiles[i + j]->type == 4)
 				{
 					tiles[i + j]->type = 5;
 					m_numWalls++;
@@ -962,7 +1007,7 @@ void ATileMap::m_BuildingGen(int i)
 
 		//VERTICAL BUILDING EXPANSION
 
-		for (int j = 0; j < length/5; j++)
+		for (int j = 0; j < length/6; j++)
 		{
 			
 				for (int k = 0; k < depth; k++)
@@ -971,7 +1016,7 @@ void ATileMap::m_BuildingGen(int i)
 
 					if (rand <= 800)
 					{
-						if ((m_numWalls < (size / 10) * 5) && ((i + k) + ((length) * (j + 1))) < size - length - 1 && tiles[(i + k) + ((length) * (j + 1))]->type == 4)
+						if ((m_numWalls < (size / 10) * 6) && ((i + k) + ((length) * (j + 1))) < size - length - 1 && tiles[(i + k) + ((length) * (j + 1))]->type == 4)
 						{
 							tiles[(i + k) + ((length) * (j + 1))]->type = 5;
 							m_numWalls++;

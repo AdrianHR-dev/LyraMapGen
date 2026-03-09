@@ -20,7 +20,7 @@ public:
 	ALevelGeneratorCPP();
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_offset;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 100;
+	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_population = 10;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_genCount = 0;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) bool m_genComplete = false;
 
