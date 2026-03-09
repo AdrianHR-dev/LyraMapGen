@@ -64,7 +64,7 @@ void ALevelGeneratorCPP::m_CompareMaps()
 	}
 
 	//How many times to regen maps?
-	for (int i = 0; i < 3; i++)
+	for (int i = 0; i < 5; i++)
 	{
 		//Regen maps
 		for (int j = 0; j < m_population; j++)

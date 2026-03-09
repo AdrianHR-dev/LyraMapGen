@@ -513,13 +513,7 @@ void ATileMap::m_FitnessFunction()
 	//Find distances fro mcertain key points and apply fitness appropriately
 	FPathInformation bombPath = m_PathLength(bomb1, bomb2);
 
-	FPathInformation s1b1 = m_PathLength(spawn1, bomb1);
-	FPathInformation s1b2 = m_PathLength(spawn1, bomb2);
 
-	FPathInformation s2b1 = m_PathLength(spawn2, bomb1);
-	FPathInformation s2b2 = m_PathLength(spawn2, bomb2);
-
-	FPathInformation s2s = m_PathLength(spawn1, spawn2);
 
 	//OBJECTIVE DISTANCE
 	//BOMB TO BOMB
@@ -531,49 +525,6 @@ void ATileMap::m_FitnessFunction()
 	else
 	{
 		fitness = fitness - 2;	//Larger decrease for bombs being too close
-	}
-
-	//BOMB TO SPAWNS
-	//Spawn 1 should be slightly closer to bombs; if distance is equal for one bomb not major issue
-	if (s1b1.length < s2b1.length)
-	{
-		fitness++;
-	}
-
-	else if (s1b1.length > s2b1.length)
-	{
-		fitness--;
-	}
-
-	if (s1b2.length < s2b2.length)
-	{
-		fitness++;
-	}
-
-	else if (s1b2.length > s2b2.length)
-	{
-		fitness--;
-	}
-
-	//3/4 length of map
-	if (s1b1.length >= (length / 2))
-	{
-		fitness++;
-	}
-
-	else
-	{
-		fitness--;
-	}
-
-	if (s1b2.length >= (length / 2))
-	{
-		fitness++;
-	}
-
-	else
-	{
-		fitness--;
 	}
 
 	//Check spawns are open enough
@@ -727,7 +678,6 @@ int ATileMap::m_SightlineCheck(int currTile, bool vert)
 	while (i < size-length-1 && block == false)
 	{
 		if (tiles[i]->type == 0 || tiles[i]->type == 4 || tiles[i]->type == 3 || tiles[i]->type == 6)
-		//if(len < length/2)
 		{
 			len = len + 1;
 
@@ -760,44 +710,10 @@ int ATileMap::m_RangeScan(int type, int range, int pos)
 	//Startscanning from bottom left
 	int currTile = pos + length - 1;
 
-
-	//Scan single tile range 
-	for (int j = 0; j < 8; j++)
+	if (currTile > length && currTile < size - length - 2)
 	{
-		if (tiles[currTile]->type == type)
-		{
-			scanCount++;
-		}
-
-		//Move to next tile
-		if (j < 2)
-		{
-			currTile = currTile - length;
-		}
-
-		else if (j < 4)
-		{
-			currTile = currTile + 1;
-		}
-
-		else if (j < 6)
-		{
-			currTile = currTile + length;
-		}
-
-		else
-		{
-			currTile = currTile - 1;
-		}
-
-
-	}
-
-	if (range > 1)
-	{
-		currTile = pos + (length * 2) - 2;
-
-		for (int j = 0; j < 16; j++)
+		//Scan single tile range 
+		for (int j = 0; j < 8; j++)
 		{
 			if (tiles[currTile]->type == type)
 			{
@@ -805,17 +721,17 @@ int ATileMap::m_RangeScan(int type, int range, int pos)
 			}
 
 			//Move to next tile
-			if (j < 4)
+			if (j < 2)
 			{
 				currTile = currTile - length;
 			}
 
-			else if (j < 8)
+			else if (j < 4)
 			{
 				currTile = currTile + 1;
 			}
 
-			else if (j < 12)
+			else if (j < 6)
 			{
 				currTile = currTile + length;
 			}
@@ -827,9 +743,44 @@ int ATileMap::m_RangeScan(int type, int range, int pos)
 
 
 		}
+
+		if (range > 1)
+		{
+			currTile = pos + (length * 2) - 2;
+
+			for (int j = 0; j < 16; j++)
+			{
+				if (tiles[currTile]->type == type)
+				{
+					scanCount++;
+				}
+
+				//Move to next tile
+				if (j < 4)
+				{
+					currTile = currTile - length;
+				}
+
+				else if (j < 8)
+				{
+					currTile = currTile + 1;
+				}
+
+				else if (j < 12)
+				{
+					currTile = currTile + length;
+				}
+
+				else
+				{
+					currTile = currTile - 1;
+				}
+
+
+			}
+		}
+
 	}
-
-
 	return scanCount;
 }
 
@@ -845,104 +796,32 @@ void ATileMap::m_RegenMaps()
 	int yPos = 0;
 	int rand = 0;
 
-	for (int j = 0; j < 4; j++)
-	{
-
-		for (int i = 0; i < size / 4; i++)
-		{
-
-			if (j != 0 && j % length == 0 || j%length == 10)
-			{
-				yPos++;
-
-				if(quad%2 == 0)
-				{ 
-					xPos = 10;
-				}
-
-				else
-				{
-					xPos = 0;
-				}
-			}
-
-			//Open space tile
-			if (tiles[xPos + (yPos*length)]->type == 0 || tiles[xPos + (yPos * length)]->type == 4 || tiles[xPos + (yPos * length)]->type == 3 || tiles[xPos + (yPos * length)]->type == 2)
-			{
-				floors++;
-			}
-
-			//Blocking tile
-			else
-			{
-				obstacles++;
-			}
-
-			xPos++;
-		}
-
-		if (obstacles > floors)
-		{
-			for (int i = 0; i < size / 4; i++)
-			{
-
-				if (i != 0 && i % length == 0 || i%length == 10)
-				{
-					yPos++;
-
-					if (quad % 2 == 0)
-					{
-						xPos = 10;
-					}
-
-					else
-					{
-						xPos = 0;
-					}
-				}
-
-				if (tiles[xPos+(yPos*length)]->type == 5)
-				{
-					rand = UKismetMathLibrary::RandomIntegerInRange(1, 5);
-
-					if (rand == 1)	
-					{
-						tiles[xPos + (yPos * length)]->type = 4;
-					}
-				}
-
-				xPos++;
-			}
-		}
-
-		else
-		{
-
-			if (m_numWalls < (size / 10) * 6)
-			{
-				tiles[xPos+(yPos*length)]->type = 5;
-
-				m_BuildingGen(xPos+(yPos*length));
-				m_buildingCount++;
-
-			}
-		}
-	}
-
-
 	int len = 0;
 
-	for (int i = 1; i < length-1; i++)
+	for (int i = 1; i < length - 1; i++)
 	{
 
 		len = m_SightlineCheck(i, true);
 
 		//Sightline discoverd, place cover
-		if (len > length/2)
+		if (len > length / 2)
 		{
-			rand = UKismetMathLibrary::RandomIntegerInRange(1, len-1);
+			rand = UKismetMathLibrary::RandomIntegerInRange(1, len - 1);
 
 			m_SightlineChange(i, true, rand);
+		}
+	}
+
+	for (int i = 0; i < size; i++)
+	{
+		rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
+
+		if (rand < 10)
+		{
+			if (tiles[i]->type == 5)
+			{
+				tiles[i]->type = 4;
+			}
 		}
 	}
 
@@ -962,6 +841,29 @@ void ATileMap::m_RegenMaps()
 			m_numWalls--;
 		}
 
+		if (tiles[i]->type == 0 || tiles[i]->type == 4)
+		{
+			rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+
+			if (rand == 1)
+			{
+
+				if (m_RangeScan(0, 1, i) + m_RangeScan(4, 1, i) == 8)
+				{
+					bool b = UKismetMathLibrary::RandomBool();
+
+					if (b)
+					{
+						tiles[i]->type = 6;
+					}
+
+					else
+					{
+						tiles[i]->type = 7;
+					}
+				}
+			}
+		}
 
 	}
 
