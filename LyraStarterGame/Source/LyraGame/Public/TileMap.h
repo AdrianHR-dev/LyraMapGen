@@ -137,6 +137,8 @@ public:
 	UFUNCTION(BlueprintCallable) int m_SightlineCheck(int currTile, bool vert);
 	UFUNCTION(BlueprintCallable) void m_SightlineChange(int currTile, bool vert, int change);
 
+	UFUNCTION(BlueprintCallable) void m_SetMap1();
+	UFUNCTION(BlueprintCallable) void m_SetMap2();
 
 	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
 	UFUNCTION(BlueprintCallable) void m_RegenMaps();
@@ -151,7 +153,6 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int length = 20;
 
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_numWalls = 0;
-	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_buildingCount = 0;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int m_coverCount = 0;
 
 	//Locations of interest stored

@@ -346,9 +346,9 @@ void ATileMap::m_GenMaps()
 
 	while (vertPos + randomUnits == bomb1)
 	{
-		randomUnits = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length/2) + 1);
+		randomUnits = UKismetMathLibrary::RandomIntegerInRange((length / 10) + 1, length / 2 - length/10);
 
-		vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
+		vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - length / 10, (length/2) + length/10);
 
 		vertPos = vertPos * length;
 	}
@@ -382,7 +382,18 @@ void ATileMap::m_GenMaps()
 	tiles[bomb2]->type = 2;
 	tiles[bomb2]->protect = true;
 
+	//Place building between bombs
+
+	FPathInformation b2b = m_Dijsktra(bomb1, bomb2);
+
 	int rand = 0;
+	rand = UKismetMathLibrary::RandomIntegerInRange(2, b2b.length);
+
+	tiles[b2b.path[rand]]->type = 5;
+	m_numWalls++;
+
+	m_BuildingGen(b2b.path[rand]);
+	
 	prev = 0;
 
 	//Randomly generate buildings
@@ -407,7 +418,6 @@ void ATileMap::m_GenMaps()
 				m_numWalls++;
 
 				m_BuildingGen(i);
-				m_buildingCount++;
 
 			}
 		}
@@ -433,7 +443,6 @@ void ATileMap::m_GenMaps()
 	//m_Dijsktra(quad3, (size / 2 + length / 2));
 	
 
-
 	m_Dijsktra(quad4, (size / 2 + length / 2));
 	
 
@@ -453,7 +462,7 @@ void ATileMap::m_GenMaps()
 
 		rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
 
-		if (rand <= 10 && (tiles[i]->type == 0 || tiles[i]->type == 4) && m_WallCount(i, false) == 0)
+		if (rand <= 30 && (tiles[i]->type == 0 || tiles[i]->type == 4) && m_WallCount(i, false) == 0)
 		{
 			//ensure tiles not placed against eachother
 			if (tiles[i + 1]->type < 6 && tiles[i - 1]->type < 6 && tiles[i + length]->type < 6 && tiles[i - length]->type < 6 && tiles[i + length + 1]->type < 6 && tiles[i + length - 1]->type < 6 && tiles[i - length + 1]->type < 6 && tiles[i - length - 1]->type < 6)
@@ -551,16 +560,6 @@ void ATileMap::m_FitnessFunction()
 
 	//Check building count
 
-	if (m_buildingCount > 10)
-	{
-		fitness = fitness - 2;
-	}
-
-	else
-	{
-		fitness = fitness + 2;
-	}
-
 	int count = 0;
 
 	for (int i = 0; i < size; i++)
@@ -591,16 +590,16 @@ void ATileMap::m_FitnessFunction()
 
 	if (count > length / 5)
 	{
-		fitness = fitness-5;
+		fitness = fitness--;
 	}
 
 	else
 	{
-		fitness = fitness+5;
+		fitness = fitness++;
 	}
 
 	//Map must contain walls, cover and buildings
-	if (m_numWalls < (size / 10) * 4 || m_buildingCount < 5)
+	if (m_numWalls < (size / 10) * 3.5)
 	{
 		fitness = -100;
 	}
@@ -814,6 +813,49 @@ void ATileMap::m_RegenMaps()
 
 	for (int i = 0; i < size; i++)
 	{
+		//minimise corridors scenearios
+		if (tiles[i]->type == 0 || tiles[i]->type == 4)
+		{
+			if (i > length && i < size - length)
+			{
+				if (tiles[i + 1]->type == 5 && tiles[i - 1]->type == 5)
+				{
+					rand = UKismetMathLibrary::RandomIntegerInRange(1, 10);
+
+				//	if (rand < 10)
+					//{
+						bool b = UKismetMathLibrary::RandomBool();
+
+						if (b)
+						{
+							tiles[i + 1]->type = 4;
+						}
+
+						else
+						{
+							tiles[i - 1]->type = 4;
+						}
+					//}
+				}
+
+				else if (tiles[i + length]->type == 5 && tiles[i - length]->type == 5)
+				{
+					bool b = UKismetMathLibrary::RandomBool();
+
+					if (b)
+					{
+						tiles[i + 1]->type = 4;
+					}
+
+					else
+					{
+						tiles[i - 1]->type = 4;
+					}
+				}
+				
+			}
+		}
+
 		rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
 
 		if (rand < 10)
@@ -874,7 +916,7 @@ void ATileMap::m_BuildingGen(int i)
 {
 	int rand = 0;
 	bool direction = 0;
-	int depth = 1;
+	int depth = 0;
 
 	//MAX BUILDING DIMENSIONS ARE: 
 	//LENGTH/5
@@ -895,7 +937,6 @@ void ATileMap::m_BuildingGen(int i)
 					tiles[i + j]->type = 5;
 					m_numWalls++;
 					depth++;
-
 				}
 			}
 
@@ -909,32 +950,28 @@ void ATileMap::m_BuildingGen(int i)
 
 		//VERTICAL BUILDING EXPANSION
 
-		for (int j = 0; j < length/6; j++)
-		{
 			
-				for (int k = 0; k < depth; k++)
+		rand = UKismetMathLibrary::RandomIntegerInRange(1, length);
+
+		for (int j = 0; j < rand; j++)
+		{
+			for (int k = 0; k < depth; k++)
+			{
+				if ((i + k) + (length * j) < size && (i + k) + (length * j) > 0)
 				{
-					rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
-
-					if (rand <= 800)
+					if (tiles[(i + k) + (length * j)]->type == 4)
 					{
-						if ((m_numWalls < (size / 10) * 6) && ((i + k) + ((length) * (j + 1))) < size - length - 1 && tiles[(i + k) + ((length) * (j + 1))]->type == 4)
-						{
-							tiles[(i + k) + ((length) * (j + 1))]->type = 5;
-							m_numWalls++;
-						}
+						tiles[(i + k) + (length * j)]->type = 5;
 					}
-
-					else
-					{
-						j = length / 5;
-					}
-				
 				}
+	
+			}
+				
 		}
 	}
-
 }
+
+
 
 int ATileMap::m_ConvertMap(int tileNum)
 {
@@ -1112,5 +1149,15 @@ FPathInformation ATileMap::m_PathLength(int start, int end)
 	return fp;
 
 }
+void ATileMap::m_SetMap1()
+{
+
+}
+
+void ATileMap::m_SetMap2()
+{
+
+}
+
 
 

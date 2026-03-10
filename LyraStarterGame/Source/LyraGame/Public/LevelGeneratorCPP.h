@@ -30,6 +30,7 @@ public:
 	UFUNCTION(BlueprintCallable) void m_GenMap();
 	UFUNCTION(BlueprintCallable) void m_CompareMaps();
 
+
 	UFUNCTION(BlueprintCallable) int m_GetFitness()
 	{
 		return m_finalMap->fitness;
