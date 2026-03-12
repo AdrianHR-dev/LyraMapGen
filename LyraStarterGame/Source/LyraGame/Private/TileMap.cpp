@@ -1149,14 +1149,15 @@ FPathInformation ATileMap::m_PathLength(int start, int end)
 	return fp;
 
 }
-void ATileMap::m_SetMap1()
-{
 
+int ATileMap::m_StandoffTiles(int tileNum)
+{
+	return standoff[tileNum];
 }
 
-void ATileMap::m_SetMap2()
+int ATileMap::m_LDNDocksTiles(int tileNum)
 {
-
+	return 0;
 }
 
 

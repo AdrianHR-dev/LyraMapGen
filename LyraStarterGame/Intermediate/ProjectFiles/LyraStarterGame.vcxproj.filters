@@ -469,6 +469,9 @@
     <ClCompile Include="..\..\Plugins\CommonGame\Source\Private\PrimaryGameLayout.cpp">
       <Filter>Plugins\CommonGame\Source\Private</Filter>
     </ClCompile>
+    <ClCompile Include="..\..\Plugins\CommonGame\Source\Private\Standoff.cpp">
+      <Filter>Plugins\CommonGame\Source\Private</Filter>
+    </ClCompile>
     <Filter Include="Plugins\CommonGame\Source\Private\Actions">
       <UniqueIdentifier>{D64C553B-0901-3224-8FA0-F5D214C1032B}</UniqueIdentifier>
     </Filter>
@@ -515,6 +518,9 @@
       <Filter>Plugins\CommonGame\Source\Public</Filter>
     </ClInclude>
     <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\PrimaryGameLayout.h">
+      <Filter>Plugins\CommonGame\Source\Public</Filter>
+    </ClInclude>
+    <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\Standoff.h">
       <Filter>Plugins\CommonGame\Source\Public</Filter>
     </ClInclude>
     <Filter Include="Plugins\CommonGame\Source\Public\Actions">

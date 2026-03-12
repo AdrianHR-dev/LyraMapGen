@@ -18,7 +18,8 @@
 			"LogCommonGame.cpp.obj",
 			"CommonGameDialog.cpp.obj",
 			"CommonMessagingSubsystem.cpp.obj",
-			"PrimaryGameLayout.cpp.obj"
+			"PrimaryGameLayout.cpp.obj",
+			"Standoff.cpp.obj"
 		]
 	}
 }

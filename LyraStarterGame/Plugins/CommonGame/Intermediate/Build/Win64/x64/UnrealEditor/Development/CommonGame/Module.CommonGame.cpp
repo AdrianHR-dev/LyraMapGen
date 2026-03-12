@@ -16,3 +16,4 @@
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Plugins/CommonGame/Source/Private/Messaging/CommonGameDialog.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Plugins/CommonGame/Source/Private/Messaging/CommonMessagingSubsystem.cpp"
 #include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Plugins/CommonGame/Source/Private/PrimaryGameLayout.cpp"
+#include "C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Plugins/CommonGame/Source/Private/Standoff.cpp"

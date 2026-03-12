@@ -1112,6 +1112,10 @@
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_1)</AdditionalIncludeDirectories>
       <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_1)</ForcedIncludeFiles>
     </ClCompile>
+    <ClCompile Include="..\..\Plugins\CommonGame\Source\Private\Standoff.cpp">
+      <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_1)</AdditionalIncludeDirectories>
+      <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_1)</ForcedIncludeFiles>
+    </ClCompile>
     <ClCompile Include="..\..\Plugins\CommonGame\Source\Private\Actions\AsyncAction_CreateWidgetAsync.cpp">
       <AdditionalIncludeDirectories>$(ClCompile_AdditionalIncludeDirectories_1)</AdditionalIncludeDirectories>
       <ForcedIncludeFiles>$(ClCompile_ForcedIncludeFiles_1)</ForcedIncludeFiles>
@@ -1140,6 +1144,7 @@
     <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\GameUIManagerSubsystem.h"/>
     <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\GameUIPolicy.h"/>
     <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\PrimaryGameLayout.h"/>
+    <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\Standoff.h"/>
     <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\Actions\AsyncAction_CreateWidgetAsync.h"/>
     <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\Actions\AsyncAction_PushContentToLayerForPlayer.h"/>
     <ClInclude Include="..\..\Plugins\CommonGame\Source\Public\Actions\AsyncAction_ShowConfirmation.h"/>

@@ -131,22 +131,47 @@ public:
 	UFUNCTION(BlueprintCallable) void m_GenMaps();
 	UFUNCTION(BlueprintCallable) int m_ConvertMap(int tileNum);
 
+	UFUNCTION(BlueprintCallable) int m_StandoffTiles(int tileNum);
+	UFUNCTION(BlueprintCallable) int m_LDNDocksTiles(int tileNum);
+
 	UFUNCTION(BlueprintCallable) void m_BuildingGen(int i);
 	UFUNCTION(BlueprintCallable) int m_WallCount(int i, bool diagonal);
 	UFUNCTION(BlueprintCallable) int m_RangeScan(int type, int range, int pos);	//Find tiles of given type in given range
 	UFUNCTION(BlueprintCallable) int m_SightlineCheck(int currTile, bool vert);
 	UFUNCTION(BlueprintCallable) void m_SightlineChange(int currTile, bool vert, int change);
 
-	UFUNCTION(BlueprintCallable) void m_SetMap1();
-	UFUNCTION(BlueprintCallable) void m_SetMap2();
-
 	UFUNCTION(BlueprintCallable) void m_FitnessFunction();
 	UFUNCTION(BlueprintCallable) void m_RegenMaps();
+
+
 
 	//This pathfinding algorithm does not create paths, but instead finds a apth
 	UFUNCTION(BlueprintCallable) FPathInformation m_PathLength(int start, int end);
  
-	FTiles* tiles[400];		
+	FTiles* tiles[400];	
+
+	int standoff[400] = {
+		1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1,
+		1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 3, 1, 1, 1, 1, 1, 1,
+		1, 1, 1, 1, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1, 1, 1, 1, 1, 1,
+		1, 1, 1, 1, 1, 4, 4, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 1, 1,
+		1, 1, 1, 1, 1, 4, 7, 5, 5, 5, 5, 4, 4, 4, 5, 5, 4, 4, 4, 1,
+		1, 1, 1, 4, 4, 4, 4, 4, 4, 4, 4, 4, 6, 4, 5, 5, 5, 4, 4, 1,
+		1, 1, 1, 4, 4, 6, 4, 6, 4, 4, 4, 4, 4, 4, 5, 5, 5, 4, 4, 1,
+		1, 4, 2, 4, 4, 4, 4, 4, 4, 4, 4, 7, 4, 4, 4, 4, 4, 4, 4, 1,
+		1, 4, 6, 4, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 1,
+		1, 4, 4, 5, 5, 5, 4, 4, 5, 4, 5, 5, 5, 4, 5, 5, 4, 4, 4, 1,
+		1, 4, 7, 5, 5, 5, 4, 4, 4, 4, 5, 4, 4, 4, 4, 4, 4, 4, 4, 1,
+		1, 4, 4, 4, 4, 4, 4, 4, 5, 4, 5, 4, 5, 4, 4, 4, 4, 5, 4, 1,
+		1, 4, 4, 4, 4, 4, 4, 2, 4, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 1,
+		1, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 1,
+		1, 5, 4, 4, 5, 5, 4, 5, 5, 5, 5, 5, 5, 4, 4, 5, 5, 4, 4, 1,
+		1, 5, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 1,
+		1, 4, 4, 4, 5, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 1,
+		1, 4, 3, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 5, 5, 5, 5, 5, 5, 1,
+		1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1
+	};
+
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) int size = 0;
 	UPROPERTY(EditAnywhere, BlueprintReadWrite) float fitness = 0;
 

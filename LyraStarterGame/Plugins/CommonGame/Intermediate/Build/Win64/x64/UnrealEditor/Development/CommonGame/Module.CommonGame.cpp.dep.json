@@ -257,7 +257,9 @@
             "c:\\program files\\epic games\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\kismet\\gameplaystaticstypes.h",
             "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gameplaystaticstypes.generated.h",
             "c:\\program files\\epic games\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gameplaystatics.generated.h",
-            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\plugins\\commongame\\intermediate\\build\\win64\\unrealeditor\\inc\\commongame\\uht\\primarygamelayout.gen.cpp"
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\plugins\\commongame\\intermediate\\build\\win64\\unrealeditor\\inc\\commongame\\uht\\primarygamelayout.gen.cpp",
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\plugins\\commongame\\source\\private\\standoff.cpp",
+            "c:\\users\\2202936\\documents\\github\\lyramapgen\\lyrastartergame\\plugins\\commongame\\source\\public\\standoff.h"
         ],
         "ImportedModules": [],
         "ImportedHeaderUnits": []
