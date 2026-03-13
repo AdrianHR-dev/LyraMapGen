@@ -513,6 +513,24 @@ void ATileMap::m_GenMaps()
 	tiles[bomb2]->protect = true;
 	tiles[spawn1]->protect = true;
 	tiles[spawn2]->protect = true;
+
+	//Keep spawns open
+
+	tiles[spawn1 + 1]->type = 4;
+	tiles[spawn1 + length]->type = 4;
+	tiles[spawn1 + 1 + length]->type = 4;
+
+	tiles[spawn1 + 1]->protect = true;
+	tiles[spawn1 + length]->protect = true;
+	tiles[spawn1 + 1 + length]->protect = true;
+
+	tiles[spawn2 - 1]->type = 4;
+	tiles[spawn2 - length]->type = 4;
+	tiles[spawn2 - 1 - length]->type = 4;
+
+	tiles[spawn2 - 1]->protect = true;
+	tiles[spawn2 - length]->protect = true;
+	tiles[spawn2 - 1 - length]->protect = true;
 }
 
 void ATileMap::m_FitnessFunction()
@@ -521,8 +539,6 @@ void ATileMap::m_FitnessFunction()
 
 	//Find distances fro mcertain key points and apply fitness appropriately
 	FPathInformation bombPath = m_PathLength(bomb1, bomb2);
-
-
 
 	//OBJECTIVE DISTANCE
 	//BOMB TO BOMB
@@ -536,31 +552,13 @@ void ATileMap::m_FitnessFunction()
 		fitness = fitness - 2;	//Larger decrease for bombs being too close
 	}
 
-	//Check spawns are open enough
-
-	if (m_WallCount(spawn1, true) <= 5)
-	{
-		fitness = fitness + 2;
-	}
-
-	else
-	{
-		fitness = fitness - 2;
-	}
-
-	if (m_WallCount(spawn2, true) <= 5)
-	{
-		fitness = fitness + 2;
-	}
-
-	else
-	{
-		fitness = fitness - 2;
-	}
 
 	//Check building count
 
 	int count = 0;
+
+	m_coverCount = 0;
+
 
 	for (int i = 0; i < size; i++)
 	{
@@ -568,6 +566,12 @@ void ATileMap::m_FitnessFunction()
 		{
 			count++;
 		}
+
+		if (tiles[i]->type == 6 || tiles[i]->type == 7)
+		{
+			m_coverCount++;
+		}
+
 	}
 
 	m_numWalls = count;
@@ -579,27 +583,28 @@ void ATileMap::m_FitnessFunction()
 	{
 		if(m_SightlineCheck(i, true) >= length/2)
 		{
-			count++;
+			fitness = fitness - 2;
+		}
+
+		else
+		{
+			fitness++;
 		}
 
 		if (m_SightlineCheck(i*length, false) >= length / 2)
 		{
-			count++;
+			fitness = fitness - 2;
+		}
+		
+		else
+		{
+			fitness++;
 		}
 	}
 
-	if (count > length / 5)
-	{
-		fitness = fitness--;
-	}
-
-	else
-	{
-		fitness = fitness++;
-	}
-
-	//Map must contain walls, cover and buildings
-	if (m_numWalls < (size / 10) * 3.5)
+	//FAILED MAPS:
+	//Too many walls, too few walls, too much cover, too little cover, bombs in line with eachother
+	if (m_numWalls < (size / 10) * 3.5 || m_numWalls > (size/10) * 7 || m_coverCount < 4 || m_coverCount >= length || bomb1%length == bomb2%length)
 	{
 		fitness = -100;
 	}
@@ -802,8 +807,9 @@ void ATileMap::m_RegenMaps()
 
 		len = m_SightlineCheck(i, true);
 
+		rand = UKismetMathLibrary::RandomIntegerInRange(1, 10);
 		//Sightline discoverd, place cover
-		if (len > length / 2)
+		if (len > length / 2 && rand < 8)
 		{
 			rand = UKismetMathLibrary::RandomIntegerInRange(1, len - 1);
 
@@ -821,25 +827,7 @@ void ATileMap::m_RegenMaps()
 				if (tiles[i + 1]->type == 5 && tiles[i - 1]->type == 5)
 				{
 					rand = UKismetMathLibrary::RandomIntegerInRange(1, 10);
-
-				//	if (rand < 10)
-					//{
-						bool b = UKismetMathLibrary::RandomBool();
-
-						if (b)
-						{
-							tiles[i + 1]->type = 4;
-						}
-
-						else
-						{
-							tiles[i - 1]->type = 4;
-						}
-					//}
-				}
-
-				else if (tiles[i + length]->type == 5 && tiles[i - length]->type == 5)
-				{
+				
 					bool b = UKismetMathLibrary::RandomBool();
 
 					if (b)
@@ -851,18 +839,93 @@ void ATileMap::m_RegenMaps()
 					{
 						tiles[i - 1]->type = 4;
 					}
+				
+				}
+
+				else if (tiles[i + length]->type == 5 && tiles[i - length]->type == 5)
+				{
+					bool b = UKismetMathLibrary::RandomBool();
+
+					if (b)
+					{
+						tiles[i + length]->type = 4;
+					}
+
+					else
+					{
+						tiles[i - length]->type = 4;
+					}
 				}
 				
+			}
+
+			if (tiles[i]->type == 0 || tiles[i]->type == 4)
+			{
+				rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
+
+				//Chance of cover placing
+				if (rand < 20)
+				{
+
+					if (m_RangeScan(0, 1, i) + m_RangeScan(4, 1, i) == 8)
+					{
+						bool b = UKismetMathLibrary::RandomBool();
+
+						if (b)
+						{
+							tiles[i]->type = 6;
+						}
+
+						else
+						{
+							tiles[i]->type = 7;
+						}
+					}
+				}
 			}
 		}
 
 		rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
 
-		if (rand < 10)
+		//Mutations
+		if (rand < 20)
 		{
-			if (tiles[i]->type == 5)
+			if (tiles[i]->protect == false)
 			{
-				tiles[i]->type = 4;
+				switch (i)
+				{
+
+				case(4):
+				{
+					tiles[i]->type = 5;
+				};	break;
+
+
+				case(5):
+				{
+					tiles[i]->type = 4;
+				};	break;
+
+				case(6):
+				{
+					if (m_RangeScan(6, 1, i) > 0)
+					{
+						tiles[i]->type = 4;
+					}
+
+				};	break;
+
+				case(7):
+				{
+					if (m_RangeScan(7, 1, i) > 0)
+					{
+						tiles[i]->type = 4;
+					}
+
+				};	break;
+
+				}
+
 			}
 		}
 	}
@@ -883,29 +946,7 @@ void ATileMap::m_RegenMaps()
 			m_numWalls--;
 		}
 
-		if (tiles[i]->type == 0 || tiles[i]->type == 4)
-		{
-			rand = UKismetMathLibrary::RandomIntegerInRange(1, 100);
-
-			if (rand == 1)
-			{
-
-				if (m_RangeScan(0, 1, i) + m_RangeScan(4, 1, i) == 8)
-				{
-					bool b = UKismetMathLibrary::RandomBool();
-
-					if (b)
-					{
-						tiles[i]->type = 6;
-					}
-
-					else
-					{
-						tiles[i]->type = 7;
-					}
-				}
-			}
-		}
+		
 
 	}
 
@@ -1157,7 +1198,7 @@ int ATileMap::m_StandoffTiles(int tileNum)
 
 int ATileMap::m_LDNDocksTiles(int tileNum)
 {
-	return 0;
+	return londonDocks[tileNum];
 }
 
 

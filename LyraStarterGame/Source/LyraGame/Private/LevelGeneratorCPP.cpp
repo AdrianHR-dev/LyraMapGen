@@ -91,7 +91,7 @@ void ALevelGeneratorCPP::m_CompareMaps()
 
 	m_genCount++;
 
-	if (m_finalMap->fitness <= 0 && m_genCount < 10)
+	if (m_finalMap->fitness <= 20 && m_genCount < 10)
 	{
 		m_maps.Empty();
 		m_GenMap();
