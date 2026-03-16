@@ -19,6 +19,35 @@ LYRAGAME_API UClass* Z_Construct_UClass_ATileMap_NoRegister();
 UPackage* Z_Construct_UPackage__Script_LyraGame();
 // ********** End Cross Module References **********************************************************
 
+// ********** Begin Class ALevelGeneratorCPP Function m_ClearMaps **********************************
+struct Z_Construct_UFunction_ALevelGeneratorCPP_m_ClearMaps_Statics
+{
+#if WITH_METADATA
+	static constexpr UECodeGen_Private::FMetaDataPairParam Function_MetaDataParams[] = {
+		{ "ModuleRelativePath", "Public/LevelGeneratorCPP.h" },
+	};
+#endif // WITH_METADATA
+	static const UECodeGen_Private::FFunctionParams FuncParams;
+};
+const UECodeGen_Private::FFunctionParams Z_Construct_UFunction_ALevelGeneratorCPP_m_ClearMaps_Statics::FuncParams = { { (UObject*(*)())Z_Construct_UClass_ALevelGeneratorCPP, nullptr, "m_ClearMaps", nullptr, 0, 0, RF_Public|RF_Transient|RF_MarkAsNative, (EFunctionFlags)0x04020401, 0, 0, METADATA_PARAMS(UE_ARRAY_COUNT(Z_Construct_UFunction_ALevelGeneratorCPP_m_ClearMaps_Statics::Function_MetaDataParams), Z_Construct_UFunction_ALevelGeneratorCPP_m_ClearMaps_Statics::Function_MetaDataParams)},  };
+UFunction* Z_Construct_UFunction_ALevelGeneratorCPP_m_ClearMaps()
+{
+	static UFunction* ReturnFunction = nullptr;
+	if (!ReturnFunction)
+	{
+		UECodeGen_Private::ConstructUFunction(&ReturnFunction, Z_Construct_UFunction_ALevelGeneratorCPP_m_ClearMaps_Statics::FuncParams);
+	}
+	return ReturnFunction;
+}
+DEFINE_FUNCTION(ALevelGeneratorCPP::execm_ClearMaps)
+{
+	P_FINISH;
+	P_NATIVE_BEGIN;
+	P_THIS->m_ClearMaps();
+	P_NATIVE_END;
+}
+// ********** End Class ALevelGeneratorCPP Function m_ClearMaps ************************************
+
 // ********** Begin Class ALevelGeneratorCPP Function m_CompareMaps ********************************
 struct Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps_Statics
 {
@@ -123,6 +152,7 @@ void ALevelGeneratorCPP::StaticRegisterNativesALevelGeneratorCPP()
 {
 	UClass* Class = ALevelGeneratorCPP::StaticClass();
 	static const FNameNativePtrPair Funcs[] = {
+		{ "m_ClearMaps", &ALevelGeneratorCPP::execm_ClearMaps },
 		{ "m_CompareMaps", &ALevelGeneratorCPP::execm_CompareMaps },
 		{ "m_GenMap", &ALevelGeneratorCPP::execm_GenMap },
 		{ "m_GetFitness", &ALevelGeneratorCPP::execm_GetFitness },
@@ -205,6 +235,7 @@ struct Z_Construct_UClass_ALevelGeneratorCPP_Statics
 	static const UECodeGen_Private::FPropertyParamsBase* const PropPointers[];
 	static UObject* (*const DependentSingletons[])();
 	static constexpr FClassFunctionLinkInfo FuncInfo[] = {
+		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_ClearMaps, "m_ClearMaps" }, // 4171474571
 		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_CompareMaps, "m_CompareMaps" }, // 1785514611
 		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_GenMap, "m_GenMap" }, // 1134817768
 		{ &Z_Construct_UFunction_ALevelGeneratorCPP_m_GetFitness, "m_GetFitness" }, // 2306681851
@@ -272,10 +303,10 @@ ALevelGeneratorCPP::~ALevelGeneratorCPP() {}
 struct Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics
 {
 	static constexpr FClassRegisterCompiledInInfo ClassInfo[] = {
-		{ Z_Construct_UClass_ALevelGeneratorCPP, ALevelGeneratorCPP::StaticClass, TEXT("ALevelGeneratorCPP"), &Z_Registration_Info_UClass_ALevelGeneratorCPP, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALevelGeneratorCPP), 45914697U) },
+		{ Z_Construct_UClass_ALevelGeneratorCPP, ALevelGeneratorCPP::StaticClass, TEXT("ALevelGeneratorCPP"), &Z_Registration_Info_UClass_ALevelGeneratorCPP, CONSTRUCT_RELOAD_VERSION_INFO(FClassReloadVersionInfo, sizeof(ALevelGeneratorCPP), 2527932697U) },
 	};
 };
-static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_365881674(TEXT("/Script/LyraGame"),
+static FRegisterCompiledInInfo Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_508506002(TEXT("/Script/LyraGame"),
 	Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics::ClassInfo, UE_ARRAY_COUNT(Z_CompiledInDeferFile_FID_Users_2202936_Documents_GitHub_LyraMapGen_LyraStarterGame_Source_LyraGame_Public_LevelGeneratorCPP_h__Script_LyraGame_Statics::ClassInfo),
 	nullptr, 0,
 	nullptr, 0);

@@ -98,6 +98,11 @@ void ALevelGeneratorCPP::m_CompareMaps()
 	}
 }
 
+void ALevelGeneratorCPP::m_ClearMaps()
+{
+	m_maps.Empty();
+}
+
 
 
 
