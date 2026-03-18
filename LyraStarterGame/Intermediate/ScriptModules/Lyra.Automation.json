@@ -30,7 +30,7 @@
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\Shared\\EpicGames.Core\\EpicGames.Core.csproj",
-      "TargetBuildTime": "1601-01-01T00:00:00+00:00"
+      "TargetBuildTime": "2025-10-30T13:35:10.5084186+00:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\AutomationTool\\Gauntlet\\Gauntlet.Automation.csproj",
@@ -38,7 +38,7 @@
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\UnrealBuildTool\\UnrealBuildTool.csproj",
-      "TargetBuildTime": "1601-01-01T00:00:00+00:00"
+      "TargetBuildTime": "2025-10-30T13:35:18.8801348+00:00"
     }
   ],
   "Dependencies": [

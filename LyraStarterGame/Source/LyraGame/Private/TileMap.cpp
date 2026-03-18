@@ -642,7 +642,7 @@ void ATileMap::m_SightlineChange(int i, bool vert, int change)
 
 	if (i > length && i < size - length - 2 && i % length > 0 && i % length < length - 1)
 	{
-		if (m_WallCount(tile, true) == 0 && m_RangeScan(6, 1, tile) == 0 && m_RangeScan(7, 1, tile) == 0)
+		if (m_WallCount(tile, true) == 0 && m_RangeScan(6, 1, tile) == 0 && m_RangeScan(7, 1, tile) == 0 && (tiles[tile]->type != 2))
 		{
 			tiles[tile]->type = 7;
 		}
@@ -809,7 +809,7 @@ void ATileMap::m_RegenMaps()
 
 		rand = UKismetMathLibrary::RandomIntegerInRange(1, 10);
 		//Sightline discoverd, place cover
-		if (len > length / 2 && rand < 8)
+		if (len > length / 2 && rand < 6)
 		{
 			rand = UKismetMathLibrary::RandomIntegerInRange(1, len - 1);
 
