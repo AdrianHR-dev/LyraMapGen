@@ -434,13 +434,6 @@ void ATileMap::m_GenMaps()
 	
 	m_Dijsktra(quad1, (size / 2 + length / 2));
 	
-
-
-	//m_Dijsktra(quad2, (size / 2 + length / 2));
-	
-
-
-	//m_Dijsktra(quad3, (size / 2 + length / 2));
 	
 
 	m_Dijsktra(quad4, (size / 2 + length / 2));
