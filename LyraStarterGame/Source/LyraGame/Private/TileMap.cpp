@@ -155,9 +155,9 @@ void ATileMap::InitialiseMap()
 	int vertPos = 0;
 	bomb1 = 0;
 
-	randomUnits = UKismetMathLibrary::RandomIntegerInRange((length/2)-2, (length/2) + 1);
+	randomUnits = UKismetMathLibrary::RandomIntegerInRange((length/2)-1, (length/2) + 1);
 
-	vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 4, (length / 2) + 2);
+	vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
 
 	vertPos = vertPos * length;
 
@@ -337,7 +337,7 @@ void ATileMap::m_GenMaps()
 
 	int prev = 0;
 
-	int randomUnits = UKismetMathLibrary::RandomIntegerInRange((length / 10) + (length/10), length/2);
+	int randomUnits = UKismetMathLibrary::RandomIntegerInRange((length / 10) + 1, length/2 - length / 10);
 
 	int vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) + length/10, (length-2));
 
@@ -348,7 +348,7 @@ void ATileMap::m_GenMaps()
 	{
 		randomUnits = UKismetMathLibrary::RandomIntegerInRange((length / 10) + 1, length / 2 - length/10);
 
-		vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - length / 10, (length/2) + length/10);
+		vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) + length / 10, (length - 2));
 
 		vertPos = vertPos * length;
 	}
@@ -631,7 +631,7 @@ void ATileMap::m_SightlineChange(int i, bool vert, int change)
 		
 	if (vert)
 	{
-		tile = tile + (change*20);
+		tile = tile + (change*length);
 	}
 
 	else
@@ -825,7 +825,6 @@ void ATileMap::m_RegenMaps()
 			{
 				if (tiles[i + 1]->type == 5 && tiles[i - 1]->type == 5)
 				{
-					rand = UKismetMathLibrary::RandomIntegerInRange(1, 10);
 				
 					bool b = UKismetMathLibrary::RandomBool();
 
@@ -961,7 +960,7 @@ void ATileMap::m_BuildingGen(int i)
 	//MAX BUILDING DIMENSIONS ARE: 
 	//LENGTH/5
 
-	if ((m_numWalls < (size / 10) * 6))
+	if ((m_numWalls < (size / 10) * 7))
 	{
 
 		//HORIZONTAL BUILDING EXPANSION
@@ -972,7 +971,7 @@ void ATileMap::m_BuildingGen(int i)
 
 			if (rand < 800 || depth < 2)
 			{
-				if ((m_numWalls < (size / 10) * 6) && (i + j) % length < length - 1 && tiles[i + j]->type == 4)
+				if ((m_numWalls < (size / 10) * 7) && (i + j) % length < length - 1 && tiles[i + j]->type == 4)
 				{
 					tiles[i + j]->type = 5;
 					m_numWalls++;
