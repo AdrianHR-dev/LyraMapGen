@@ -389,10 +389,16 @@ void ATileMap::m_GenMaps()
 	int rand = 0;
 	rand = UKismetMathLibrary::RandomIntegerInRange(2, b2b.length);
 
-	tiles[b2b.path[rand]]->type = 5;
-	m_numWalls++;
+	if (b2b.path.Num() > 2)
+	{
+		if (tiles[b2b.path[rand]]->type != 2)
+		{
+			tiles[b2b.path[rand]]->type = 5;
+			m_numWalls++;
 
-	m_BuildingGen(b2b.path[rand]);
+			m_BuildingGen(b2b.path[rand]);
+		}
+	}
 	
 	prev = 0;
 
