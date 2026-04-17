@@ -1,0 +1,114 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "3A048B29C37258BF4DAA5CFC764E9FC4B3AC0CBE",
+			"Assets": [
+				"/TopDownArena/Game/Effects/Bomb/NS_BombExplosion"
+			]
+		},
+		{
+			"ShaderMapHash": "3A5F8D3CEE063BE537BDF5059364D73F9050F8E0",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/M_VerticalGradient"
+			]
+		},
+		{
+			"ShaderMapHash": "50C37344F8057290AF97EFA12AB81EF28AE61D7D",
+			"Assets": [
+				"/TopDownArena/Game/Effects/Player/M_PlayerCircle"
+			]
+		},
+		{
+			"ShaderMapHash": "519FD75312E62D1CDAB58932B953CC9FE17D5C6E",
+			"Assets": [
+				"/TopDownArena/Game/Bombs/M_Bomb"
+			]
+		},
+		{
+			"ShaderMapHash": "E4CE6B59F70C1B2348340E5E09B724514E9DFEC7",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/NS_TopDownArenaPickupBomb"
+			]
+		},
+		{
+			"ShaderMapHash": "7C10755A9A9125DB2847EDC097819E5E5725DC32",
+			"Assets": [
+				"/TopDownArena/Game/Environment/M_Background"
+			]
+		},
+		{
+			"ShaderMapHash": "17AC775C219050478E1FD8B267E6FF03927C92A4",
+			"Assets": [
+				"/TopDownArena/Game/Effects/Bomb/NS_BombExplosion"
+			]
+		},
+		{
+			"ShaderMapHash": "3F3CE47C0659D89EF8BB022A9DEA3148901A7717",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/NS_TopDownArenaPickupBomb"
+			]
+		},
+		{
+			"ShaderMapHash": "AF0100842336FBABB99A079E78E92CA1CAD1E70C",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/M_Bomb"
+			]
+		},
+		{
+			"ShaderMapHash": "6B25528B47A60EB3D821C8276B9A409574FB6340",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/M_WoodBoxPickUp"
+			]
+		},
+		{
+			"ShaderMapHash": "F54E8C8F57B6E9FBA621CB0F1C257EDC4C2CBFC4",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/NS_TopDownArenaPickupRange"
+			]
+		},
+		{
+			"ShaderMapHash": "5C6253963F93BF378B7ECD1524FE0D7201133033",
+			"Assets": [
+				"/TopDownArena/Game/Effects/M_Sparks_No_AA"
+			]
+		},
+		{
+			"ShaderMapHash": "52564298E619468F67099B4B23788BE0DDB81C69",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/NS_TopDownArenaPickupRange"
+			]
+		},
+		{
+			"ShaderMapHash": "0B5906CA3EE388E562FF16DA9659040AC1509539",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/NS_TopDownArenaPickupRange"
+			]
+		},
+		{
+			"ShaderMapHash": "F86B8ACB188C6B94D4F19239BDB60E157010C5D7",
+			"Assets": [
+				"/TopDownArena/Game/Effects/PickUp/NS_TopDownArenaPickupBomb"
+			]
+		},
+		{
+			"ShaderMapHash": "D0AAF4E236FDE75EF2D562C1950BEC322336F1F8",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_MetalChroma",
+				"/LyraExampleContent/Materials/MI_MetalChroma"
+			]
+		},
+		{
+			"ShaderMapHash": "1E8AA3E480A36E8BE5D04A97EA11C497B9AD017F",
+			"Assets": [
+				"/TopDownArena/Game/Effects/Bomb/M_ExplosionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "0BC66BFCF752C41768B1A0F73EE70AC14CB34CBF",
+			"Assets": [
+				"/TopDownArena/Game/Environment/M_GroundFloor"
+			]
+		}
+	]
+}

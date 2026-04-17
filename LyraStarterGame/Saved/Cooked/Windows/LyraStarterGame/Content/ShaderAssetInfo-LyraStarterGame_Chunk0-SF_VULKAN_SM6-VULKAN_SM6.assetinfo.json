@@ -1,0 +1,2125 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "F6E06A003D24AD977ABEFCE21E5D3AC5579BCFE1",
+			"Assets": [
+				"/Game/Effects/Materials/Meshes/M_FX_Hardsurface_Transparent"
+			]
+		},
+		{
+			"ShaderMapHash": "708D9600E2BF96AD0630F1253740A168C6B293F6",
+			"Assets": [
+				"/MovieRenderPipeline/Materials/MoviePipeline_StencilCutout"
+			]
+		},
+		{
+			"ShaderMapHash": "6A29DB00CBC3BC9F85CF367E65667D6F685E658E",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Default"
+			]
+		},
+		{
+			"ShaderMapHash": "B49CED019289B2684100CE07D36B369BC4A6C78D",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_LoadingSymbol"
+			]
+		},
+		{
+			"ShaderMapHash": "205506023E7F39C8FFA7EC1F69DB620CC14B0AD0",
+			"Assets": [
+				"/SpeedTreeImporter/SpeedTree9/SpeedTreeBillboardMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "C123800239CC6661CB5D21BF84806645B895EFA4",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_AccoladeStar"
+			]
+		},
+		{
+			"ShaderMapHash": "23F5BB03F0EF2E72282710A2C8C7EAEA9B5EEED1",
+			"Assets": [
+				"/CameraCalibrationCore/Materials/M_DefaultEvenSquare",
+				"/PocketWorlds/M_White"
+			]
+		},
+		{
+			"ShaderMapHash": "BF2A1704FC4951FF1DB6C70F36AEE5BE9CBB59EC",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactGlass"
+			]
+		},
+		{
+			"ShaderMapHash": "71F61B044CA05159A28647234640352C53BC1ED7",
+			"Assets": [
+				"/Engine/EngineSky/M_AdvancedSkyDome"
+			]
+		},
+		{
+			"ShaderMapHash": "6D2B8A04361D9DE0407475EF6F5B5B1F250EEEA3",
+			"Assets": [
+				"/Game/Effects/Materials/BlastGraphics/M_ParticleBlast"
+			]
+		},
+		{
+			"ShaderMapHash": "5C360708BCBC70DC624FE59959E792E8F5DAD9C4",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_WeaponCard_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "995757081A0A90C61AD8ACCC9C669D81073A9B65",
+			"Assets": [
+				"/Game/Effects/Materials/PickUp/M_Pads_CubeTrails"
+			]
+		},
+		{
+			"ShaderMapHash": "7D457408C5BAAF9CDB1322F923A06FD357A41472",
+			"Assets": [
+				"/Game/Effects/Materials/Cubes/M_Portal_Cubes"
+			]
+		},
+		{
+			"ShaderMapHash": "915A2C0AA0D0153EBFFD42FF1EFFB58169843D9C",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Logo_SoftGlow_Loading"
+			]
+		},
+		{
+			"ShaderMapHash": "94A47E0BC6185EF91D92F3BF297859DABBB8EDE1",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Reticles_HitMarker"
+			]
+		},
+		{
+			"ShaderMapHash": "C035290CB8720B1AEE31F3731A5CD16224D3767A",
+			"Assets": [
+				"/Game/Characters/Mannequins/Materials/Manny/MI_Manny_02_New"
+			]
+		},
+		{
+			"ShaderMapHash": "2011570C26A38DCD26EB091F95BC7CBC534DD9E1",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "D5A2910DCACEE68C8C7DBBB6EF447691DFF5A6ED",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultLightFunctionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "83E6F00D90969C37E18508D4254421D27684BCFC",
+			"Assets": [
+				"/Game/Effects/Materials/Pyro/Instances/MI_Flipbook_Pyro_Grenade"
+			]
+		},
+		{
+			"ShaderMapHash": "FD32040E452FC9FF5AD0A31F4A92F22C73C7EC78",
+			"Assets": [
+				"/MovieRenderPipeline/Blueprints/M_MoviePipelineRenderPreview"
+			]
+		},
+		{
+			"ShaderMapHash": "42333E0E4D651C1ED52369E9D07BACCCB683C4E0",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LayerVisMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "6F2A7F0E900B0A1DB88199826E18E5DA45E7F0B8",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "121A8E0EEE6CD724B392E8111F9F984CB0659926",
+			"Assets": [
+				"/Paper2D/DefaultSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "7530D60E588EE1B9C53746F7044AD32803E8A516",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Opaque_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "EC014810CFA71A939883BF9F8B747EC18BC3D829",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_ControlRing_CenterFill"
+			]
+		},
+		{
+			"ShaderMapHash": "D69A64119A770E6E8D57DAB2475F3833374547BA",
+			"Assets": [
+				"/Game/Characters/Heroes/Mannequin/Materials/Instances/Manny/MI_Manny_02_Blue",
+				"/Game/Characters/Heroes/Mannequin/Materials/Instances/Quinn/MI_Quinn_02_Blue",
+				"/Game/Characters/Heroes/Mannequin/Materials/M_Mannequin"
+			]
+		},
+		{
+			"ShaderMapHash": "A379C9125FDA7BA0E6A572897D750BC372083A86",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "E903CB12B4F24720B1392F16DCCB5071BFDDA9C1",
+			"Assets": [
+				"/Engine/EngineMaterials/EmissiveMeshMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "5FDD0E156EE7688669A949E543B683D000A3C49F",
+			"Assets": [
+				"/Game/Effects/Particles/Footsteps/NS_Footsteps"
+			]
+		},
+		{
+			"ShaderMapHash": "58796215BC1D459BF511A839FD9CE47BB1D1A895",
+			"Assets": [
+				"/Game/Effects/Materials/Decals/M_GlassBulletHoles_Decal"
+			]
+		},
+		{
+			"ShaderMapHash": "B4A8BE1540A3C8987DD164714B15B0BB519B1C74",
+			"Assets": [
+				"/Engine/EngineSky/VolumetricClouds/m_SimpleVolumetricCloud"
+			]
+		},
+		{
+			"ShaderMapHash": "FCF17D1643E34D6467704363929DFCCB80E13402",
+			"Assets": [
+				"/Game/Weapons/Generic/Materials/MI_InternalShapeGlow_NoPattern"
+			]
+		},
+		{
+			"ShaderMapHash": "760CE1167877C214C06C398A001563A2A29FEC7E",
+			"Assets": [
+				"/Engine/EngineMaterials/PPM_DefaultCalibrationColor"
+			]
+		},
+		{
+			"ShaderMapHash": "1CA2B3176DBD0D3CFE540BF7C91BA5420CEC5BE8",
+			"Assets": [
+				"/Game/Effects/Materials/BlastGraphics/M_Grenade_GraphicsTrail_2"
+			]
+		},
+		{
+			"ShaderMapHash": "A5431D18B387FBFA04E16A8EA026F3575937FF1C",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "A1186319E8CD4F88C940305299F153E0958BBAA0",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_RedTeam"
+			]
+		},
+		{
+			"ShaderMapHash": "45A9AA1A87BAEB20C031D41D4B3401BE28C1237B",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_AmmoCounter_Shotgun_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "30B0B51A7E098776A2F99FC4D6192DCDAB9A71C5",
+			"Assets": [
+				"/ControlRig/Controls/ControlRigXRayMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "99DD0E1B8C51179A802218E8AF2ADF0D2F05AC32",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough",
+				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "E4111D1CF2075758AB4C776280AAE0F62AB69CE2",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_AccoladeBorder",
+				"/Game/UI/Hud/Art/MI_UI_AccoladeBorder_Text"
+			]
+		},
+		{
+			"ShaderMapHash": "CAD4741D43AF38C1A0E469E2B6CC165B0F8DC097",
+			"Assets": [
+				"/Game/Effects/Materials/BlastGraphics/M_Grenade_Blast"
+			]
+		},
+		{
+			"ShaderMapHash": "ECF0931E9443A0770D7B66BE61B2DE047336D7B0",
+			"Assets": [
+				"/Game/Effects/Materials/Teleporter/M_portalSprite"
+			]
+		},
+		{
+			"ShaderMapHash": "72D0FD1ED0C989EFB79C98A5A536EDAA334EC07A",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_AmmoCounter_Rifle_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "3DDFC01F2863BFE922E43A49B83F0FFFA32D9D63",
+			"Assets": [
+				"/Game/Effects/Materials/Meshes/M_FX_Hardsurface_Masked"
+			]
+		},
+		{
+			"ShaderMapHash": "6A8C1A203F4C7E46B8539265E61432FA9435A0D7",
+			"Assets": [
+				"/Engine/EngineSky/M_SimpleSkyDome"
+			]
+		},
+		{
+			"ShaderMapHash": "E73C832008577C4599610A2162629F1BA5C64D13",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_ElimFeed_NameColor"
+			]
+		},
+		{
+			"ShaderMapHash": "1370A720A4A69F30799F065ECDE00DF06D1A5ABB",
+			"Assets": [
+				"/Engine/EditorMaterials/Camera/CineMat"
+			]
+		},
+		{
+			"ShaderMapHash": "C54F17220010B53357F4B2C6061685E0D95CC102",
+			"Assets": [
+				"/Game/Effects/Materials/Meshes/M_CF_boxes"
+			]
+		},
+		{
+			"ShaderMapHash": "831B1C225304BEAA56717EC55C94B82688C83667",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_ScrollBar_Shadow_Bottom",
+				"/Game/UI/Menu/Art/MI_UI_ScrollBar_Shadow_Top"
+			]
+		},
+		{
+			"ShaderMapHash": "CAADFE232548F624DF50DB42DAAE5BE2773AAF8E",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Reticles_HitMarkerConfirmation"
+			]
+		},
+		{
+			"ShaderMapHash": "DC8A5724953B6347E22D30E512AE0904758C55C3",
+			"Assets": [
+				"/Game/Effects/Camera/Damage/Materials/M_DamageDirection"
+			]
+		},
+		{
+			"ShaderMapHash": "1C8E4E2564DB86B4A92EA3C5F7F4A2C6D9644998",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Sheen"
+			]
+		},
+		{
+			"ShaderMapHash": "8548E825D0F7FBE3FBD84399A1B30490E65A4812",
+			"Assets": [
+				"/Game/Weapons/Spawnpad/Material/MI_InternalShapeGlow_Hex"
+			]
+		},
+		{
+			"ShaderMapHash": "3B282726E42C741644D854C290BC606E09359D05",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/DebugMeshMaterial",
+				"/ShooterCore/Effects/Material/MT_ControlPoint"
+			]
+		},
+		{
+			"ShaderMapHash": "1BD1F8266BAFE4DB5A4D465F80EEDE0C48D3F336",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Dash_Backing",
+				"/Game/UI/Hud/Art/MI_UI_Dash_BarFill"
+			]
+		},
+		{
+			"ShaderMapHash": "8396D9277C589D57A2BDEB8AE5CD5E6F7F7E0DD8",
+			"Assets": [
+				"/Engine/EngineMaterials/NaniteHiddenSectionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "F6617428CA2CE5C13115D2E2BDE208B887BA7AD1",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "E3778728D79CF483B50446E8D0B51F29B84F21E0",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_Text_Blue"
+			]
+		},
+		{
+			"ShaderMapHash": "737744291E7D9594237013DF208EC9BCF248DB0D",
+			"Assets": [
+				"/Game/UI/Foundation/Materials/M_UI_AngledBox_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "35A0DE297B843FF48D7B0B3D9A2F108795B3AF91",
+			"Assets": [
+				"/Game/Effects/Materials/Teleporter/M_portalInteriorShape"
+			]
+		},
+		{
+			"ShaderMapHash": "8D76202A33F7D22963A632934F795522B336CA54",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Reticles_Outer_Pistol",
+				"/Game/UI/Hud/Art/MI_UI_Reticles_Outer_Rifle"
+			]
+		},
+		{
+			"ShaderMapHash": "BB87D32AF1E39098769AEFB0C65D7C2EF7B950E4",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Opaque"
+			]
+		},
+		{
+			"ShaderMapHash": "48D0FC2A85C0C7A9976FB77F2FFB654ACE258687",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Logo_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "2312BE2C6AA7D6F1DD1B6A4C0610FE09CC3796CD",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SplineEditorMeshMat"
+			]
+		},
+		{
+			"ShaderMapHash": "3F0A2F2D8B592EC12C4DF5FCA787A1F3A763C24B",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "4E82672D0C103B5869E90990EB12A5CDBB4D1AB5",
+			"Assets": [
+				"/Game/Effects/Materials/DamageNumbers/Instances/MI_numberSingleCard",
+				"/Game/Effects/Materials/DamageNumbers/M_numba"
+			]
+		},
+		{
+			"ShaderMapHash": "D051D22D4BC9C09CC0D7AE2DDEC9FFBFB90AE101",
+			"Assets": [
+				"/Engine/EngineMaterials/RemoveSurfaceMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "61C9E92DAFA4945E34B51EFC71729105783D2379",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "28106630514F4319D7FE7C075F97E40F533EA8FB",
+			"Assets": [
+				"/Game/Effects/Materials/Sparks/Instances/MI_Sparks_Metal",
+				"/Game/Effects/Materials/Sparks/M_Sparks_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "C79E62311DF30D09393156ECC44FE32E75D078FA",
+			"Assets": [
+				"/Game/Characters/Cosmetics/M_TeamColorBasic"
+			]
+		},
+		{
+			"ShaderMapHash": "27F93932E511DAB23520A1118832A4D97D1E9887",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultPostProcessMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "3A61B93253C23D2A27E3C325AC2A8CB2FB43AE02",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Accolade_DoubleElimination"
+			]
+		},
+		{
+			"ShaderMapHash": "3F06C432E906A8F238B49DA90851E8AE6CAF0EEF",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_QuickBar_Border"
+			]
+		},
+		{
+			"ShaderMapHash": "80E2AD34B7BE2DED274E71ED0754C7575F047C15",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_SessionButton_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "94B08A365CFC20C5BAC4248D092FFB77E2E2BE10",
+			"Assets": [
+				"/DeformerGraph/Deformers/DG_LinearBlendSkin_Morph_Cloth"
+			]
+		},
+		{
+			"ShaderMapHash": "E5D49736D5FC8BA2515BF657B3BA8DC30CD85E93",
+			"Assets": [
+				"/Niagara/DefaultAssets/DefaultSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "C7171337396594F3E24FBDAF90DA7A1763E59EAA",
+			"Assets": [
+				"/Game/Effects/Materials/Meshes/M_DebrisChunks_1",
+				"/Game/Effects/Materials/Meshes/M_DebrisChunks_2",
+				"/Game/Effects/Materials/Meshes/M_DebrisChunks_3"
+			]
+		},
+		{
+			"ShaderMapHash": "70EC9E37034C5C8ABE8C5E1B38FA527BC4BAEA14",
+			"Assets": [
+				"/Game/Effects/Materials/General/M_PartileColor"
+			]
+		},
+		{
+			"ShaderMapHash": "7A420C38D6BE4463DE2EC1B4D4C7C07CA912EB36",
+			"Assets": [
+				"/Game/LevelPrototyping/Materials/M_FlatCol"
+			]
+		},
+		{
+			"ShaderMapHash": "2F62333A4A848BAE7B89FAD2C1EB612369089D77",
+			"Assets": [
+				"/Game/Effects/Materials/Cubes/M_Character_Cubes"
+			]
+		},
+		{
+			"ShaderMapHash": "B5E0B33AFF7F7914A035B191CB54217524A70956",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Settings_DiamondIcon"
+			]
+		},
+		{
+			"ShaderMapHash": "40873A3BB897AA5B4F871565D2E3E24BA544BD41",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_HealthBar_Shadow"
+			]
+		},
+		{
+			"ShaderMapHash": "FC390D3CA7D4EA435FC2DC3A65D63D5BFA0734B5",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_CountdownGlow",
+				"/Game/UI/Menu/Art/MI_UI_Scoreboard_Glow_Blue"
+			]
+		},
+		{
+			"ShaderMapHash": "73980D3CFB69E93A44322ABB3EF5862A96A7A19B",
+			"Assets": [
+				"/Game/Effects/Materials/FootSteps/M_FootStepDecal_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "01C8913CE62303E6A4AFB8E979997B273B024B0D",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_ScrollBar_Shadow_Left"
+			]
+		},
+		{
+			"ShaderMapHash": "A9A9CA3DCBFE92AC4DA84C82E26A6B9C386DE6F5",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_WallPortalEnter"
+			]
+		},
+		{
+			"ShaderMapHash": "29F67B3E8435B1D18773D9BAB5C87A8F21FEBE37",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_AmmoCounter_Pistol_Backing",
+				"/Game/UI/Hud/Art/MI_UI_AmmoCounter_Rifle_Backing",
+				"/Game/UI/Hud/Art/MI_UI_AmmoCounter_Shotgun_Backing"
+			]
+		},
+		{
+			"ShaderMapHash": "E239C03EDB550862CCAAC23E696F20BB2AD9FA3A",
+			"Assets": [
+				"/DeformerGraph/Deformers/DG_LinearBlendSkin_Morph_Cloth_RecomputeNormals"
+			]
+		},
+		{
+			"ShaderMapHash": "627F073F964F97691F08F053622C6949E6D444CB",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_TeamScore_Shadow"
+			]
+		},
+		{
+			"ShaderMapHash": "021A993FF720FB4D60CE67362D633DFE7542D8D0",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "1E419740ABB4EE922E2B5C36AB08E625490316AE",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_MenuBorder_AdditiveBoost"
+			]
+		},
+		{
+			"ShaderMapHash": "8296EA40F076F558470D980C7F85BEA59F834990",
+			"Assets": [
+				"/Game/UI/Menu/Art/M_UI_Base_Logo"
+			]
+		},
+		{
+			"ShaderMapHash": "1A518E426B46CC10049BA1B54C5B7802D13AFA5D",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_CharacterSpawnIn"
+			]
+		},
+		{
+			"ShaderMapHash": "44174F43292A5A3323747F2E2E3ACA1CDDFDBF66",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_SpecularGlossiness"
+			]
+		},
+		{
+			"ShaderMapHash": "8068D644F48895E4D8DB83633323703EF0F1AF08",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_RespawnTimer",
+				"/Game/UI/Hud/Art/MI_UI_TeamScore_BarFill"
+			]
+		},
+		{
+			"ShaderMapHash": "682DB245A158AAEB7A88967C22F80DC94A71FE0E",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Base_WeaponCard"
+			]
+		},
+		{
+			"ShaderMapHash": "622454499A4A9D1CAD6314A902DF71B29E4EC33E",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Reticles_Outer_Shotgun"
+			]
+		},
+		{
+			"ShaderMapHash": "8539EC4A585AFB9854C7FF6F887382BE1C74908B",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_ScoreBoard_ScoreFill_Blue"
+			]
+		},
+		{
+			"ShaderMapHash": "131FBD4B306E586AE996E99C59C62BC001D1042B",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_HealthBar_NumberBorder",
+				"/Game/UI/Hud/Art/MI_UI_QuickBar_AmmoCounterBorder"
+			]
+		},
+		{
+			"ShaderMapHash": "D3A5034C74E5A9E4B2AE56B9E3A67C1108799E07",
+			"Assets": [
+				"/Game/UI/Hud/Art/M_UI_Base_ReticleBuilder"
+			]
+		},
+		{
+			"ShaderMapHash": "2745454C456E98FD7BF3B0E2ED783FA3E7A328AA",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_ElectricMovement"
+			]
+		},
+		{
+			"ShaderMapHash": "ABF3AC4C1D89E5B7EA63E5AA5BF9BAB98BF5FBC8",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_ClearCoat"
+			]
+		},
+		{
+			"ShaderMapHash": "056CB04CE667FB7D6A6630B9F677649CE036C462",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_ControlRing_SoftGlow"
+			]
+		},
+		{
+			"ShaderMapHash": "FCC1C04C5166D99E05DA0644D7FBF30E9AB7DB88",
+			"Assets": [
+				"/Engine/OpenWorldTemplate/LandscapeMaterial/MI_ProcGrid"
+			]
+		},
+		{
+			"ShaderMapHash": "C6D57A4E688D3FD820F85A47247503CBEA7556FC",
+			"Assets": [
+				"/Game/Effects/Materials/Teleporter/M_portalBGParticle"
+			]
+		},
+		{
+			"ShaderMapHash": "B1B2B54E522B299EA296E9653482650A86CBC8E8",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Transmission_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "4AF7FA4FFB93BCAE4FF013F342F7649EBA2A11EC",
+			"Assets": [
+				"/Game/Effects/Materials/BlastGraphics/M_Grenade_GraphicsTrail_1"
+			]
+		},
+		{
+			"ShaderMapHash": "F5CF4D50A323BCD883CF7FC5B1E1BCD1F9986745",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Unlit"
+			]
+		},
+		{
+			"ShaderMapHash": "DBBE7B5393AFF0439A326FAF1E38F4D393228694",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactConcrete"
+			]
+		},
+		{
+			"ShaderMapHash": "1420235409B6593DEF16EF6039EAA3C2927B1EA4",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Reticles_EliminationMarker"
+			]
+		},
+		{
+			"ShaderMapHash": "7B0D6854DAC24C8BA40C23EA81322DAC76469FAD",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_SoftGlow_Blue"
+			]
+		},
+		{
+			"ShaderMapHash": "005E40565ADC95F0B89DC0114A4EFA86A4AC806D",
+			"Assets": [
+				"/Game/Effects/Materials/PickUp/M_GunPad_Pixels"
+			]
+		},
+		{
+			"ShaderMapHash": "7056565774CEB16B2CD3B41DBC8E7E1DB014E8EA",
+			"Assets": [
+				"/LyraExampleContent/Materials/MI_MS_Blue_1",
+				"/LyraExampleContent/Materials/MI_MS_Orange_1",
+				"/LyraExampleContent/Materials/MI_MS_Surface_7",
+				"/LyraExampleContent/Materials/MI_MS_Surface_Wall_1",
+				"/LyraExampleContent/MSPresets/M_MS_Surface_Material/M_MS_Surface_Material_TriPlanar"
+			]
+		},
+		{
+			"ShaderMapHash": "6A6C565826E83FDDEB9DCEDCB72E0A783588403E",
+			"Assets": [
+				"/Engine/EngineSky/M_Sky_Panning_Clouds2"
+			]
+		},
+		{
+			"ShaderMapHash": "5BF18158074F8C48998DBC11C69ABAB5AC6834E4",
+			"Assets": [
+				"/Game/Weapons/GrenadeLauncher/Materials/M_ProjectileBullet"
+			]
+		},
+		{
+			"ShaderMapHash": "BDAEA0589A0486E0F5B784E39A14928FA870B319",
+			"Assets": [
+				"/ShooterCore/UserInterface/HUD/MI_UI_AmmoArc"
+			]
+		},
+		{
+			"ShaderMapHash": "EF761159215EFD1A943F146A397D047CABF118A3",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_WaitingTextShadow"
+			]
+		},
+		{
+			"ShaderMapHash": "0CB39B5A1EF62E2559C1B95A1E0AD561F14C0849",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Icon_Ammo_Counter"
+			]
+		},
+		{
+			"ShaderMapHash": "D166B25A33785497F1C9306A0C27F9E0324A6C21",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "910F6E5DB76E244067338F562B915D152C8BD271",
+			"Assets": [
+				"/Game/Weapons/Rifle/Materials/M_Rifle"
+			]
+		},
+		{
+			"ShaderMapHash": "7CACB85DF2F05431BE134794F1F9BDDBFD77032A",
+			"Assets": [
+				"/Game/Weapons/Generic/Materials/M_Item"
+			]
+		},
+		{
+			"ShaderMapHash": "EDE8125E218EBFFE98A917A3DB0EEF6A756778B9",
+			"Assets": [
+				"/Landmass/Landscape/BlueprintBrushes/Materials/Internal/BrushBounds"
+			]
+		},
+		{
+			"ShaderMapHash": "8DD54C5EF608EBF1BDB5DA304239A62FD346739D",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/TransformGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "7123656008B55FC0E3ED127EE1C157D707C8CBEE",
+			"Assets": [
+				"/Engine/VREditor/BasicMeshes/M_Floor_01"
+			]
+		},
+		{
+			"ShaderMapHash": "5FC96A604D643E7DD00F2B2155EB2AD111CE22ED",
+			"Assets": [
+				"/HairStrands/Materials/HairDebugMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "0331C360E71F9B621DEAC4FD6AAA0A6E9F8D9786",
+			"Assets": [
+				"/Game/Effects/Materials/Teleporter/Instances/MI_portalSprite"
+			]
+		},
+		{
+			"ShaderMapHash": "5838D56052169436DD11BB4B6A2796915F8D9C26",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "F8D27861C245CD642B129EF0782862F279051173",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Translucent"
+			]
+		},
+		{
+			"ShaderMapHash": "7DC4C961FFDA9F8E9752A5A04D4C0F02C4CD217C",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_LoadingSymbol_Sine"
+			]
+		},
+		{
+			"ShaderMapHash": "05AB2062902AEE572F6DD3697EECE5F76569FB1C",
+			"Assets": [
+				"/Game/Effects/Materials/FootSteps/Instances/MI_FootStepDecal_Glass"
+			]
+		},
+		{
+			"ShaderMapHash": "149C35649A4B8EA124F6C74CF0A23FEEDF1768E4",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_SimpleMenuButton_Base",
+				"/Game/UI/Menu/Art/MI_UI_StartScreen_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "1A2A396471EB02310A26408190FBF6F73C8BE307",
+			"Assets": [
+				"/Game/Effects/Particles/Footsteps/NS_Footsteps"
+			]
+		},
+		{
+			"ShaderMapHash": "05175C648C15EA2DEC664DCA68F348FDEE5FD9FA",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_BlueTeam_Mini"
+			]
+		},
+		{
+			"ShaderMapHash": "5EF56E6411BA3FD0939C67E997F61880B0286222",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_FontColor_CountDownNumbers"
+			]
+		},
+		{
+			"ShaderMapHash": "02B76165B1B3D4C76387511224F80B216B8AF85A",
+			"Assets": [
+				"/Game/Effects/Materials/Meshes/M_BasicShotgunBulletCasing"
+			]
+		},
+		{
+			"ShaderMapHash": "216C88657AE2183867A70E12003F43F72ECEFA25",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/VertexColorViewMode_RedOnly"
+			]
+		},
+		{
+			"ShaderMapHash": "E89A3766DFF74ABC7865B7A953421AD419FD949F",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_JumpPad"
+			]
+		},
+		{
+			"ShaderMapHash": "040342663C8A66FE77FAE088361C23F8165D9F5D",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "2EC71D67FA02D433068D0AA9E1AAFACE95C72584",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SelectBrushMaterial_SelectedRegion"
+			]
+		},
+		{
+			"ShaderMapHash": "059B4D67B8194B3D23206C9EEEE606047EBA2022",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactDataChannel"
+			]
+		},
+		{
+			"ShaderMapHash": "84F7B16AE2BDD00B9CB7133C344F5930647F8172",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/ColorMaskBrushMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "DF28BC6A88C2A48681BF2D0B8C6EE550C34BF737",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/MaskBrushMaterial",
+				"/Engine/EditorLandscapeResources/MaskBrushMaterial_MaskedRegion"
+			]
+		},
+		{
+			"ShaderMapHash": "8E697A6BE4BE592FF5811EE58DEA3C0D57EBC2DA",
+			"Assets": [
+				"/Game/Effects/Materials/Decals/M_Honetcomb_BulletHit_Decal"
+			]
+		},
+		{
+			"ShaderMapHash": "93733E6CD143491987EEA8FADA405FD14DFEF69F",
+			"Assets": [
+				"/Game/Effects/Materials/BlastGraphics/M_Grenade_EX_Flare"
+			]
+		},
+		{
+			"ShaderMapHash": "FDED8F6D99E656A278D925F0DE29336F24BEC7CA",
+			"Assets": [
+				"/Game/Effects/Particles/Explosion/NS_Grenade_Explosion"
+			]
+		},
+		{
+			"ShaderMapHash": "8904146E06CE6AC5070CBB60B92B9CD038D36F56",
+			"Assets": [
+				"/Game/Effects/Materials/BlastGraphics/M_Grenade_GraphicsTrail_3"
+			]
+		},
+		{
+			"ShaderMapHash": "FAC5276E94D0E38C8D509E9F0D9A5F47BB4BFD0D",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_WallPortal"
+			]
+		},
+		{
+			"ShaderMapHash": "F6CD8C6E90C4448271807E7CB462BF19FE742430",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_MenuButton_SoftShadow"
+			]
+		},
+		{
+			"ShaderMapHash": "62DD7A6F69A176DCCA69F6BBDBE35146DE1C4A93",
+			"Assets": [
+				"/Game/UI/Hud/Art/M_UI_Base_SimpleIcon"
+			]
+		},
+		{
+			"ShaderMapHash": "8240B66FE5B63C7D2705FBAC63B1CC99861812F7",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_ControlRing_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "F4CAD26F4BC104087B3CEA284319490737C4FA85",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_RespawnTimer_Text",
+				"/Game/UI/Menu/Art/MI_UI_LoadingTextColor"
+			]
+		},
+		{
+			"ShaderMapHash": "BCEAE16F1594CCDC3663ED00E517585B989A03F6",
+			"Assets": [
+				"/Engine/VREditor/Devices/Vive/M_ViveControllerTrim"
+			]
+		},
+		{
+			"ShaderMapHash": "5756ED6F72E65D0F72AC934FA7862F6A53AC80D3",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LandscapeDirtyMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "8D798C71DF9FF4659D001DC5310F9757290AAA48",
+			"Assets": [
+				"/Game/UI/Foundation/Materials/M_UI_HollowCircularProgressBar_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "C41F34739F660D542D99B18A2B687920A1C0D864",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_TeamScore_BarFill_NumberGlow"
+			]
+		},
+		{
+			"ShaderMapHash": "CA8E3873C0F86446095BD6D8DE3FFB7869483961",
+			"Assets": [
+				"/Game/Effects/Materials/FootSteps/Instances/MI_FootStepDecal_All"
+			]
+		},
+		{
+			"ShaderMapHash": "B016BC73EEE87A4D7C923A01E6E69F6A2D8AB898",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_BackgroundDim"
+			]
+		},
+		{
+			"ShaderMapHash": "7990E673498921CCD36ABC87849BEE026CE7266C",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Base_WeaponCard_TouchButton"
+			]
+		},
+		{
+			"ShaderMapHash": "AA9C4F74FE2F63A4CDC31F79F0C457906BB41598",
+			"Assets": [
+				"/Landmass/Landscape/BlueprintBrushes/Materials/Sprite/M_BrushSprite_01"
+			]
+		},
+		{
+			"ShaderMapHash": "869ED37660EBC9D8C4C58B550437BA27E59B1B88",
+			"Assets": [
+				"/Engine/EngineMaterials/PhAT_JointLimitMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "DD04DB767A037E0746BFAA0D3B1319474F9EE261",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Settings_TabHeader"
+			]
+		},
+		{
+			"ShaderMapHash": "1F77377861F2EDE8017B1A1225E24047090FD067",
+			"Assets": [
+				"/Game/Effects/Materials/PostProcess/MPP_Outline"
+			]
+		},
+		{
+			"ShaderMapHash": "3D01C079E880B419AF16360254F5ED388C669492",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_WallPortal"
+			]
+		},
+		{
+			"ShaderMapHash": "F07F8B7C17641993600AE1EC60645370BFF2C40C",
+			"Assets": [
+				"/Game/Effects/Materials/Tracers/Instances/MI_Tracers_Default",
+				"/Game/Effects/Materials/Tracers/M_TracerCore_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "0EA2BC7E16B6B2A8B669828E91C89708BBAF0349",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_RespawnTimer_Shadow"
+			]
+		},
+		{
+			"ShaderMapHash": "68D66681AD504A2D23105BA0E2771FF86D88E76E",
+			"Assets": [
+				"/CommonUI/VideoPlayerMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "F9CCE58183112F42C6C4D710F157ADB7B39C230B",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_MetalChroma",
+				"/LyraExampleContent/Materials/MI_MetalChroma"
+			]
+		},
+		{
+			"ShaderMapHash": "FC2DDF824811DD1F47267CDA6053C1A3215E8A00",
+			"Assets": [
+				"/Game/Effects/Materials/Dash/M_DuplicateRibbon"
+			]
+		},
+		{
+			"ShaderMapHash": "30B5F0828E66074DB10109C6DCA7D4A15BA506C0",
+			"Assets": [
+				"/Game/Weapons/Generic/Materials/M_Glass"
+			]
+		},
+		{
+			"ShaderMapHash": "DCB90A8430DFE32BF4CBEDBB3F75CD42E4ED2191",
+			"Assets": [
+				"/Engine/VREditor/SnapGrid/SnapGridMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "B1AD6384A3DDAA0B40345A53FCBB5FCBC052EAE9",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_AmmoCounter_Pistol_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "7F9AC184D9008F4007DC1580DA0C7B726C666470",
+			"Assets": [
+				"/Game/Effects/Materials/MuzzleFlash/M_Flipbook_MuzzleFlash_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "DE89908672B69606A87B71FB198E199A73F85C5E",
+			"Assets": [
+				"/MovieRenderPipeline/Materials/MovieRenderQueue_WorldDepth"
+			]
+		},
+		{
+			"ShaderMapHash": "50508088E8B20FA2CC142BEEE992638B5852F367",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Blend_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "32F3D488E173F3BF631DA6C5E1309A2CBAA4B8CC",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Dash_BarGlow"
+			]
+		},
+		{
+			"ShaderMapHash": "12043E8A2A349A502815E203F10362E9655E4046",
+			"Assets": [
+				"/Game/Effects/Materials/Cubes/M_SpriteCubes"
+			]
+		},
+		{
+			"ShaderMapHash": "A03DB18A4ABF16690907E687EACC29603BC85EB6",
+			"Assets": [
+				"/Game/Effects/Materials/Decals/M_ExplosionDecal"
+			]
+		},
+		{
+			"ShaderMapHash": "8BBFA68B848D184EE611F542B4D150602448F776",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Masked"
+			]
+		},
+		{
+			"ShaderMapHash": "D10BA68CC5CDC529B9F26B006DD7F1C7397E964B",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/TranslucentTransformGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "99B9DF8C43ECFED726CB7DEBCC28B9EF0C94711C",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_WeaponCard_Glow_CoolDown"
+			]
+		},
+		{
+			"ShaderMapHash": "00897F8E92CC9C24EDE51ED10DD74D3E247ADDCA",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "0C7F4E8FD5041BCBB76A9FDEB944B4C21B23A35D",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_ExperienceTileArt"
+			]
+		},
+		{
+			"ShaderMapHash": "A9D63B90D5DFEF86A848C9AEB6060DC5CA5EA509",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "B3B44090CC3F0A7405758F372714E8963C5192E7",
+			"Assets": [
+				"/Game/Effects/Materials/Meshes/M_CF_rings"
+			]
+		},
+		{
+			"ShaderMapHash": "2BAE51915A0A01EB261184D2764F05FEDA4B77FF",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_HealthBar_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "EA47FE9191BF86558FBE695D83742541874DF153",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_MenuButton_Base_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "65F5C793B4BE759CE5745011028A6B27F4E894EA",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_ScoreBoard_ScoreHeader_Blue"
+			]
+		},
+		{
+			"ShaderMapHash": "799A4C94716AC8FD79695369E435750FCF38B557",
+			"Assets": [
+				"/Game/UI/Hud/Art/M_UI_Base_AmmoCounter"
+			]
+		},
+		{
+			"ShaderMapHash": "38B57095BF47800EC27445E15D8288AFD2C73A8D",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/Xray",
+				"/Game/Environments/Gameplay/M_AdjustablePadColor",
+				"/ShooterCore/Effects/Material/MT_BlackBorder",
+				"/ShooterTests/Blueprint/Messages/M_ListenerColorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "F334CD96E0C65D41D00A76DF4444A91C4A4C69D6",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_TextBorder_Blue"
+			]
+		},
+		{
+			"ShaderMapHash": "831E259716F80D0D70EA89AF410FB2BFB6FC5351",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_CharacterSpawnIn2"
+			]
+		},
+		{
+			"ShaderMapHash": "EAF0729892929C1BE378477F5F36E767DEA10177",
+			"Assets": [
+				"/Niagara/DefaultAssets/M_Gnomon"
+			]
+		},
+		{
+			"ShaderMapHash": "B681C798344B9B7546AA270B3F49D75C00EEB022",
+			"Assets": [
+				"/Engine/EngineMaterials/PPM_DefaultCalibrationGrayscale"
+			]
+		},
+		{
+			"ShaderMapHash": "0BC3C5993405F5A99253312C5B3C6F10A06CC11A",
+			"Assets": [
+				"/Engine/EditorMaterials/PreviewShadowIndicatorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "F1F5779B870E91486EEC7F0ABBF8A7EDF3ECCC4E",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_UE5Logo_Large"
+			]
+		},
+		{
+			"ShaderMapHash": "47F38D9B758CE9612D9D6562FC5AA7786503AFA0",
+			"Assets": [
+				"/Game/UI/Hud/Art/M_UI_Base_Control"
+			]
+		},
+		{
+			"ShaderMapHash": "ADB3A59B7E7461D760A2422EDDC4574FE9737761",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_CharacterPortalDissolve"
+			]
+		},
+		{
+			"ShaderMapHash": "42261D9CAC07BCBEBC629074A9FC4D4E07BF881A",
+			"Assets": [
+				"/Game/Effects/Particles/Explosion/NS_Grenade_Explosion"
+			]
+		},
+		{
+			"ShaderMapHash": "342F4C9CC69EBCDB1ABF7028E84EBE98F2E756E8",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Base_WeaponCard_CoolDown"
+			]
+		},
+		{
+			"ShaderMapHash": "DE47A99C66AE1DE5B8387716A5DC0B2D09AA6F2D",
+			"Assets": [
+				"/Engine/OpenWorldTemplate/LandscapeMaterial/M_ProcGrid"
+			]
+		},
+		{
+			"ShaderMapHash": "3F35B89C5F0103570107975439AD81113AC782EB",
+			"Assets": [
+				"/Game/Effects/Materials/Decals/M_Decal_Transparent_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "43EE9D9D52D9DB26F9FD839493CD72B4C515593E",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_RedTeam_ScoreCounter"
+			]
+		},
+		{
+			"ShaderMapHash": "13A8F59E36A2C6F084E48415D98533CB1479098F",
+			"Assets": [
+				"/Game/Effects/Materials/Teleporter/M_portalBGParticleOpaque"
+			]
+		},
+		{
+			"ShaderMapHash": "68848C9F26269ACAB1519F0EF7831E4C81B80A83",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/VertexColorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "ACDD919F3EA3269FA918BD393989B9033DA576C4",
+			"Assets": [
+				"/Game/UI/Menu/Art/M_UI_Base_BordersAndButtons"
+			]
+		},
+		{
+			"ShaderMapHash": "6FDD7CA0EF7865B5ECE50FB3854D9E6981333CC7",
+			"Assets": [
+				"/Game/Effects/Materials/PickUp/M_GunPickup_Rings"
+			]
+		},
+		{
+			"ShaderMapHash": "32A69FA0CF43635B7FCF5F2E7677BA90DC3CD032",
+			"Assets": [
+				"/Game/Effects/Materials/Decals/Instances/MI_Decal_Transparent_Glass"
+			]
+		},
+		{
+			"ShaderMapHash": "37171EA16ED5AF85612B6CAD26FA9A7F78A07749",
+			"Assets": [
+				"/Engine/EditorMaterials/PhAT_NoCollisionMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "DF42E5A105E06517B1D7315899EEDCCAAA7BA286",
+			"Assets": [
+				"/Game/Effects/Materials/Dash/M_RefractiveSprite"
+			]
+		},
+		{
+			"ShaderMapHash": "F9B107A2FCB76058A268CBA249CDE868C19F6C96",
+			"Assets": [
+				"/Game/Effects/Materials/PickUp/M_GunPickup_RingMesh"
+			]
+		},
+		{
+			"ShaderMapHash": "EFFF18A22FCF1EF1350072DA526E262C0C77B066",
+			"Assets": [
+				"/Game/Effects/Particles/Weapons/NS_WeaponFire",
+				"/Game/Effects/Particles/Weapons/NS_WeaponFire_MuzzleFlash_Rifle"
+			]
+		},
+		{
+			"ShaderMapHash": "FCBABFA24488B759F2B19F7EDF1914CA124AB7A8",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactGlass"
+			]
+		},
+		{
+			"ShaderMapHash": "9C1749A30D85BD6EC61DEBE81CC61C955E20155C",
+			"Assets": [
+				"/Game/UserFiles/UI/M_BulletCounter"
+			]
+		},
+		{
+			"ShaderMapHash": "1BE997A390857C15226050FD2C9199350FD723CE",
+			"Assets": [
+				"/InterchangeAssets/gltf/M_Transmission"
+			]
+		},
+		{
+			"ShaderMapHash": "C604DCA3EB93913B1D0911E28852EDCF7FF357DE",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultDeferredDecalMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "78811EA484B4D283FC1382172EF3F5E08D9BEF47",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_FontColor_SettingsValue"
+			]
+		},
+		{
+			"ShaderMapHash": "228977A610FCE2FA97F762483FFF6781F8B328AB",
+			"Assets": [
+				"/Engine/EngineMaterials/GizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "8DC600A7B6EEC169B88A2DE3F4C1FEBCE3C88B94",
+			"Assets": [
+				"/Engine/BasicShapes/BasicShapeMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "148BBDA8356FF5AE4C7DCAA4BFE1F32051AC7CB1",
+			"Assets": [
+				"/Game/UI/Menu/Art/M_UI_Base_SettingsRotator"
+			]
+		},
+		{
+			"ShaderMapHash": "92F39BA965ECE91F3D8F836957C5B0EE81346A41",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "3CDC9CA99D13F0CD6DC6F65C4C772B55134F9FAF",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_MenuBorder_AdditiveBoost_Vertical"
+			]
+		},
+		{
+			"ShaderMapHash": "4C7356AA5BB65D8972DFF39C2893512C9A40425A",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Settings_BodyBorder"
+			]
+		},
+		{
+			"ShaderMapHash": "EB079CAAFDD0388EAB887A1C60D8A8824CC90ECF",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/LandscapeLayerUsageMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "F5D958AB43D5DBD896B126DC9124013E6DAEBCA7",
+			"Assets": [
+				"/Game/UI/Hud/Art/M_UI_Base_HealthBar"
+			]
+		},
+		{
+			"ShaderMapHash": "367290AB875F58B1BEB8C709257BAEA6D6EF24A2",
+			"Assets": [
+				"/Game/Effects/Materials/Pyro/M_Flipbook_Pyro_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "81CC6EAC1A607185351D0499DBE80084524EA6A3",
+			"Assets": [
+				"/Game/UI/Foundation/Materials/M_UI_Throbber_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "770375AFCA77699A2E4729415D736947E127A9DD",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial_VT"
+			]
+		},
+		{
+			"ShaderMapHash": "EC06B7B09CFD4F288B343334FD57F7D159CCCB79",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Settings_ProgressBar"
+			]
+		},
+		{
+			"ShaderMapHash": "1E97BEB0A680282DC3343473A074035A75B90D57",
+			"Assets": [
+				"/Engine/EngineMaterials/DefaultTextMaterialOpaque"
+			]
+		},
+		{
+			"ShaderMapHash": "9B4D03B1CDACD3AA9F93470131C05AE69D8065E4",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Default_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "385310B114AEF4BC9EF21C7241E31A8F4502430E",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_DefaultLoadingScreen"
+			]
+		},
+		{
+			"ShaderMapHash": "FC4B5EB16302EE2FAE954DD4A3209805AAE5A5AF",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "A920A1B17EE55F2935E16A82DFE355B6A47C2501",
+			"Assets": [
+				"/Game/Weapons/Spawnpad/Material/MI_InternalShapeGlow_Circle"
+			]
+		},
+		{
+			"ShaderMapHash": "F0300CB38132A7655411DBC9839D4B3400C00B5D",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/M_VolumeRenderSphereTracePP"
+			]
+		},
+		{
+			"ShaderMapHash": "0730B0B394EA817FA73186389AB3F7AB29171E83",
+			"Assets": [
+				"/Game/UI/Menu/Art/M_UI_Base_SimpleFontColor"
+			]
+		},
+		{
+			"ShaderMapHash": "D94A1AB44465FB54F4C1EE3D4C95D86BFFB75864",
+			"Assets": [
+				"/Game/Effects/Materials/Decals/M_Decal_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "64C234B4DFCFD6B40C5EAE5FFE1175B1C7EBB0BD",
+			"Assets": [
+				"/Game/Characters/Heroes/Mannequin/Materials/Instances/Manny/MI_Manny_01_Blue"
+			]
+		},
+		{
+			"ShaderMapHash": "1C951CB5E88F8AC849989C3FA8ABCFC169008A5C",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "F6D91FB59DDF99F4337812DD25ED58C3CDD9770C",
+			"Assets": [
+				"/Game/Effects/Materials/MuzzleFlash/Instances/MI_Flipbook_MuzzleFlash_Front",
+				"/Game/Effects/Materials/MuzzleFlash/Instances/MI_Flipbook_MuzzleFlash_Side"
+			]
+		},
+		{
+			"ShaderMapHash": "4FC22FB5042819ABB34F16CD0E6CE61616C430DA",
+			"Assets": [
+				"/Game/UI/Hud/Art/M_UI_Base_WeaponCard"
+			]
+		},
+		{
+			"ShaderMapHash": "4BE584B5F9B6AFC5CFC55CE9AD12533CE2516A79",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Reticles_CrossHair_Rifle"
+			]
+		},
+		{
+			"ShaderMapHash": "7E74ABB6048BD40E33DF35B6A878AC66F8E4A226",
+			"Assets": [
+				"/Engine/EditorLandscapeResources/SelectBrushMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "F0C9BEB72682BDA55D51AC1733B780CA0CF31024",
+			"Assets": [
+				"/HairStrands/Materials/HairCardsDefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "723CC4B767605AB54CD357B0D6C23AB460FEECEB",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Settings_OptionBorder"
+			]
+		},
+		{
+			"ShaderMapHash": "55DADFB76882BDFC546B4A746437035CCD25BF64",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_Stripe_Blue"
+			]
+		},
+		{
+			"ShaderMapHash": "158A95B844B2E69349648DE18F9028C27EBCEDFF",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactDataChannel"
+			]
+		},
+		{
+			"ShaderMapHash": "624004B91DB9A60FE61469839C23D6BD2817755A",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_RespawnTimer_Glow",
+				"/Game/UI/Hud/Art/MI_UI_TeamScore_BarFill_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "C3E32FB9668E6F0580EE84C1B041BE847CDB4322",
+			"Assets": [
+				"/CameraCalibrationCore/Materials/M_DefaultOddSquare",
+				"/Engine/EngineDebugMaterials/BlackUnlitMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "ECC0C8B989BEE9CF60851BC03E9FA8AE2BD27112",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "FDCD4FBACDE1AAB677D275611E3A77BCAE45EB36",
+			"Assets": [
+				"/Game/Tools/Materials/MT_DebugTool"
+			]
+		},
+		{
+			"ShaderMapHash": "4E3C58BAB2AEA83574D4A678EED35CFBC94A4D89",
+			"Assets": [
+				"/Engine/EngineMaterials/Widget3DPassThrough_Masked_OneSided"
+			]
+		},
+		{
+			"ShaderMapHash": "1EA486BBA17C0BB94F86B2872A958F0CF9DCB683",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_TeamScore_Backing"
+			]
+		},
+		{
+			"ShaderMapHash": "2FE09DBB3A7D24D8522B33C4F534A3D312865C6F",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactDataChannel"
+			]
+		},
+		{
+			"ShaderMapHash": "B1D0E7BB391EBC30D825B8F36B8D3CD5C174BABB",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_RedTeam_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "388408BCFAF947667705B4059A6C0D898919A904",
+			"Assets": [
+				"/DeformerGraph/Deformers/DG_LinearBlendSkin_Morph_Cloth_RecomputeNormals"
+			]
+		},
+		{
+			"ShaderMapHash": "BC5D1FBCF8366B4AC7BA181D382AA5378764166D",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_MenuBorder_SoftDarkBlue"
+			]
+		},
+		{
+			"ShaderMapHash": "F25A37BC892323F57A2F4A48402BF771096F0F1A",
+			"Assets": [
+				"/Game/Weapons/Generic/Materials/M_InternalShapeGlow",
+				"/Game/Weapons/Generic/Materials/MI_InternalShapeGlow_MinorPattern"
+			]
+		},
+		{
+			"ShaderMapHash": "8F366ABC56E626BE67008163643285916C719CB0",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_ElectricMovement"
+			]
+		},
+		{
+			"ShaderMapHash": "253313BD04014C0426E9D688D07DB845B1039200",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "A21EB6BEF137BF16D74EF345FF0F5AFD7DA97763",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_TileButton_Base_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "6F4FE8BE09FCBF79B79675D202B69118B9320105",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_DeathCubes"
+			]
+		},
+		{
+			"ShaderMapHash": "E36940BF662513371F2464246A16AABE02E2446C",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_LoadingSymbol_Sine_DefaultLoadingScreen"
+			]
+		},
+		{
+			"ShaderMapHash": "F604CBC0EFE8269C078ACA88A8AD9897C1BD6890",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Base_Icon_ElimFeed"
+			]
+		},
+		{
+			"ShaderMapHash": "CD0885C175083AD527FCA8A84E79089B92C527B2",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_CreditsLogo",
+				"/Game/UI/Menu/Art/MI_UI_Logo_SoftGlow"
+			]
+		},
+		{
+			"ShaderMapHash": "D2C508C35A6BFB787B1F226A132BE3F54738F917",
+			"Assets": [
+				"/Paper2D/OpaqueUnlitSpriteMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "B89D3AC38B3CAA90EFBCA50EF8B318AB9A6618EA",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "6CD621C402F6D4EBD0B70437ACE6257EBBCC51A1",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_MenuButton_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "02E0B0C49DC1D4DBDD1D4011E14040FDD25DA873",
+			"Assets": [
+				"/MovieRenderPipeline/Materials/MovieRenderQueue_MotionVectors"
+			]
+		},
+		{
+			"ShaderMapHash": "817937C6BE8A9D04F2396B88059654701931E934",
+			"Assets": [
+				"/Game/Weapons/Generic/Materials/M_Weapon",
+				"/Game/Weapons/Rifle/Materials/M_Weapon"
+			]
+		},
+		{
+			"ShaderMapHash": "676864C6EF8A7608B6E10F2CE9821A4B862217B5",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_BlueTeam_HealthBar"
+			]
+		},
+		{
+			"ShaderMapHash": "0091C9C66DFA596F42BAFECDB4291CBE6C88C646",
+			"Assets": [
+				"/Engine/VREditor/TransformGizmo/Main"
+			]
+		},
+		{
+			"ShaderMapHash": "9D08E2C7C1666D84C5EF1924D4DF6E7FA049766C",
+			"Assets": [
+				"/Game/UI/Menu/Art/M_UI_Base_TeamLogo"
+			]
+		},
+		{
+			"ShaderMapHash": "36E975C9A3A52C29253758EEABE078957D8CA0A9",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_MenuButton_Base_Ring",
+				"/Game/UI/Menu/Art/MI_UI_Settings_EntryBorder",
+				"/Game/UI/Menu/Art/MI_UI_Settings_EnumBorder",
+				"/Game/UI/Menu/Art/MI_UI_TabButton_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "80E7ABC9AF38C6B296F5FD5C34863240B1B93712",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_HealthBar_BarBorder"
+			]
+		},
+		{
+			"ShaderMapHash": "469CEDC99C763600E26EF7A4E6DB1F849D7D94B5",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_DeathCubes"
+			]
+		},
+		{
+			"ShaderMapHash": "B19A54CB880D054AF3B95920360F1DD80440A546",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_BlueTeam_ScoreCounter"
+			]
+		},
+		{
+			"ShaderMapHash": "6F14C4CBFFE689118CCAA08A3B82411B869B4147",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "6A51F2CCAB9AFE22E1534DD88BE3D16EBCA3A6E2",
+			"Assets": [
+				"/Game/Effects/Materials/BlastGraphics/M_ParticleBlastDisc"
+			]
+		},
+		{
+			"ShaderMapHash": "54F880D023577664D9FD6107FDA59828FC4D611A",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImactSparksCharacter"
+			]
+		},
+		{
+			"ShaderMapHash": "3E3AC6D08D5F37196D711E535CAB5C66B6C784F9",
+			"Assets": [
+				"/Game/Effects/Materials/PickUp/M_Pad_Beam"
+			]
+		},
+		{
+			"ShaderMapHash": "5DDDCAD0E4553D29F295374BF8CF111353AF950D",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactGlass"
+			]
+		},
+		{
+			"ShaderMapHash": "71DB64D1A2D18DE7CC26841CC8BFEFADCC1A12BB",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_WallPortal"
+			]
+		},
+		{
+			"ShaderMapHash": "66F017D3ADFD5CAB562569C558A9E596536DD077",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "AF301AD336911B810328C1D1DB61C1E6CE73929A",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Unlit_Mask"
+			]
+		},
+		{
+			"ShaderMapHash": "879CA2D3D8C1ACB91633F42F33D54D9EF730F41F",
+			"Assets": [
+				"/Game/Effects/Camera/Damage/Materials/M_ScreenDamageParticlesBlurry"
+			]
+		},
+		{
+			"ShaderMapHash": "AC6D0DD6CEF9D90E51AB75EAD6426AA7D74041FF",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_RespawnTimer_SoftGlow"
+			]
+		},
+		{
+			"ShaderMapHash": "7E8786D6C84BF3D991164B60E82AFCACB3242446",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_BrowserMessageBorder",
+				"/Game/UI/Menu/Art/MI_UI_ScrollBar_Track",
+				"/Game/UI/Menu/Art/MI_UI_SessionButton_EmptyEntry",
+				"/Game/UI/Menu/Art/MI_UI_SessionButton_PingBorder",
+				"/Game/UI/Menu/Art/MI_UI_WaitingMessageBorder"
+			]
+		},
+		{
+			"ShaderMapHash": "C013C6D6F676B7E1E0DD93865F2B52A5B8D9E280",
+			"Assets": [
+				"/Engine/EngineMaterials/WorldGridMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "7E2F02D802558711A62BAA3F240E03B1198A211F",
+			"Assets": [
+				"/Game/UI/Menu/Art/M_UI_Base_LoadingSymbol"
+			]
+		},
+		{
+			"ShaderMapHash": "54BE43D80B7F965AA955F674384167D46EED293A",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowTwoSidedVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "A5CD6DD81F92D5EFDB493313519222253A260E6A",
+			"Assets": [
+				"/Game/Effects/Materials/Pyro/Instances/MI_Flipbook_Pyro_Diffuse_MuzzleFlashSmoke"
+			]
+		},
+		{
+			"ShaderMapHash": "81C87CDA03211FDC5360C5402EF52FC5A5F77283",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/VertexColorViewMode_BlueOnly"
+			]
+		},
+		{
+			"ShaderMapHash": "E613CDDA5E193D12FF8AA95757E59EA8C442C340",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactConcrete"
+			]
+		},
+		{
+			"ShaderMapHash": "F713D0DBA781EBBD9BE5878916BD7F004CBAE33C",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_MenuBorder_Ring",
+				"/Game/UI/Menu/Art/MI_UI_ScrollBar_Base",
+				"/Game/UI/Menu/Art/MI_UI_SessionButton_SettingBorder",
+				"/Game/UI/Menu/Art/MI_UI_Teams_HealthBarBacking",
+				"/Game/UI/Menu/Art/MI_UI_Teams_LogoBorder"
+			]
+		},
+		{
+			"ShaderMapHash": "118754DCA9B524DDCB872338BF3DED2F6E48C507",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_DeathCubes"
+			]
+		},
+		{
+			"ShaderMapHash": "DFECA5DC5E004AFAFB80D25E5FD2228DEDE9BABD",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/VertexColorViewMode_GreenOnly"
+			]
+		},
+		{
+			"ShaderMapHash": "A0FA85DDB0C7910D32BC929555ED23111058EC1B",
+			"Assets": [
+				"/Engine/EngineMaterials/FlattenMaterial_WS_Normal_VT"
+			]
+		},
+		{
+			"ShaderMapHash": "7C05F4DD9F5E9FDD79C6D05FB4A845CEF2987CF6",
+			"Assets": [
+				"/Game/Effects/Materials/Tracers/M_TracerSmoke_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "6C833FDE30E51428BB06E217933BAE2A60FC2BF5",
+			"Assets": [
+				"/Game/Effects/Materials/Pyro/Instances/MI_Flipbook_Pyro_Diffuse_ImpactSmoke"
+			]
+		},
+		{
+			"ShaderMapHash": "89D813DF71C07C6CF830BFA71EFE6AC49F3CBDB2",
+			"Assets": [
+				"/Game/Effects/Materials/Decals/Instances/MI_Decal_Concrete"
+			]
+		},
+		{
+			"ShaderMapHash": "AEB667DF014E4F05A00B928A24FD57E6254FBF76",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_QuickBar_Border_Square"
+			]
+		},
+		{
+			"ShaderMapHash": "BC61D5E004D067D1C9E31ED276FB5442EF17E6D4",
+			"Assets": [
+				"/Game/System/FrontEnd/T_UI_BackdropPlaceholder_Mat"
+			]
+		},
+		{
+			"ShaderMapHash": "860FEAE09F0B6C972FFE4635DDE13FC3A2CBD2F2",
+			"Assets": [
+				"/ControlRig/M_Manip"
+			]
+		},
+		{
+			"ShaderMapHash": "AFB7B3E1DA9E8D9B8708267B84C97BE9658AA53E",
+			"Assets": [
+				"/Game/Effects/Materials/PickUp/M_GunPad_Trails"
+			]
+		},
+		{
+			"ShaderMapHash": "E1D40AE2D5F06CA18053BEA6B077B60C78F723AA",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_SimpleSpinner"
+			]
+		},
+		{
+			"ShaderMapHash": "487BA9E21A56C2D031EFDB215D67BB43CBD479F3",
+			"Assets": [
+				"/Game/Effects/Particles/Impacts/NS_ImpactConcrete"
+			]
+		},
+		{
+			"ShaderMapHash": "844D24E339B475A7AB2509F98A3462A7FAA8DE8F",
+			"Assets": [
+				"/Game/Effects/Materials/PickUp/M_Pad_Graphics_Diffus_Core"
+			]
+		},
+		{
+			"ShaderMapHash": "E7D336E494E342C84541AF7C3F0EDF502944C080",
+			"Assets": [
+				"/Game/Characters/Heroes/M_SimpleHeroPawn"
+			]
+		},
+		{
+			"ShaderMapHash": "60E98AE41F9ED729FE1DA96EC1523D5891E330C4",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Settings_ArrowIcon",
+				"/Game/UI/Menu/Art/MI_UI_Settings_ResetArrow"
+			]
+		},
+		{
+			"ShaderMapHash": "E19055E517AA16A4FBAD1D892072DD59275EB43B",
+			"Assets": [
+				"/Game/Effects/Camera/Damage/Materials/M_ScreenDamageParticles"
+			]
+		},
+		{
+			"ShaderMapHash": "32D860E5654AF59A57F36E896EE437DAF4585B2C",
+			"Assets": [
+				"/Game/UI/Foundation/Materials/BlueButton/Button_Base_Blue",
+				"/Game/UI/Foundation/Materials/MI_UI_Button_Base"
+			]
+		},
+		{
+			"ShaderMapHash": "71FABBE78929EBDC9755FB67DF1559E608508A8D",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_UE5Logo_Small"
+			]
+		},
+		{
+			"ShaderMapHash": "5CDD95E8214AA6E02D18231A88EA3376381513BD",
+			"Assets": [
+				"/HairStrands/Materials/HairDefaultMaterial",
+				"/HairStrands/Materials/HairMeshesDefaultMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "D1AAF0E8CB8E5E7523539BFD0EEC24F40CBC1793",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "69D539EAA22AABFAC981EE0FDDC7FE2F47F33098",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_Sheen_Mask_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "853AF6EA1DA918563ABE43F4893E270ACE341D4F",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/DebugEditorMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "10D70EED019C48CC9936F6A4F4AA5F97328D0494",
+			"Assets": [
+				"/ControlRig/Controls/ControlRigGizmoMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "6A6401EEEE5112F10EBA4094562AF7CC0553250A",
+			"Assets": [
+				"/Game/Effects/Particles/Environmental/NS_CharacterPortalDissolve"
+			]
+		},
+		{
+			"ShaderMapHash": "9C8CE4EE123C7437DDC4F7299D7B310C601EF4D0",
+			"Assets": [
+				"/Game/Effects/Materials/Sparks/Instances/MI_Sparks_Dust"
+			]
+		},
+		{
+			"ShaderMapHash": "A39409EFC6ECC1DFB2FEBC49035F515C06334F04",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Accolade_Shadow",
+				"/Game/UI/Hud/Art/MI_UI_ElimFeed_Shadow",
+				"/Game/UI/Menu/Art/MI_UI_Teams_NameplateShadow"
+			]
+		},
+		{
+			"ShaderMapHash": "4FBF72F18D1AA7ED8CAFBAB48A5E5BC27B7945C0",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Dash_BarGlow_Boost"
+			]
+		},
+		{
+			"ShaderMapHash": "8842A4F1DB8ED8D432420EA1A70ED6D9883B88A8",
+			"Assets": [
+				"/Game/UI/Foundation/Materials/M_UI_RadialProgress"
+			]
+		},
+		{
+			"ShaderMapHash": "8E3606F2A57A10461726705075FB6D748282452F",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/M_SimpleUnlitTranslucent"
+			]
+		},
+		{
+			"ShaderMapHash": "936960F201E64F91791ECC8037230CC03A033A7E",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_ControlRing_Burst"
+			]
+		},
+		{
+			"ShaderMapHash": "655774F2A1890D59F95ACE1EFB62137D7AE0B087",
+			"Assets": [
+				"/Game/UI/Menu/Art/M_UI_Base_TileArt"
+			]
+		},
+		{
+			"ShaderMapHash": "C8A407F31BCAD599DF634C6C194417987DE2A1DC",
+			"Assets": [
+				"/Game/Effects/Materials/PickUp/Instances/M_GunPickup_RingMeshNoFade"
+			]
+		},
+		{
+			"ShaderMapHash": "485CBDF3A9E814C7CC2168A54976ECADE7E21DC9",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Settings_Menu"
+			]
+		},
+		{
+			"ShaderMapHash": "E01813F5980452B327E904FF74732FEBFCD30054",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Teams_BlueTeam_Glow"
+			]
+		},
+		{
+			"ShaderMapHash": "1E6CC9F62457DED88FFB2F84E3AE7902A3CAB8E5",
+			"Assets": [
+				"/Game/Effects/Materials/Meshes/M_BasicBulletCasing"
+			]
+		},
+		{
+			"ShaderMapHash": "1A124DF772085CEEEFDC74B38749D29F6494FC54",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_SpecularGlossiness_Opaque_DS"
+			]
+		},
+		{
+			"ShaderMapHash": "B32A53F72BA0606509CE7EAD9F235CB4A68D9B82",
+			"Assets": [
+				"/Game/Effects/Materials/Dash/M_launchpadRibbon"
+			]
+		},
+		{
+			"ShaderMapHash": "DCA95FF7CC2CD67D3AB1BFD50DC9857E50972955",
+			"Assets": [
+				"/Game/Weapons/Spawnpad/Material/M_MetalChroma_LaunchPad"
+			]
+		},
+		{
+			"ShaderMapHash": "91B019F811AF2C2F3DFE6ECCB8E684FA66259A2A",
+			"Assets": [
+				"/Engine/EditorMaterials/PhAT_UnselectedMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "97E1DFF911F6DB138EB7727F8D9063626A6EA812",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_ElimFeed_NameGlow",
+				"/Game/UI/Menu/Art/MI_UI_Teams_NameplateGlow"
+			]
+		},
+		{
+			"ShaderMapHash": "4A7B10FA4E2DD8A0F7D649D0434B8A629DCB8653",
+			"Assets": [
+				"/Game/Characters/Mannequins/Materials/M_Mannequin"
+			]
+		},
+		{
+			"ShaderMapHash": "593D42FBF11D23C988013E42BB053FEFCAE05821",
+			"Assets": [
+				"/SpeedTreeImporter/SpeedTree9/SpeedTreeMaster"
+			]
+		},
+		{
+			"ShaderMapHash": "D92FC0FBA0B9A51B91A21D3B5FF5566FF6E0AB49",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_LoadingSoftShadow",
+				"/Game/UI/Menu/Art/MI_UI_Logo_SoftShadow"
+			]
+		},
+		{
+			"ShaderMapHash": "8CDEEBFB84A854422DE090B6317170F6E6C2632F",
+			"Assets": [
+				"/InterchangeAssets/gltf/MaterialInstances/MI_ClearCoat_Blend"
+			]
+		},
+		{
+			"ShaderMapHash": "CBD946FCF00BD2FE21B0297AEAC8C8830C990BE7",
+			"Assets": [
+				"/Game/UI/Menu/Art/MI_UI_Logo_Glow_DefaultLoadingScreen"
+			]
+		},
+		{
+			"ShaderMapHash": "4D58ECFCE889EC2EA5FD60DABAA938F62FFE6F49",
+			"Assets": [
+				"/Engine/EditorMaterials/Dataflow/DataflowTwoSidedVertexMaterial"
+			]
+		},
+		{
+			"ShaderMapHash": "CACA2EFE5486C15488F1BFFEB03FB2BF556BCA04",
+			"Assets": [
+				"/Engine/EngineMaterials/M_InvalidLightmapSettings"
+			]
+		},
+		{
+			"ShaderMapHash": "B87F6CFEFBD99995B417ED2777A10110F0A93CDC",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Reticles_TargetDot_Single"
+			]
+		},
+		{
+			"ShaderMapHash": "CFA4BDFE8AE5E5CF3E3D7FF4ED2A9DF0A2EFC0F4",
+			"Assets": [
+				"/Game/Effects/Materials/Tracers/Instances/MI_TracerSmoke_Default"
+			]
+		},
+		{
+			"ShaderMapHash": "3D19C0FF329A85DF5107E7F6FA2AF1E6E05F9EDA",
+			"Assets": [
+				"/Game/UI/Hud/Art/MI_UI_Reticles_CrossHair_Shotgun",
+				"/Game/UI/Menu/Art/MI_UI_SafezoneAdjustors"
+			]
+		}
+	]
+}

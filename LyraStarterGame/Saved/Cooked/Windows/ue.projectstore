@@ -1,0 +1,14 @@
+{
+	"zenserver":
+	{
+		"islocalhost": true,
+		"hostname": "[::1]",
+		"remotehostnames": [
+			"193.60.167.178",
+			"hostname://MC13491.uad.ac.uk"
+		],
+		"hostport": 8558,
+		"projectid": "LyraStarterGame.4ea5b5d6",
+		"oplogid": "Windows"
+	}
+}

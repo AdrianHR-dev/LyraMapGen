@@ -1,0 +1,110 @@
+{
+	"AssetInfoVersion": 2,
+	"ShaderCodeToAssets": [
+		{
+			"ShaderMapHash": "D0F67E00080E22E797D0C2500118B13759D7DFB9",
+			"Assets": [
+				"/ShooterCore/Effects/Material/M_WeaponSpawnTimerIndicator"
+			]
+		},
+		{
+			"ShaderMapHash": "C7825604A70A95A5090E8E608DAB17AC9FFF0015",
+			"Assets": [
+				"/ShooterCore/Effects/Material/M_Launcher",
+				"/ShooterCore/Effects/Material/MT_CP_Bar"
+			]
+		},
+		{
+			"ShaderMapHash": "B135CD07A11AB4658C7D0768A39B60B036EEDB94",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_GlassEdge"
+			]
+		},
+		{
+			"ShaderMapHash": "9DAD320E901BB47BABF87DC671A98A17002142E9",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_Tile"
+			]
+		},
+		{
+			"ShaderMapHash": "F643753765A7EAE819375EA657CAF8B9C495A524",
+			"Assets": [
+				"/LyraExampleContent/Materials/MI_tintedGlassTile_Y"
+			]
+		},
+		{
+			"ShaderMapHash": "6096D03807BB169C5D040694E6ECE1D22459F71F",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_Glass_Panels_NM"
+			]
+		},
+		{
+			"ShaderMapHash": "8216794FA51BC327CD3D8F15646A262B8EC2839A",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_Glass_Tile"
+			]
+		},
+		{
+			"ShaderMapHash": "CA0BE75BC54D7343AD5D11EE22DF3DDF470601E7",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_Metal"
+			]
+		},
+		{
+			"ShaderMapHash": "3DE75071FA393E4B483FEC29F4BDD7685B7A77F2",
+			"Assets": [
+				"/LyraExampleContent/Materials/MI_MS_Blue_1",
+				"/LyraExampleContent/Materials/MI_MS_Orange_1",
+				"/LyraExampleContent/Materials/MI_MS_Surface_7",
+				"/LyraExampleContent/Materials/MI_MS_Surface_Wall_1",
+				"/LyraExampleContent/MSPresets/M_MS_Surface_Material/M_MS_Surface_Material_TriPlanar"
+			]
+		},
+		{
+			"ShaderMapHash": "36414A8F330AD1DF5D1B7F1846B938536ACE7123",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_GlassA"
+			]
+		},
+		{
+			"ShaderMapHash": "5901989B28EC3826CD6340B7BBAB1CB017CE000B",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_GlassTinted"
+			]
+		},
+		{
+			"ShaderMapHash": "9FADD7A8960770853D1F4A129AB5A34B1932110B",
+			"Assets": [
+				"/ShooterMaps/Maps/L_FiringRange_WP/_Generated_/ADEUQ1CENBISC4XSIVQ6WT8DM"
+			]
+		},
+		{
+			"ShaderMapHash": "F0C306AD2C5C4387FAF90A4891E2476B6CED946F",
+			"Assets": [
+				"/LyraExampleContent/Materials/MI_Glass_Tile1"
+			]
+		},
+		{
+			"ShaderMapHash": "E3E213B1A34FCC0A823B5B8D1A120F1FE69DEDA5",
+			"Assets": [
+				"/LyraExampleContent/Materials/M_GlassB"
+			]
+		},
+		{
+			"ShaderMapHash": "99FA15BDFE240701AC1BB577CEDF06C68FE29C2C",
+			"Assets": [
+				"/Engine/EngineDebugMaterials/DebugMeshMaterial",
+				"/ShooterCore/Effects/Material/MT_ControlPoint"
+			]
+		},
+		{
+			"ShaderMapHash": "454DFFF93EBFD855EADA281641289A592D10E93D",
+			"Assets": [
+				"/LyraExampleContent/Materials/MI_MS_Surface_4",
+				"/LyraExampleContent/Materials/MI_MS_Surface_8",
+				"/LyraExampleContent/Materials/MI_MS_Surface_Wall_2",
+				"/LyraExampleContent/MSPresets/M_MS_Surface_Material/MI_SurfaceGridBase"
+			]
+		}
+	]
+}

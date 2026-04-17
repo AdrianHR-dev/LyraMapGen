@@ -1,0 +1,957 @@
+FSerializedShaderArchive
+{
+	ShaderMapHashes
+	{
+		51AC8298E55A120CD7AD8B98CA6D4F0A818D11F7
+		26F90361D175CD8AC093A18DE3777AD2AB0A0B9D
+		94D6643A09C427E558A833F0062E04DB5F3D2714
+		7DB41E0FB1561B1E20982B6C5B04BB33DD95BDCC
+		85DC966BEA948A39C059C0D9F549F7EBE25B64C0
+		AC1CB88A6A392B47E3E5466B5C71F18562F70C5A
+		5ED63BEBC06AF74F319DD53B611557355FF43315
+		D0090431746F379B21FBB45E59DA587E83B6DB83
+		202E03A8BE06B3B3B7CCC43C7F9F93D6EA56074F
+		46C3DEC8D4487CB10BAE641751414F1D3AF4401B
+		6872BEF8AE41A8AF6D5D8543C629E091D05716D6
+		55734EA01F965225BB2CD2CD11E0ACEA885C057E
+		6B70F32A206E67BCFE07925574E9DF14859ACA6D
+		6B26E1A6BE1EA2722389FAE78C60793F3248DD38
+		9416E9742D53744B74CCDD4BF14574CB26669660
+		7B6573ACECF77EEB8304DB82A551F8509C77408C
+	}
+	ShaderHashes
+	{
+		837D91D0E7BEB1D29972A6CD289CF4089339FD28
+		A02CB75BED1EFC67B58B1609C2D1D92B500D9EA8
+		AC458E4B02AB0CB29D5641ABF23FB8AB9E6B82AA
+		F3E425314869F7B5A82C04947D30BE34319C3EC3
+		FEDB7C1CB6022E329919CE0BE233C3CAACA8EC4D
+		AC59168E2DD86ECE336D56DF5D7EA4E92B28B3CB
+		AD794E8D14D55A056E91E71C14968E903BAA63B2
+		94440E37689A09DBDDBE6A146BC3D67B359F5409
+		01ED4734D8CD1316F37184019AAA7BC8BA3A4CE8
+		095981F4DA94B88EF723C990D1E82FE1BFA14F01
+		0D3929100A4F1D5E1BC24D14615487E577CCD1A3
+		8ED1111E9FE6C874A006A1D44B295DC4B9A4E0B0
+		ECE1B1312BABBBD7316C2899CB40A2AF31AC7A06
+		3B97473A7218A2E7A09EBBE1D0B0E52F847DEF49
+		86C0FF6587316FF0D556C74BAD033F72F7F7EE6C
+		AD55025A4266116D38979D3BE099AFD624F04625
+		B3B240980759F9EB4636456DE1595EBDBD8CCD22
+		FF4E7EBAE4153BFD0E11E25390874B7824FAEE7F
+		0D32EEBEA4D7DD8C8AEFF5E72E60B2B0862843D4
+		24D0F486384753581C9B825526698754E2C210FA
+		5CD84DF960342BB5C3E395B184907D5912CA1D7A
+		8102AC2E27AE5549027E765BC09F585A08F1B660
+		AEC2A81E6425D2542CA2B9FF034F9B693CBD1826
+		FB57BF1F421610365A64D65153C4D2B71F3EFC7F
+		7B9897781DF94D056571A519ECB92CDCD55EEA68
+		AB41F0237A1C993D68EAAAF079260BA4ED4FDDA6
+		D88F215E12C062442ACE864DCBCC056F95776EB5
+		F04892BEE58754F313D9BB34767A76B5CDB35BDE
+		0C14A831733BE7E5BDC9A96767290B9726DC3BED
+		482C3167F3DF3F2811F0806193EE6D0CDDD05323
+		502C04E62B4540BC0EEAFCBD8903DE903C4207C8
+		59BDE709EB73B82EBD7CAC258E06229F23A25EE0
+		8ACEB214BD3CDA4C7E2988D88AC0974821D23784
+		95810437FB775A986C183FC294EA4261D30DC49C
+		B7F53E91737166225D3EDE4FE357CF847B2731DB
+		C5EC725758AE64FC9DD24E20180DB4EE449314B5
+		C7369B01008FB631B1BB2E87F9A50EDF0E64DED0
+		7617D0952A01706A4932EF1F61715EA92D30AF9F
+		C5C576A66B0A6271EF3947B77AAD3AD96E9E523F
+		0C9B5539BE9277C55DAC2842EDE003732F028C75
+		3734E7F069365A6ED52F4220B44735E0D2375ADD
+		037E41FF19CDEB91D631B3A06A3B37C65C697A90
+		0FA06C830B1962D70E92936F0FCE05C923305B21
+		1182974D59C94438C0861872960E8D02F1B5D3DB
+		260FE3729BF6E489916AB14916DD02524D915936
+		298CC71F5256016917C004973CE58E005E6A85C4
+		56365081520A73E51D99044B6FCDA3F2C622BEB5
+		568929E37CDF71873169623D40238F93D6F9AB46
+		67316E086031112D5FE9A192619F8C2BDDA0390A
+		838B1F4BA3BF58842F8A2D5BA44D5C5AB7E37452
+		871D2143C332E049CE41C26E5BBDEFAFC9B53370
+		B4B02A681BED77B7EBCD01FB22D4106705356C88
+		B607C1310BEC7E5F6849A1259614EA49CD266514
+		BB30AB97F87FC320FCBCE7FE833267596EFDC358
+		BEBA1C1981F217E2B59CA42876B6CF5D758EA9FD
+		DA413730C020F5DB745C96085844A6890681FC8A
+		F429C7DEE75524DF40602F44A46298743869CAD3
+		0805A43E15A4CB75A9F104D34C999342F09ABABF
+		1CF2C1332417F2390BB8AF2746C27A72B9CC0F75
+		37FF44F79634177151BC66BC9251DB96B19734A1
+		39D1C8EE19F011A297F3B6A7816DE35EB1C53514
+		82203BF5FD81EFFBF986E41E89C06B8AEAF20212
+		E08E291D8A835A5C6CA69E00DF6AB2027DE6B5DE
+		2BBCB4E2BAAD4D31F3B4664B3A698D80D68727FF
+		34E801E7F64BC7CA24A1BDA6BF5108F04A40A30B
+		37E94589402F37C5452BD0A3B4CD00B27484833A
+		4C7F87A76888AECE18D2C8290F642E9F95EB5115
+		B3C86F5DD43803C9CBA5A15CE08227F1A31A4E4F
+		C8496410BBC2D218D70E8125FBF6BF91EB8BE20C
+		F543E3EC126F6503BA2818396922AE5429050D10
+		16AC8EB7264B54713CEF1AF9889122C676048E1E
+		6B2495BF45C7160C4D97638DE590D291E1267A24
+		C10017120974CF8D6F5F56357444DA35FA572185
+		D62E1720D2A9BCEFBAF63FB66F3DEF583ADD0818
+		0C55187518BB82910788A3A543E7139EB71CFC2B
+		20F0E2EC9EE93C28176465762185EDC0289C82C9
+		2680D39D1B73927F3747CB2582D88E6FA9F43CC9
+		67157E2905C408E2303FB8439D84ED4C398E4ED6
+		E593B4E3AFBCE32EFFBB3AC09D1620257061E1FC
+	}
+	ShaderMapEntries
+	{
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 0
+			NumShaders : 5
+			FirstPreloadIndex : 0
+			NumPreloadEntries : 1
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 5
+			NumShaders : 5
+			FirstPreloadIndex : 1
+			NumPreloadEntries : 2
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 10
+			NumShaders : 2
+			FirstPreloadIndex : 3
+			NumPreloadEntries : 2
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 12
+			NumShaders : 5
+			FirstPreloadIndex : 5
+			NumPreloadEntries : 1
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 17
+			NumShaders : 5
+			FirstPreloadIndex : 6
+			NumPreloadEntries : 1
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 22
+			NumShaders : 6
+			FirstPreloadIndex : 7
+			NumPreloadEntries : 1
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 28
+			NumShaders : 7
+			FirstPreloadIndex : 8
+			NumPreloadEntries : 3
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 35
+			NumShaders : 9
+			FirstPreloadIndex : 11
+			NumPreloadEntries : 1
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 44
+			NumShaders : 5
+			FirstPreloadIndex : 12
+			NumPreloadEntries : 3
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 49
+			NumShaders : 5
+			FirstPreloadIndex : 15
+			NumPreloadEntries : 3
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 54
+			NumShaders : 16
+			FirstPreloadIndex : 18
+			NumPreloadEntries : 1
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 70
+			NumShaders : 7
+			FirstPreloadIndex : 19
+			NumPreloadEntries : 2
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 77
+			NumShaders : 7
+			FirstPreloadIndex : 21
+			NumPreloadEntries : 1
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 84
+			NumShaders : 7
+			FirstPreloadIndex : 22
+			NumPreloadEntries : 4
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 91
+			NumShaders : 6
+			FirstPreloadIndex : 26
+			NumPreloadEntries : 4
+		}
+		FShaderMapEntry
+		{
+			ShaderIndicesOffset : 97
+			NumShaders : 6
+			FirstPreloadIndex : 30
+			NumPreloadEntries : 2
+		}
+	}
+	ShaderEntries
+	{
+		FShaderCodeEntry
+		{
+			Offset : 0
+			Size : 2580
+			UncompressedSize : 7703
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 2580
+			Size : 2838
+			UncompressedSize : 8655
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 5418
+			Size : 3160
+			UncompressedSize : 9880
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 8578
+			Size : 1974
+			UncompressedSize : 4933
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 10552
+			Size : 2634
+			UncompressedSize : 7122
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 13186
+			Size : 4220
+			UncompressedSize : 14885
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 17406
+			Size : 4155
+			UncompressedSize : 16110
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 21561
+			Size : 1313
+			UncompressedSize : 3161
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 22874
+			Size : 12911
+			UncompressedSize : 64133
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 35785
+			Size : 13141
+			UncompressedSize : 65426
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 48926
+			Size : 2226
+			UncompressedSize : 11464
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 51152
+			Size : 4047
+			UncompressedSize : 11779
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 55199
+			Size : 1961
+			UncompressedSize : 4832
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 57160
+			Size : 2227
+			UncompressedSize : 11440
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 59387
+			Size : 13556
+			UncompressedSize : 68334
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 72943
+			Size : 13301
+			UncompressedSize : 67041
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 86244
+			Size : 1906
+			UncompressedSize : 4649
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 88150
+			Size : 4000
+			UncompressedSize : 11600
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 92150
+			Size : 2769
+			UncompressedSize : 7707
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 94919
+			Size : 2771
+			UncompressedSize : 6902
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 97690
+			Size : 2927
+			UncompressedSize : 8127
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 100617
+			Size : 2713
+			UncompressedSize : 7653
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 103330
+			Size : 2311
+			UncompressedSize : 5865
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 105641
+			Size : 2593
+			UncompressedSize : 6482
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 108234
+			Size : 1941
+			UncompressedSize : 4725
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 110175
+			Size : 13084
+			UncompressedSize : 66422
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 123259
+			Size : 1605
+			UncompressedSize : 4364
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 124864
+			Size : 12965
+			UncompressedSize : 65137
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 137829
+			Size : 2730
+			UncompressedSize : 7565
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 140559
+			Size : 2639
+			UncompressedSize : 7273
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 143198
+			Size : 2480
+			UncompressedSize : 6820
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 145678
+			Size : 2462
+			UncompressedSize : 6048
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 148140
+			Size : 2092
+			UncompressedSize : 5234
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 150232
+			Size : 2266
+			UncompressedSize : 5615
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 152498
+			Size : 2930
+			UncompressedSize : 8356
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 155428
+			Size : 1982
+			UncompressedSize : 4960
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 157410
+			Size : 259
+			UncompressedSize : 445
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 157669
+			Size : 11626
+			UncompressedSize : 58645
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 169295
+			Size : 12582
+			UncompressedSize : 59930
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 181877
+			Size : 11623
+			UncompressedSize : 58645
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 193500
+			Size : 12582
+			UncompressedSize : 59930
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 206082
+			Size : 1397
+			UncompressedSize : 3379
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 207479
+			Size : 895
+			UncompressedSize : 2195
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 208374
+			Size : 2369
+			UncompressedSize : 6046
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 210743
+			Size : 2840
+			UncompressedSize : 8280
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 213583
+			Size : 2297
+			UncompressedSize : 5702
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 215880
+			Size : 2059
+			UncompressedSize : 5192
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 217939
+			Size : 2689
+			UncompressedSize : 7055
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 220628
+			Size : 894
+			UncompressedSize : 2155
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 221522
+			Size : 1562
+			UncompressedSize : 3756
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 223084
+			Size : 1711
+			UncompressedSize : 4057
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 224795
+			Size : 2226
+			UncompressedSize : 5343
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 227021
+			Size : 2043
+			UncompressedSize : 5116
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 229064
+			Size : 892
+			UncompressedSize : 2171
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 229956
+			Size : 1027
+			UncompressedSize : 2401
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 230983
+			Size : 2820
+			UncompressedSize : 8258
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 233803
+			Size : 972
+			UncompressedSize : 2316
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 234775
+			Size : 2733
+			UncompressedSize : 7985
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 237508
+			Size : 2304
+			UncompressedSize : 5599
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 239812
+			Size : 1994
+			UncompressedSize : 5009
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 241806
+			Size : 300
+			UncompressedSize : 490
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 242106
+			Size : 2647
+			UncompressedSize : 6824
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 244753
+			Size : 812
+			UncompressedSize : 1568
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 245565
+			Size : 13417
+			UncompressedSize : 67917
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 258982
+			Size : 2241
+			UncompressedSize : 11488
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 261223
+			Size : 13247
+			UncompressedSize : 66680
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 274470
+			Size : 322
+			UncompressedSize : 538
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 274792
+			Size : 2077
+			UncompressedSize : 5268
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 276869
+			Size : 1992
+			UncompressedSize : 4908
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 278861
+			Size : 4076
+			UncompressedSize : 11855
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 282937
+			Size : 13519
+			UncompressedSize : 64126
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 296456
+			Size : 13337
+			UncompressedSize : 63064
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 309793
+			Size : 1123
+			UncompressedSize : 2550
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 310916
+			Size : 1806
+			UncompressedSize : 4376
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 312722
+			Size : 2398
+			UncompressedSize : 5835
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 315120
+			Size : 2577
+			UncompressedSize : 7060
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 317697
+			Size : 2593
+			UncompressedSize : 7185
+			Frequency : 0
+		}
+		FShaderCodeEntry
+		{
+			Offset : 320290
+			Size : 2569
+			UncompressedSize : 6640
+			Frequency : 3
+		}
+		FShaderCodeEntry
+		{
+			Offset : 322859
+			Size : 2212
+			UncompressedSize : 5415
+			Frequency : 3
+		}
+	}
+	PreloadEntries
+	{
+		FFileCachePreloadEntry
+		{
+			Offset : 0
+			Size : 13186
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 0
+			Size : 2580
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 8578
+			Size : 12983
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 8578
+			Size : 1974
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 21561
+			Size : 1313
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 22874
+			Size : 34286
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 57160
+			Size : 34990
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 92150
+			Size : 16084
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 57160
+			Size : 2227
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 86244
+			Size : 5906
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 108234
+			Size : 29595
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 137829
+			Size : 19840
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 57160
+			Size : 2227
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 86244
+			Size : 5906
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 157669
+			Size : 24208
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 57160
+			Size : 2227
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 86244
+			Size : 5906
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 181877
+			Size : 24205
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 206082
+			Size : 28693
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 8578
+			Size : 1974
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 234775
+			Size : 10790
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 245565
+			Size : 37372
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 57160
+			Size : 2227
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 86244
+			Size : 5906
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 108234
+			Size : 1941
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 282937
+			Size : 27979
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 57160
+			Size : 2227
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 86244
+			Size : 5906
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 239812
+			Size : 2294
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 310916
+			Size : 1806
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 8578
+			Size : 1974
+		}
+		FFileCachePreloadEntry
+		{
+			Offset : 312722
+			Size : 12349
+		}
+	}
+	ShaderIndices
+	{
+		0, 1, 2, 3, 4
+		0, 5, 6, 3, 4
+		7, 3
+		8, 9, 10, 11, 12
+		13, 14, 15, 16, 17
+		18, 19, 20, 21, 22, 23
+		13, 24, 25, 16, 26, 27, 17
+		28, 29, 30, 31, 32, 33, 34, 35, 36
+		13, 37, 16, 38, 17
+		39, 40, 13, 16, 17
+		41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56
+		57, 58, 59, 60, 61, 62, 3
+		63, 64, 65, 66, 67, 68, 69
+		70, 13, 71, 24, 16, 72, 17
+		59, 60, 13, 16, 73, 17
+		74, 75, 76, 77, 78, 3
+	}
+}

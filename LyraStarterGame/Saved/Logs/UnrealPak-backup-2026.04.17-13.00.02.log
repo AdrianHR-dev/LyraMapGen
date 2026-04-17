@@ -1,0 +1,276 @@
+﻿Log file open, 04/17/26 13:59:59
+LogWindows: Enabling Tpause support
+LogTrace: Initializing trace...
+LogTrace: Finished trace initialization.
+LogInit: Session CrashGUID >====================================================
+         Session CrashGUID >   UECC-Windows-AF95D8F84ADC0C88CCAD4B9EACCC41EB
+         Session CrashGUID >====================================================
+LogConfig: No local boot hotfix file found at: [../../../../../../Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Saved/PersistentDownloadDir/HotfixForNextBoot.txt]
+LogPluginManager: Mounting Engine plugin PlatformCrypto
+LogInit: ExecutableName: UnrealPak.exe
+LogInit: Build: ++UE5+Release-5.6-CL-44394996
+LogInit: Platform=WindowsEditor
+LogInit: MachineId=4e769da045f1d7ce4e9fd782a45014c2
+LogInit: DeviceId=
+LogInit: Engine Version: 5.6.1-44394996+++UE5+Release-5.6
+LogInit: Compatible Engine Version: 5.6.0-43139311+++UE5+Release-5.6
+LogInit: Net CL: 43139311
+LogInit: OS: Windows 11 (23H2) [10.0.22631.6783] (), CPU: 13th Gen Intel(R) Core(TM) i7-13700, GPU: NVIDIA GeForce RTX 4070 Ti SUPER
+LogInit: Compiled (64-bit): Jul 28 2025 21:09:38
+LogInit: Architecture: x64
+LogInit: Compiled with Visual C++: 19.38.33130.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE5+Release-5.6
+LogInit: Command Line: -CreateGlobalContainer=C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Saved\StagedBuilds\Windows\LyraStarterGame\Content\Paks\global.utoc -ProjectStore=C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Saved\Cooked\Windows\ue.projectstore -CookedDirectory=C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Saved\Cooked\Windows -Commands="C:\Users\2202936\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.6\IoStoreCommands.txt" -patchpaddingalign=2048 -compressionformats=Oodle -compresslevel=4 -compressmethod=Kraken -cryptokeys=C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Saved\Cooked\Windows\LyraStarterGame\Metadata\Crypto.json -compressionMinBytesSaved=1024 -compressionMinPercentSaved=5 -WriteBackMetadataToAssetRegistry=OriginalFile -nopak
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_5.6/Engine/Binaries/Win64/
+LogInit: Allocator: Mimalloc
+LogInit: Installed Engine Build: 1
+LogInit: This binary is optimized with LTO: no, PGO: no, instrumented for PGO data collection: no
+LogDevObjectVersion: Number of dev versions registered: 35
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 20
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 49
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 207
+LogDevObjectVersion:   FortniteValkyrie (8DBC2C5B-54A7-43E0-A768-FCBB7DA29060): 8
+LogDevObjectVersion:   FortniteSeason (5B4C06B7-2463-4AF8-805B-BF70CDF5D0DD): 13
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 17
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 11
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   UE5-Main (697DD581-E64F-41AB-AA4A-51ECBEB7B628): 121
+LogDevObjectVersion:   UE5-Release (D89B5E42-24BD-4D46-8412-ACA8DF641779): 56
+LogDevObjectVersion:   UE5-SpecialProject (59DA5D52-1232-4948-B878-597870B8E98B): 9
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogDevObjectVersion:   Dev-NaniteResearch (30D58BE3-95EA-4282-A6E3-B159D8EBB06A): 1
+LogInit: Presizing for max 100000 objects, including 0 objects not considered by GC.
+LogInit: Object subsystem initialized
+LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+LogConfig: CVar [[r.DumpShaderDebugInfo:2]] deferred - dummy variable created
+LogConfig: CVar [[p.chaos.AllowCreatePhysxBodies:1]] deferred - dummy variable created
+LogConfig: CVar [[fx.SkipVectorVMBackendOptimizations:1]] deferred - dummy variable created
+LogConfig: CVar [[ds.CADTranslator.Meshing.ActivateThinZoneMeshing:0]] deferred - dummy variable created
+LogConfig: CVar [[ds.CADTranslator.Stitching.RemoveThinFaces:0]] deferred - dummy variable created
+LogConfig: Applying CVar settings from Section [Startup_Windows] File [../../../Engine/Config/ConsoleVariables.ini]
+LogConfig: Applying CVar settings from Section [ConsoleVariables] File [Engine]
+LogConfig: CVar [[net.MaxRPCPerNetUpdate:10]] deferred - dummy variable created
+LogConfig: CVar [[net.PingExcludeFrameTime:1]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[net.AllowAsyncLoading:1]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[net.DelayUnmappedRPCs:1]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[net.AllowPIESeamlessTravel:1]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[a.EnableQueuedAnimEventsOnServer:1]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[gpad.DefaultLeftStickInnerDeadZone:0.24]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[gpad.DefaultRightStickInnerDeadZone:0.27]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[demo.RecordHz:60.0]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[demo.RecordHzWhenNotRelevant:10.0]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[tick.AllowBatchedTicks:1]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: Set CVar [[ini.UseNewDynamicLayers:1]]
+[2026.04.17-12.59.59:631][  0]LogConfig: CVar [[dp.AllowScalabilityGroupsToChangeAtRuntime:1]] deferred - dummy variable created
+[2026.04.17-12.59.59:631][  0]LogConfig: Set CVar [[r.PSOPrecaching:1]]
+[2026.04.17-12.59.59:631][  0]LogInit: Computer: MC13491
+[2026.04.17-12.59.59:631][  0]LogInit: User: 2202936
+[2026.04.17-12.59.59:631][  0]LogInit: CPU Page size=4096, Cores=16
+[2026.04.17-12.59.59:631][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2026.04.17-12.59.59:631][  0]LogMemory: Process is running as part of a Windows Job with separate resource limits
+[2026.04.17-12.59.59:631][  0]LogMemory: Memory total: Physical=31.7GB (32GB approx) Virtual=38.3GB
+[2026.04.17-12.59.59:631][  0]LogMemory: Platform Memory Stats for WindowsEditor
+[2026.04.17-12.59.59:631][  0]LogMemory: Process Physical Memory: 76.12 MB used, 76.12 MB peak
+[2026.04.17-12.59.59:631][  0]LogMemory: Process Virtual Memory: 162.76 MB used, 162.76 MB peak
+[2026.04.17-12.59.59:631][  0]LogMemory: Physical Memory: 11641.52 MB used,  20831.89 MB free, 32473.41 MB total
+[2026.04.17-12.59.59:631][  0]LogMemory: Virtual Memory: 25756.90 MB used,  13444.29 MB free, 39201.19 MB total
+[2026.04.17-12.59.59:635][  0]LogAssetRegistry: FAssetRegistry took 0.0001 seconds to start up
+[2026.04.17-12.59.59:635][  0]LogUObjectArray: 462 objects as part of root set at end of initial load.
+[2026.04.17-12.59.59:635][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2026.04.17-12.59.59:639][  0]LogInit: Using OS detected language ().
+[2026.04.17-12.59.59:639][  0]LogInit: Using OS detected locale ().
+[2026.04.17-12.59.59:640][  0]LogTextLocalizationManager: No localization for '' exists, so 'en' will be used for the language.
+[2026.04.17-12.59.59:641][  0]LogTextLocalizationManager: No localization for '' exists, so 'en' will be used for the locale.
+[2026.04.17-12.59.59:641][  0]LogInit: Using OS detected language ().
+[2026.04.17-12.59.59:641][  0]LogInit: Using OS detected locale ().
+[2026.04.17-12.59.59:641][  0]LogTextLocalizationManager: No localization for '' exists, so 'en' will be used for the language.
+[2026.04.17-12.59.59:642][  0]LogTextLocalizationManager: No localization for '' exists, so 'en' will be used for the locale.
+[2026.04.17-12.59.59:642][  0]LogPakFile: Display: ProjectDir: ../../../../../../Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/
+[2026.04.17-12.59.59:642][  0]LogIoStore: Display: ==================== IoStore Utils ====================
+[2026.04.17-12.59.59:642][  0]LogIoStore: Display: Parsing crypto keys from a crypto key cache file 'C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Saved\Cooked\Windows\LyraStarterGame\Metadata\Crypto.json'
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Container signing - DISABLED
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Directory index - ENABLED
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Using compression format 'Oodle'
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Using memory mapping alignment '16384'
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Using compression block size '65536'
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Using compression block alignment '2048'
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Using compression min bytes saved '1024'
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Using compression min percent saved '5'
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Using max partition size '0'
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Not using DDC for compression
+[2026.04.17-12.59.59:643][  0]LogIoStore: Display: Using command list file: 'C:\Users\2202936\AppData\Roaming\Unreal Engine\AutomationTool\Logs\C+Program+Files+Epic+Games+UE_5.6\IoStoreCommands.txt'
+[2026.04.17-12.59.59:664][  0]LogIoStore: Display: Selected Oodle level 4 (Normal) from command line for shaders
+[2026.04.17-12.59.59:665][  0]LogZenServiceInstance: Found subprocess environment variable UE-ZenSubprocessDataPath=C:/Users/2202936/AppData/Local/UnrealEngine/Common/Zen/Data
+[2026.04.17-12.59.59:669][  0]LogZenServiceInstance: InTree version at 'C:/Program Files/Epic Games/UE_5.6/Engine/Binaries/Win64/zenserver.exe' is '5.6.6-202504241958-windows-x64-release-f090a03'
+[2026.04.17-12.59.59:670][  0]LogZenServiceInstance: Installed version at 'C:/Users/2202936/AppData/Local/UnrealEngine/Common/Zen/Install/zenserver.exe' is '5.6.6-202504241958-windows-x64-release-f090a03'
+[2026.04.17-12.59.59:673][  0]LogZenServiceInstance: Found existing instance running on port 8558 matching our settings, no actions needed
+[2026.04.17-12.59.59:893][  0]LogZenServiceInstance: Display: Unreal Zen Storage Server HTTP service at [::1]:8558 status: OK!.
+[2026.04.17-12.59.59:893][  0]LogZenServiceInstance: Local ZenServer AutoLaunch initialization completed in 0.225 seconds
+[2026.04.17-12.59.59:894][  0]LogZenStore: Display: Establishing oplog LyraStarterGame.4ea5b5d6 / Windows
+[2026.04.17-12.59.59:926][  0]LogIoStore: Display: Fetched 3927 oplog items from Zen in 0.26 seconds
+[2026.04.17-12.59.59:943][  0]LogIoStore: Display: Parsed 3927 oplog items 0.02 seconds, 10869 chunks
+[2026.04.17-12.59.59:989][  0]LogIoStore: Display: Loaded 5229 chunk hashes from Zen in 0.04 seconds, 5229 hashes updated in 0.00 seconds
+[2026.04.17-12.59.59:992][  0]LogIoStore: Display: Searching for cooked assets in folder 'C:\Users\2202936\Documents\GitHub\LyraMapGen\LyraStarterGame\Saved\Cooked\Windows'
+[2026.04.17-12.59.59:994][  0]LogIoStore: Display: Found '24' files
+[2026.04.17-13.00.00:001][  0]LogIoStore: Display: Creating container targets...
+[2026.04.17-13.00.00:008][  0]OodleDataCompression: Display: Oodle v2.9.13 format for pak/iostore with method=Kraken, level=4=Normal
+[2026.04.17-13.00.00:054][  0]LogIoStore: Display: Processing shader libraries, compressing with Oodle Mermaid, level 4 (Normal)
+[2026.04.17-13.00.00:065][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 467 groups (142 of them didn't need new indices), average uncompressed size 54638 bytes, min 325 bytes, max 1011540 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.00:083][  0]LogIoStore: Display: LyraStarterGame_Chunk0-PCD3D_SM5(PCD3D_SM5): Recompressed 3095 shaders as 467 groups. Library size changed from 7392 KB (3.37 : 1 ratio) to 3246 KB (7.67 : 1 ratio), 43.92% of previous.
+[2026.04.17-13.00.00:146][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 866 groups (214 of them didn't need new indices), average uncompressed size 501752 bytes, min 377 bytes, max 1062400 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.00:730][  0]LogIoStore: Display: Global-SF_VULKAN_SM6(VULKAN_SM6): Recompressed 10076 shaders as 866 groups. Library size changed from 105460 KB (4.02 : 1 ratio) to 87634 KB (4.84 : 1 ratio), 83.10% of previous.
+[2026.04.17-13.00.00:749][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 533 groups (110 of them didn't need new indices), average uncompressed size 245756 bytes, min 811 bytes, max 1025815 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.00:904][  0]LogIoStore: Display: LyraStarterGame_Chunk0-SF_VULKAN_SM6(VULKAN_SM6): Recompressed 4748 shaders as 533 groups. Library size changed from 33011 KB (3.87 : 1 ratio) to 26886 KB (4.76 : 1 ratio), 81.44% of previous.
+[2026.04.17-13.00.00:988][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 647 groups (195 of them didn't need new indices), average uncompressed size 294562 bytes, min 1249 bytes, max 1041902 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:408][  0]LogIoStore: Display: Global-PCD3D_SM6(PCD3D_SM6): Recompressed 10724 shaders as 647 groups. Library size changed from 141283 KB (1.32 : 1 ratio) to 82919 KB (2.24 : 1 ratio), 58.69% of previous.
+[2026.04.17-13.00.01:432][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 510 groups (115 of them didn't need new indices), average uncompressed size 107677 bytes, min 2342 bytes, max 960707 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:504][  0]LogIoStore: Display: LyraStarterGame_Chunk0-PCD3D_SM6(PCD3D_SM6): Recompressed 4945 shaders as 510 groups. Library size changed from 41215 KB (1.30 : 1 ratio) to 26436 KB (2.03 : 1 ratio), 64.14% of previous.
+[2026.04.17-13.00.01:522][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 390 groups (144 of them didn't need new indices), average uncompressed size 148628 bytes, min 249 bytes, max 1040706 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:555][  0]LogIoStore: Display: Global-PCD3D_SM5(PCD3D_SM5): Recompressed 4137 shaders as 390 groups. Library size changed from 12956 KB (4.37 : 1 ratio) to 5754 KB (9.84 : 1 ratio), 44.41% of previous.
+[2026.04.17-13.00.01:560][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 19 groups (5 of them didn't need new indices), average uncompressed size 66884 bytes, min 3161 bytes, max 168654 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:562][  0]LogIoStore: Display: LyraStarterGame_Chunk1-PCD3D_SM5(PCD3D_SM5): Recompressed 77 shaders as 19 groups. Library size changed from 309 KB (4.01 : 1 ratio) to 177 KB (7.00 : 1 ratio), 57.29% of previous.
+[2026.04.17-13.00.01:566][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 25 groups (6 of them didn't need new indices), average uncompressed size 105158 bytes, min 6217 bytes, max 251625 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:571][  0]LogIoStore: Display: LyraStarterGame_Chunk1-PCD3D_SM6(PCD3D_SM6): Recompressed 193 shaders as 25 groups. Library size changed from 1995 KB (1.29 : 1 ratio) to 1504 KB (1.71 : 1 ratio), 75.39% of previous.
+[2026.04.17-13.00.01:577][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 27 groups (11 of them didn't need new indices), average uncompressed size 236147 bytes, min 851 bytes, max 720643 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:593][  0]LogIoStore: Display: LyraStarterGame_Chunk1-SF_VULKAN_SM6(VULKAN_SM6): Recompressed 178 shaders as 27 groups. Library size changed from 1556 KB (4.00 : 1 ratio) to 1372 KB (4.54 : 1 ratio), 88.19% of previous.
+[2026.04.17-13.00.01:601][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 23 groups (11 of them didn't need new indices), average uncompressed size 88469 bytes, min 15139 bytes, max 377424 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:606][  0]LogIoStore: Display: LyraStarterGame_Chunk2-SF_VULKAN_SM6(VULKAN_SM6): Recompressed 104 shaders as 23 groups. Library size changed from 586 KB (3.39 : 1 ratio) to 464 KB (4.28 : 1 ratio), 79.19% of previous.
+[2026.04.17-13.00.01:610][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 21 groups (14 of them didn't need new indices), average uncompressed size 25229 bytes, min 4933 bytes, max 114682 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:611][  0]LogIoStore: Display: LyraStarterGame_Chunk2-PCD3D_SM5(PCD3D_SM5): Recompressed 64 shaders as 21 groups. Library size changed from 168 KB (3.08 : 1 ratio) to 93 KB (5.54 : 1 ratio), 55.56% of previous.
+[2026.04.17-13.00.01:617][  0]LogShaderLibrary: Display: Created IoStoreShaderArchive header: shaders grouped in 24 groups (14 of them didn't need new indices), average uncompressed size 45295 bytes, min 6217 bytes, max 196841 bytes (r.ShaderCodeLibrary.MaxShaderGroupSize=1048576)
+[2026.04.17-13.00.01:620][  0]LogIoStore: Display: LyraStarterGame_Chunk2-PCD3D_SM6(PCD3D_SM6): Recompressed 107 shaders as 24 groups. Library size changed from 830 KB (1.28 : 1 ratio) to 574 KB (1.85 : 1 ratio), 69.21% of previous.
+[2026.04.17-13.00.01:621][  0]LogIoStore: Display: Shaders processed in 1.57 seconds
+[2026.04.17-13.00.01:622][  0]LogIoStore: Display: Initialized WriteRequestManager with MaxConcurrentSourceReads=12 (24 cores), MaxSourceBufferMemory=3072MiB
+[2026.04.17-13.00.01:629][  0]LogIoStore: Display: Processing redirects...
+[2026.04.17-13.00.01:630][  0]LogIoStore: Display: Creating disk layout...
+[2026.04.17-13.00.01:637][  0]LogIoStore: Display: Ordered 3925 packages using fallback bundle order
+[2026.04.17-13.00.01:647][  0]LogIoStore: Display: Serializing container(s)...
+[2026.04.17-13.00.02:486][  0]LogIoStore: Display: Writing and compressing took 0.84 seconds, writes to disk took 0.44 seconds for 577,146,736 bytes @ 1,305,052,924 bytes per second.
+[2026.04.17-13.00.02:486][  0]LogIoStore: Display: global: Found perfect hashmap for 1 items.
+[2026.04.17-13.00.02:486][  0]LogIoStore: Display: pakchunk2-Windows: Found perfect hashmap for 156 items.
+[2026.04.17-13.00.02:486][  0]LogIoStore: Display: pakchunk1-Windows: Found perfect hashmap for 1226 items.
+[2026.04.17-13.00.02:487][  0]LogIoStore: Display: pakchunk0-Windows: Found perfect hashmap for 7417 items.
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display: Finalize took 0.0 seconds for 4 writers to write 997,018 bytes, 114,727,684 bytes per second
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display: Writing tocs... [Physical: 1172 MiB, Virtual: 3810 MiB]
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display: 5,234 / 8,800 hashes were loaded from the hash database, by type:
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display:     ExportBundleData           3,928
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display:     BulkData                   1,306
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display: 5,234 / 8,800 chunks attempted to compress, by type:
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display:     ExportBundleData           3,928 / 3,928
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display:     BulkData                   1,306 / 1,306
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display:     ScriptObjects              0 / 1
+[2026.04.17-13.00.02:495][  0]LogIoStore: Display:     ContainerHeader            0 / 3
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:     ShaderCodeLibrary          0 / 12
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:     ShaderCode                 0 / 3,550
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display: Source bytes read:
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:     Zen:                      1,090,661,778
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:         ExportBundleData        328,053,190 bytes over 3,928 reads
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:         BulkData                762,608,588 bytes over 1,306 reads
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:     Loose File:                           0
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:     Memory:                     488,658,360
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:         ShaderCodeLibrary         3,152,600 bytes over 24 reads
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display:         ShaderCode              485,505,760 bytes over 7,100 reads
+[2026.04.17-13.00.02:496][  0]LogIoStore: Display: Adding staging metadata to asset registry...
+[2026.04.17-13.00.02:497][  0]LogIoStore: Display: Using input asset registry: C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Saved/Cooked/Windows/LyraStarterGame/Metadata/DevelopmentAssetRegistry.bin
+[2026.04.17-13.00.02:530][  0]LogIoStore: Display: Added chunk metadata to 3,925 assets.
+[2026.04.17-13.00.02:530][  0]LogIoStore: Display: Assets represent 384,896,486 bytes of 570,274,157 chunk bytes (67.5%)
+[2026.04.17-13.00.02:530][  0]LogIoStore: Display: Remaining data by chunk type:
+[2026.04.17-13.00.02:530][  0]LogIoStore: Display:     ScriptObjects           3,068,056
+[2026.04.17-13.00.02:530][  0]LogIoStore: Display:     ContainerHeader         194,232
+[2026.04.17-13.00.02:530][  0]LogIoStore: Display:     ShaderCodeLibrary       1,576,300
+[2026.04.17-13.00.02:530][  0]LogIoStore: Display:     ShaderCode              180,539,083
+[2026.04.17-13.00.02:587][  0]LogIoStore: Display: Saved asset registry to disk. (C:/Users/2202936/Documents/GitHub/LyraMapGen/LyraStarterGame/Saved/Cooked/Windows/LyraStarterGame/Metadata/DevelopmentAssetRegistry.bin)
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Calculating stats...
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Container Summary
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ==================
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Container                                               Flags      Chunk(s) #       TOC (KiB)       Raw Size (MiB)           Size (MiB)
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: global                                              -/-/-/-/-               1            0.74                 2.93                 2.93 -
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk0-Windows                                   C/-/-/I/-            7417          793.90              1002.20               489.53 (51.15% Oodle)
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk1-Windows                                   C/-/-/I/-            1226          163.62               266.41                53.33 (79.98% Oodle)
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk2-Windows                                   C/-/-/I/-             156           15.39                11.11                 4.62 (58.39% Oodle)
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Total                                                                    8800          973.65              1282.64               550.41
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ** Flags: (C)ompressed / (E)ncrypted / (S)igned) / (I)ndexed) / (O)nDemand **
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Compression block padding:     6.38 MiB
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Container Directory Index
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ==========================
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Container                                          Size (KiB)
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: global                                                   0.00
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk0-Windows                                      192.26
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk1-Windows                                       46.98
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk2-Windows                                        4.33
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Container Patch Report
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ========================
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Container                                             Total #       Modified #          Added #   Modified (MiB)      Added (MiB)
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: global                                                      1                0                0             0.00             0.00
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk0-Windows                                        7417                0             7417             0.00           484.19
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk1-Windows                                        1226                0             1226             0.00            52.40
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk2-Windows                                         156                0              156             0.00             4.51
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: PackageStore
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: =============
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Container                                          Size (KiB)      Packages #     Localized #
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk0-Windows                                         126            3155               0
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk1-Windows                                          29             699               0
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: pakchunk2-Windows                                           3              74               0
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: ----------------------------------------------------------------------------------------------------------------------------------------------
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Total                                                     159            3928               0
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Input:      3925 Packages
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Input:      0.00 GB UExp
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Input:      0.31 GB UAsset
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Input:      0.71 GB UBulk
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Input:    172.18 MB for 1903 Global shaders
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Input:      6.67 MB for 533 Shared shaders
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Input:      0.00 MB for 0 Unique shaders
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Input:     52.66 MB for 1114 Inline shaders
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Output:     9451 Imported package entries
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Output:     1689 Packages without imports
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Output:        0 Public runtime script objects
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: Output:     2.93 MB InitialLoadData
+[2026.04.17-13.00.02:589][  0]LogIoStore: Display: 
+[2026.04.17-13.00.02:593][  0]LogPakFile: Display: UnrealPak executed in 2.950437 seconds
+[2026.04.17-13.00.02:602][  0]LogCore: Engine exit requested (reason: UnrealPak Exiting)
+[2026.04.17-13.00.02:602][  0]LogExit: Preparing to exit.
+[2026.04.17-13.00.02:602][  0]LogExit: Object subsystem successfully closed.
+[2026.04.17-13.00.02:602][  0]LogPakFile: Destroying PakPlatformFile
+[2026.04.17-13.00.02:603][  0]LogExit: Exiting.
+[2026.04.17-13.00.02:613][  0]Log file closed, 04/17/26 14:00:02
