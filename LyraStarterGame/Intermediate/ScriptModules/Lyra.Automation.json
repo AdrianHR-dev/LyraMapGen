@@ -1,44 +1,44 @@
 {
   "Version": 6,
   "ProjectPath": "..\\..\\Build\\Scripts\\Lyra.Automation.csproj",
-  "TargetBuildTime": "1601-01-01T00:00:00+00:00",
+  "TargetBuildTime": "2026-04-21T10:10:15.1847024+01:00",
   "TargetPath": "..\\..\\Binaries\\DotNET\\AutomationTool\\AutomationScripts\\Lyra.Automation.dll",
   "ProjectReferencesAndTimes": [
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\AutomationTool\\AutomationUtils\\AutomationUtils.Automation.csproj",
-      "TargetBuildTime": "2025-09-22T11:37:37.7931698+01:00"
+      "TargetBuildTime": "2026-04-21T10:10:06.9649597+01:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\AutomationTool\\CrowdinLocalization\\CrowdinLocalization.Automation.csproj",
-      "TargetBuildTime": "2025-09-22T11:37:26.5181711+01:00"
+      "TargetBuildTime": "2026-04-21T10:10:09.6051274+01:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\AutomationTool\\Localization\\Localization.Automation.csproj",
-      "TargetBuildTime": "2025-09-22T11:37:31.6061883+01:00"
+      "TargetBuildTime": "2026-04-21T10:10:08.3396437+01:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\AutomationTool\\OneSkyLocalization\\OneSkyLocalization.Automation.csproj",
-      "TargetBuildTime": "2025-09-22T11:37:32.5405684+01:00"
+      "TargetBuildTime": "2026-04-21T10:10:09.6021275+01:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\AutomationTool\\XLocLocalization\\XLocLocalization.Automation.csproj",
-      "TargetBuildTime": "2025-09-22T11:37:37.7792063+01:00"
+      "TargetBuildTime": "2026-04-21T10:10:09.7018289+01:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\AutomationTool\\SmartlingLocalization\\SmartlingLocalization.Automation.csproj",
-      "TargetBuildTime": "2025-09-22T11:37:35.7909942+01:00"
+      "TargetBuildTime": "2026-04-21T10:10:09.6285502+01:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\Shared\\EpicGames.Core\\EpicGames.Core.csproj",
-      "TargetBuildTime": "1601-01-01T00:00:00+00:00"
+      "TargetBuildTime": "2026-04-21T10:09:54.2199342+01:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\AutomationTool\\Gauntlet\\Gauntlet.Automation.csproj",
-      "TargetBuildTime": "2025-09-22T11:37:27.7837411+01:00"
+      "TargetBuildTime": "2026-04-21T10:10:14.1006424+01:00"
     },
     {
       "ProjectPath": "..\\..\\..\\..\\..\\..\\..\\..\\Program Files\\Epic Games\\UE_5.6\\Engine\\Source\\Programs\\UnrealBuildTool\\UnrealBuildTool.csproj",
-      "TargetBuildTime": "1601-01-01T00:00:00+00:00"
+      "TargetBuildTime": "2026-04-21T10:10:04.5001997+01:00"
     }
   ],
   "Dependencies": [

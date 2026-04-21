@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LyraStarterGameModuleRules")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Development")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9949ce9bfaab48829287e1110d49e06c08f0e9bb")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56ec565e7cc04b9001acadaa3050eb54993f67e5")]
 [assembly: System.Reflection.AssemblyProductAttribute("LyraStarterGameModuleRules")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LyraStarterGameModuleRules")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

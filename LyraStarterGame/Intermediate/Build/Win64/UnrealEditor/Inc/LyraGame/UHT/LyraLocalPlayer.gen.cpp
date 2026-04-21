@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Player/LyraLocalPlayer.h"
+#include "LyraGame/Player/LyraLocalPlayer.h"
 #include "AudioMixerBlueprintLibrary.h"
 #include "Engine/Engine.h"
 

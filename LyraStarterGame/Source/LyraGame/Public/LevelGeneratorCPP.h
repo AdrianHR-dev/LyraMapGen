@@ -5,7 +5,6 @@
 #include "CoreMinimal.h"
 #include "GameFramework/Actor.h"
 #include "TileMap.h"
-#include "GenMap.h"
 #include "LevelGeneratorCPP.generated.h"
 
 

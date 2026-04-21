@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Inventory/LyraInventoryItemDefinition.h"
+#include "LyraGame/Inventory/LyraInventoryItemDefinition.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

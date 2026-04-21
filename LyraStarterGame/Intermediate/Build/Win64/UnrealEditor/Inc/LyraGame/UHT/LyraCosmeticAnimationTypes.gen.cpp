@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Cosmetics/LyraCosmeticAnimationTypes.h"
+#include "LyraGame/Cosmetics/LyraCosmeticAnimationTypes.h"
 #include "GameplayTagContainer.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

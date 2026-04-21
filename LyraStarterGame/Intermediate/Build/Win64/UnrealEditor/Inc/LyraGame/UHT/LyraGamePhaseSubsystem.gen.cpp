@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "AbilitySystem/Phases/LyraGamePhaseSubsystem.h"
+#include "LyraGame/AbilitySystem/Phases/LyraGamePhaseSubsystem.h"
 #include "GameplayTagContainer.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

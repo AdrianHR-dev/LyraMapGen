@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Inventory/InventoryFragment_QuickBarIcon.h"
+#include "LyraGame/Inventory/InventoryFragment_QuickBarIcon.h"
 #include "Styling/SlateBrush.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

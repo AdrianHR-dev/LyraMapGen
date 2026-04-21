@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Camera/LyraCameraComponent.h"
+#include "LyraGame/Camera/LyraCameraComponent.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

@@ -2359,9 +2359,6 @@
     <Filter Include="Source\LyraGame\Private">
       <UniqueIdentifier>{1AA1608F-7EB1-3A11-BF31-177CCDD18EDC}</UniqueIdentifier>
     </Filter>
-    <ClCompile Include="..\..\Source\LyraGame\Private\GenMap.cpp">
-      <Filter>Source\LyraGame\Private</Filter>
-    </ClCompile>
     <ClCompile Include="..\..\Source\LyraGame\Private\LevelGeneratorCPP.cpp">
       <Filter>Source\LyraGame\Private</Filter>
     </ClCompile>
@@ -2371,9 +2368,6 @@
     <Filter Include="Source\LyraGame\Public">
       <UniqueIdentifier>{75D5936B-93B2-31DD-832D-7C095FFAF4A2}</UniqueIdentifier>
     </Filter>
-    <ClInclude Include="..\..\Source\LyraGame\Public\GenMap.h">
-      <Filter>Source\LyraGame\Public</Filter>
-    </ClInclude>
     <ClInclude Include="..\..\Source\LyraGame\Public\LevelGeneratorCPP.h">
       <Filter>Source\LyraGame\Public</Filter>
     </ClInclude>

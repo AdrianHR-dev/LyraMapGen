@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "AbilitySystem/Abilities/LyraAbilityCost_InventoryItem.h"
+#include "LyraGame/AbilitySystem/Abilities/LyraAbilityCost_InventoryItem.h"
 #include "ScalableFloat.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

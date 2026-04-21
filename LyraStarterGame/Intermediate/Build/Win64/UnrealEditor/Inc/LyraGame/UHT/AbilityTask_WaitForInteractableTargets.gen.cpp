@@ -5,8 +5,8 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Interaction/Tasks/AbilityTask_WaitForInteractableTargets.h"
-#include "Interaction/InteractionOption.h"
+#include "LyraGame/Interaction/Tasks/AbilityTask_WaitForInteractableTargets.h"
+#include "LyraGame/Interaction/InteractionOption.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

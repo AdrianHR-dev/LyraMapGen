@@ -5,8 +5,8 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Cosmetics/LyraCosmeticDeveloperSettings.h"
-#include "Cosmetics/LyraCharacterPartTypes.h"
+#include "LyraGame/Cosmetics/LyraCosmeticDeveloperSettings.h"
+#include "LyraGame/Cosmetics/LyraCharacterPartTypes.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

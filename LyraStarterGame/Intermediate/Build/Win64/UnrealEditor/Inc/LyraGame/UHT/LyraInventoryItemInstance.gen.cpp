@@ -5,9 +5,9 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "Inventory/LyraInventoryItemInstance.h"
+#include "LyraGame/Inventory/LyraInventoryItemInstance.h"
 #include "GameplayTagContainer.h"
-#include "System/GameplayTagStack.h"
+#include "LyraGame/System/GameplayTagStack.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 

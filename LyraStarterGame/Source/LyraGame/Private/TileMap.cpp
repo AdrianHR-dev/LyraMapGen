@@ -89,7 +89,7 @@ void ATileMap::InitialiseMap()
 	}
 
 	////INVERSE EDGES
-	//remember to add number of edges already registered to edges ()
+	//remember to add number of edges already registered to edges (760)
 
 	for (int i = 0; i < length; i++)
 	{
@@ -151,6 +151,7 @@ void ATileMap::InitialiseMap()
 	//SPACE FOR CUSTOMISING TILES HERE
 
 	//SPAWN BOMBS IN RANDOM FAIRLY CENTRAL LOCATIONS
+	//BOMB1 Spawned here, BOMB2 set in genmap function
 	int randomUnits = 0;
 	int vertPos = 0;
 	bomb1 = 0;
@@ -159,7 +160,7 @@ void ATileMap::InitialiseMap()
 
 	vertPos = UKismetMathLibrary::RandomIntegerInRange((length / 2) - 2, (length / 2) + 2);
 
-	vertPos = vertPos * length;
+	vertPos = vertPos * length;	//Vert position is unit * length
 
 	bomb1 = randomUnits + vertPos;
 
@@ -430,6 +431,7 @@ void ATileMap::m_GenMaps()
 
 	}
 
+	//Dijsktra used to link map locations
 
 	m_Dijsktra(bomb1, quad1);
 	m_Dijsktra(bomb2, quad4);
@@ -614,6 +616,8 @@ void ATileMap::m_SightlineChange(int i, bool vert, int change)
 	int tile = i;
 	int row = 0;
 
+	//function adds cover to long sightline based on location of 'change' integer
+	//Find the sightline start
 	while (row < length - 1 && tiles[tile]->type != 4 && tiles[tile]->type != 0 && tiles[tile]->type != 3)
 	{
 		row++;
@@ -639,6 +643,7 @@ void ATileMap::m_SightlineChange(int i, bool vert, int change)
 		tile = tile + change;
 	}
 
+	//Set tile to either cover type depending on space available
 	if (i > length && i < size - length - 2 && i % length > 0 && i % length < length - 1)
 	{
 		if (m_WallCount(tile, true) == 0 && m_RangeScan(6, 1, tile) == 0 && m_RangeScan(7, 1, tile) == 0 && (tiles[tile]->type != 2))
@@ -662,6 +667,7 @@ int ATileMap::m_SightlineCheck(int currTile, bool vert)
 	int i = currTile;
 	bool block = false;
 
+	//Find empty space to begin scannign for sightline
 	while (tiles[i]->type != 4 && tiles[i]->type != 0 && tiles[i]->type != 3 && row < length - 1)
 	{
 		row = row + 1;
@@ -700,7 +706,6 @@ int ATileMap::m_SightlineCheck(int currTile, bool vert)
 			block = true;
 		}
 
-		//block = true;
 	}
 
 
@@ -747,6 +752,7 @@ int ATileMap::m_RangeScan(int type, int range, int pos)
 
 		}
 
+		//Scanning for larger range
 		if (range > 1)
 		{
 			currTile = pos + (length * 2) - 2;
@@ -791,7 +797,6 @@ void ATileMap::m_RegenMaps()
 {
 	int prev = 0;
 
-	//Split map into quads and perform regen as necessary
 	int floors = 0;
 	int obstacles = 0;
 	int quad = 1;
@@ -801,6 +806,7 @@ void ATileMap::m_RegenMaps()
 
 	int len = 0;
 
+	//Find sightlines to change
 	for (int i = 1; i < length - 1; i++)
 	{
 
@@ -886,6 +892,7 @@ void ATileMap::m_RegenMaps()
 		rand = UKismetMathLibrary::RandomIntegerInRange(1, 1000);
 
 		//Mutations
+		//Tiles flipped randomly
 		if (rand < 20)
 		{
 			if (tiles[i]->protect == false)
@@ -1096,6 +1103,7 @@ int ATileMap::m_WallCount(int i, bool diagonal)
 
 FPathInformation ATileMap::m_PathLength(int start, int end)
 {
+	//Dijsktra algorithm; this one does NOT carve out space, and instead finds direct distance from an object
 	FPathInformation fp;
 
 	TMap<int, int> distanceTo;

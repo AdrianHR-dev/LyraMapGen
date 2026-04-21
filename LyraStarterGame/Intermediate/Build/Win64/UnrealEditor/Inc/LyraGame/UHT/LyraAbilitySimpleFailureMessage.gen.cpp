@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "AbilitySystem/Abilities/LyraAbilitySimpleFailureMessage.h"
+#include "LyraGame/AbilitySystem/Abilities/LyraAbilitySimpleFailureMessage.h"
 #include "GameplayTagContainer.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS

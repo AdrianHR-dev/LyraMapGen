@@ -5,7 +5,7 @@
 ===========================================================================*/
 
 #include "UObject/GeneratedCppIncludes.h"
-#include "GameFeatures/GameFeatureAction_SplitscreenConfig.h"
+#include "LyraGame/GameFeatures/GameFeatureAction_SplitscreenConfig.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
 
